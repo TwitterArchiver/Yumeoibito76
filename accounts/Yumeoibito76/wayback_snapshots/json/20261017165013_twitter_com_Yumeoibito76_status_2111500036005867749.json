@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2111500036005867749",
+    "created_at": "2026-10-17T16:50:13.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:50:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111500036005867749"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2092979508450414592",
+          "start": 3,
+          "username": "shuniu21"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111500036005867749",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111465995739218074",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shuniu21: 我11年 不成熟 不健全 不登校 不社交  心理承受能力0 你们这些在大号私信骚扰我的男的有心吗。就算你们不知道我年龄 但是对网上任何一个陌生人这样都很不礼貌吧。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2111500036005867749",
+        "created_at": "2026-10-17T16:50:13.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111500036005867749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2092979508450414592",
+              "start": 3,
+              "username": "shuniu21"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111500036005867749",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111465995739218074",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shuniu21: 我11年 不成熟 不健全 不登校 不社交  心理承受能力0 你们这些在大号私信骚扰我的男的有心吗。就算你们不知道我年龄 但是对网上任何一个陌生人这样都很不礼貌吧。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092979508450414592",
+        "conversation_id": "2111465995739218074",
+        "created_at": "2026-10-17T14:34:57.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:34:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111465995739218074"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111465995739218074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1247,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我11年 不成熟 不健全 不登校 不社交  心理承受能力0 你们这些在大号私信骚扰我的男的有心吗。就算你们不知道我年龄 但是对网上任何一个陌生人这样都很不礼貌吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2111500036005867749",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 712,
+          "like_count": 34058,
+          "listed_count": 0,
+          "media_count": 286,
+          "tweet_count": 1978
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T14:17:37.000Z",
+        "description": "枢纽2.0诞生！~~\n大号：@Stolly21_TG \n这个小号也暂时被标签了 所以暂时不能大量互动 稍等我ww\n学习药理的oder、ed蛆、162cm35kg、鼻吸130mgDPT存活、休学无所事事、尼古丁依赖持续、外出无能家里蹲。（互fo互转欢迎~查成分回fo回私信这些！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 14,
+                "username": "Stolly21_TG"
+              }
+            ]
+          }
+        },
+        "id": "2092979508450414592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111465995739218074",
+        "name": "枢纽Toky（互关寻回",
+        "pinned_tweet_id": "2111465995739218074",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092979508450414592/1787842871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092980101415829504/XqQS0kSc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 112,
+          "like_count": 211,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 34
+        },
+        "url": "",
+        "username": "shuniu21",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

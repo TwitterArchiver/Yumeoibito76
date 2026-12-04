@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2120871340723048574",
+    "created_at": "2026-11-12T14:06:24.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T15:06:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120880895288848740"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2116018131034583040",
+          "start": 0,
+          "username": "FOOUTR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120880895288848740",
+    "in_reply_to_user_id": "2116018131034583040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120871340723048574",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FOOUTR 哦晶晶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120871296787738624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7ZNSNa8AAUN7Q.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2120871340723048574",
+        "created_at": "2026-11-12T14:06:24.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120880895288848740"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2116018131034583040",
+              "start": 0,
+              "username": "FOOUTR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120880895288848740",
+        "in_reply_to_user_id": "2116018131034583040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120871340723048574",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FOOUTR 哦晶晶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120871296787738624"
+          ]
+        },
+        "author_id": "2116018131034583040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120871340723048574",
+        "created_at": "2026-11-12T13:28:26.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:28:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120871340723048574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eD9siy25Of",
+              "end": 49,
+              "expanded_url": "https://x.com/FOOUTR/status/2120871340723048574/photo/1",
+              "media_key": "3_2120871296787738624",
+              "start": 26,
+              "url": "https://t.co/eD9siy25Of"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120871340723048574",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120871296787738624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "淘宝上1161上架了，大家快去冲，这个纯度应该不错 https://t.co/eD9siy25Of"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2120880895288848740",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 934,
+          "following_count": 769,
+          "like_count": 46209,
+          "listed_count": 0,
+          "media_count": 393,
+          "tweet_count": 2733
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-30T04:04:38.000Z",
+        "description": "欢迎互fo，同类交友/法学在读，无偿提供各种咨询🥰HRT：2026年9月30日\n\n用几个字才能写完我悲惨的一生",
+        "id": "2116018131034583040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120871340723048574",
+        "name": "青之岚🍥",
+        "pinned_tweet_id": "2119590940059005087",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116018131034583040/1793790061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117933884319072256/MLg3qJah_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 142,
+          "like_count": 40,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 19
+        },
+        "url": "",
+        "username": "FOOUTR",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

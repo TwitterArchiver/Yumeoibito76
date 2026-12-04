@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118025357546905600"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2118025381911613526",
+    "created_at": "2026-11-04T16:59:36.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T17:59:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118025381911613526"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/kdwIrzpRxH",
+          "end": 68,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2118025381911613526/photo/1",
+          "media_key": "3_2118025357546905600",
+          "start": 45,
+          "url": "https://t.co/kdwIrzpRxH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118025381911613526",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118025357546905600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "我刚刚翻好友想起来一个，我原神的前大佬游戏签名是这个，我以前一直以为是哪个任务的剧情台词\n很久以前我们两个聊天聊着聊着聊到他的感情史，他说他快三十了只谈过半段恋爱，我当时以为他开玩笑的我就说难道是跟半个人谈吗，他看完也没生气，就讲他的女朋友是订婚前得了绝症，特别突然的病，他都说很不可思议像是电视里才会发生的事情，我只记得他说的好像是什么急性白血病之类的，然后后面女方就去世了，他在那之后就一直没再谈，因为跟他女朋友约好了要为她守三年，然后找一个合适的人尽快结婚，我当时听完感觉特别震撼而且很抱歉开错了玩笑，他说没事都过去了，他已经守够三年也该继续走下去了，\n后面又过了很长一段时间我跟他几乎不联系了，有一次我清好友列表又看到这句，我突然想起来然后我就看懂了，还是觉得很震撼"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我刚刚翻好友想起来一个，我原神的前大佬游戏签名是这个，我以前一直以为是哪个任务的剧情台词 https://t.co/kdwIrzpRxH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2181,
+        "media_key": "3_2118025357546905600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS810XaYAA3Ue8.jpg",
+        "width": 3177
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118025357546905600"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2118025381911613526",
+        "created_at": "2026-11-04T16:59:36.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:59:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118025381911613526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kdwIrzpRxH",
+              "end": 68,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2118025381911613526/photo/1",
+              "media_key": "3_2118025357546905600",
+              "start": 45,
+              "url": "https://t.co/kdwIrzpRxH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118025381911613526",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118025357546905600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我刚刚翻好友想起来一个，我原神的前大佬游戏签名是这个，我以前一直以为是哪个任务的剧情台词\n很久以前我们两个聊天聊着聊着聊到他的感情史，他说他快三十了只谈过半段恋爱，我当时以为他开玩笑的我就说难道是跟半个人谈吗，他看完也没生气，就讲他的女朋友是订婚前得了绝症，特别突然的病，他都说很不可思议像是电视里才会发生的事情，我只记得他说的好像是什么急性白血病之类的，然后后面女方就去世了，他在那之后就一直没再谈，因为跟他女朋友约好了要为她守三年，然后找一个合适的人尽快结婚，我当时听完感觉特别震撼而且很抱歉开错了玩笑，他说没事都过去了，他已经守够三年也该继续走下去了，\n后面又过了很长一段时间我跟他几乎不联系了，有一次我清好友列表又看到这句，我突然想起来然后我就看懂了，还是觉得很震撼"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我刚刚翻好友想起来一个，我原神的前大佬游戏签名是这个，我以前一直以为是哪个任务的剧情台词 https://t.co/kdwIrzpRxH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝牢维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 36,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2118025381911613526",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 937,
+          "following_count": 757,
+          "like_count": 43813,
+          "listed_count": 0,
+          "media_count": 364,
+          "tweet_count": 2591
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

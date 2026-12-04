@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2121153708159558003",
+    "created_at": "2026-11-13T08:10:27.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T09:10:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121153708159558003"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1677533186597990400",
+          "start": 3,
+          "username": "majidawan764334"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121153708159558003",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121125180768669906",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @majidawan764334: Wu Wen persisted in digging not for exercise, but because she had just heard that planting one chocolate bar wouldn't…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1562,
+        "height": 448,
+        "media_key": "13_2121125164934950912",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121125164934950912/img/wVcfAlbsodQ1z3Tk.jpg",
+        "public_metrics": {
+          "view_count": 75
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121125164934950912/vid/avc1/320x320/EwI0m-lWgg2Vyy3Q.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121125164934950912/vid/avc1/448x448/_snGHPg18rSDWjsf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121125164934950912/pl/U3vs7NIZH99_AVtr.m3u8"
+          }
+        ],
+        "width": 448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2121153708159558003",
+        "created_at": "2026-11-13T08:10:27.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T09:10:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121153708159558003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1677533186597990400",
+              "start": 3,
+              "username": "majidawan764334"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121153708159558003",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121125180768669906",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @majidawan764334: Wu Wen persisted in digging not for exercise, but because she had just heard that planting one chocolate bar wouldn't…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121125164934950912"
+          ]
+        },
+        "author_id": "1677533186597990400",
+        "conversation_id": "2121125180768669906",
+        "created_at": "2026-11-13T06:17:06.000Z",
+        "display_text_range": [
+          0,
+          195
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121125180768669906"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EHd9iDpU7t",
+              "end": 219,
+              "expanded_url": "https://x.com/majidawan764334/status/2121125180768669906/video/1",
+              "media_key": "13_2121125164934950912",
+              "start": 196,
+              "url": "https://t.co/EHd9iDpU7t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121125180768669906",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2121125164934950912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 805,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "Wu Wen persisted in digging not for exercise, but because she had just heard that planting one chocolate bar wouldn't yield a hundred chocolate bars, and she was so eager to dig it up and eat it. https://t.co/EHd9iDpU7t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121153708159558003",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 943,
+          "following_count": 777,
+          "like_count": 46802,
+          "listed_count": 0,
+          "media_count": 400,
+          "tweet_count": 2816
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-08T04:21:20.000Z",
+        "description": "wlg fan club 🐈 dm for submissions +\ncredit! (can't always respond but 😘 them all) forced blue check 👎 (gfy EM) IG: @",
+        "id": "1677533186597990400",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2121141018313511157",
+        "name": "X rabbit 🐰",
+        "pinned_tweet_id": "2108658090912674189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677533186597990400/1788064157",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093921471752175617/tPrTMWrd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13063,
+          "following_count": 6245,
+          "like_count": 15583,
+          "listed_count": 36,
+          "media_count": 4743,
+          "tweet_count": 9590
+        },
+        "url": "",
+        "username": "majidawan764334",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

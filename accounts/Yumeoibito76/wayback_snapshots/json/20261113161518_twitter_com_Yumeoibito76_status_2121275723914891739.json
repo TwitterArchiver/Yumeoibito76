@@ -1,0 +1,601 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121140682333237248",
+        "3_2121140682324889600",
+        "3_2121140682345918464",
+        "3_2121140682337521664",
+        "3_2121140682354290688"
+      ],
+      "media_source_tweet_id": [
+        "2121140690411507935",
+        "2121140690411507935",
+        "2121140690411507935",
+        "2121140690411507935",
+        "2121140690411507935"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2121275723914891739",
+    "created_at": "2026-11-13T16:15:18.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:15:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121275723914891739"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 73,
+          "start": 70,
+          "tag": "自介"
+        },
+        {
+          "end": 86,
+          "start": 74,
+          "tag": "病み垢さんと繋がりたい"
+        },
+        {
+          "end": 99,
+          "start": 87,
+          "tag": "病み垢女子と繋がりたい"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2114709422878670848",
+          "start": 3,
+          "username": "Mytshsj"
+        },
+        {
+          "end": 67,
+          "id": "2120881273971585025",
+          "start": 60,
+          "username": "Mtsyye"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cR9Ll9k03a",
+          "end": 123,
+          "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/1",
+          "media_key": "3_2121140682333237248",
+          "start": 100,
+          "url": "https://t.co/cR9Ll9k03a"
+        },
+        {
+          "display_url": "pic.x.com/cR9Ll9k03a",
+          "end": 123,
+          "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/2",
+          "media_key": "3_2121140682324889600",
+          "start": 100,
+          "url": "https://t.co/cR9Ll9k03a"
+        },
+        {
+          "display_url": "pic.x.com/cR9Ll9k03a",
+          "end": 123,
+          "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/3",
+          "media_key": "3_2121140682345918464",
+          "start": 100,
+          "url": "https://t.co/cR9Ll9k03a"
+        },
+        {
+          "display_url": "pic.x.com/cR9Ll9k03a",
+          "end": 123,
+          "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/4",
+          "media_key": "3_2121140682337521664",
+          "start": 100,
+          "url": "https://t.co/cR9Ll9k03a"
+        },
+        {
+          "display_url": "pic.x.com/cR9Ll9k03a",
+          "end": 123,
+          "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/5",
+          "media_key": "3_2121140682354290688",
+          "start": 100,
+          "url": "https://t.co/cR9Ll9k03a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121275723914891739",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121140682333237248"
+      },
+      {
+        "media_key": "3_2121140682324889600"
+      },
+      {
+        "media_key": "3_2121140682345918464"
+      },
+      {
+        "media_key": "3_2121140682337521664"
+      },
+      {
+        "media_key": "3_2121140682354290688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121140690411507935",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mytshsj: 2.0自介置顶🔝❗️\n\n来找我聊天好吗咪咪咪໒꒰ྀི๑⃙⃘• ·̫ •๑⃙⃘꒱ྀི১\n小帐在此@Mtsyye \n\n#自介 #病み垢さんと繋がりたい #病み垢女子と繋がりたい https://t.co/cR9Ll9k03a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1683,
+        "media_key": "3_2121140682333237248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_ONlkaMAAW_gS.jpg",
+        "width": 1190
+      },
+      {
+        "height": 1087,
+        "media_key": "3_2121140682324889600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_ONlia0AAo_4O.jpg",
+        "width": 828
+      },
+      {
+        "height": 1101,
+        "media_key": "3_2121140682345918464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_ONlnbsAAg5Hh.jpg",
+        "width": 828
+      },
+      {
+        "height": 1442,
+        "media_key": "3_2121140682337521664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_ONllbkAAOuql.jpg",
+        "width": 828
+      },
+      {
+        "height": 1140,
+        "media_key": "3_2121140682354290688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_ONlpbcAAKb5X.jpg",
+        "width": 692
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121140682333237248",
+            "3_2121140682324889600",
+            "3_2121140682345918464",
+            "3_2121140682337521664",
+            "3_2121140682354290688"
+          ],
+          "media_source_tweet_id": [
+            "2121140690411507935",
+            "2121140690411507935",
+            "2121140690411507935",
+            "2121140690411507935",
+            "2121140690411507935"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2121275723914891739",
+        "created_at": "2026-11-13T16:15:18.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:15:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121275723914891739"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 73,
+              "start": 70,
+              "tag": "自介"
+            },
+            {
+              "end": 86,
+              "start": 74,
+              "tag": "病み垢さんと繋がりたい"
+            },
+            {
+              "end": 99,
+              "start": 87,
+              "tag": "病み垢女子と繋がりたい"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2114709422878670848",
+              "start": 3,
+              "username": "Mytshsj"
+            },
+            {
+              "end": 67,
+              "id": "2120881273971585025",
+              "start": 60,
+              "username": "Mtsyye"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 123,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/1",
+              "media_key": "3_2121140682333237248",
+              "start": 100,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 123,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/2",
+              "media_key": "3_2121140682324889600",
+              "start": 100,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 123,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/3",
+              "media_key": "3_2121140682345918464",
+              "start": 100,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 123,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/4",
+              "media_key": "3_2121140682337521664",
+              "start": 100,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 123,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/5",
+              "media_key": "3_2121140682354290688",
+              "start": 100,
+              "url": "https://t.co/cR9Ll9k03a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121275723914891739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121140682333237248"
+          },
+          {
+            "media_key": "3_2121140682324889600"
+          },
+          {
+            "media_key": "3_2121140682345918464"
+          },
+          {
+            "media_key": "3_2121140682337521664"
+          },
+          {
+            "media_key": "3_2121140682354290688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121140690411507935",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mytshsj: 2.0自介置顶🔝❗️\n\n来找我聊天好吗咪咪咪໒꒰ྀི๑⃙⃘• ·̫ •๑⃙⃘꒱ྀི১\n小帐在此@Mtsyye \n\n#自介 #病み垢さんと繋がりたい #病み垢女子と繋がりたい https://t.co/cR9Ll9k03a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121140682333237248",
+            "3_2121140682324889600",
+            "3_2121140682345918464",
+            "3_2121140682337521664",
+            "3_2121140682354290688"
+          ]
+        },
+        "author_id": "2114709422878670848",
+        "conversation_id": "2121140690411507935",
+        "created_at": "2026-11-13T07:18:44.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:18:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121140690411507935"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "自介"
+            },
+            {
+              "end": 73,
+              "start": 61,
+              "tag": "病み垢さんと繋がりたい"
+            },
+            {
+              "end": 86,
+              "start": 74,
+              "tag": "病み垢女子と繋がりたい"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 54,
+              "id": "2120881273971585025",
+              "start": 47,
+              "username": "Mtsyye"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 110,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/1",
+              "media_key": "3_2121140682333237248",
+              "start": 87,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 110,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/2",
+              "media_key": "3_2121140682324889600",
+              "start": 87,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 110,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/3",
+              "media_key": "3_2121140682345918464",
+              "start": 87,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 110,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/4",
+              "media_key": "3_2121140682337521664",
+              "start": 87,
+              "url": "https://t.co/cR9Ll9k03a"
+            },
+            {
+              "display_url": "pic.x.com/cR9Ll9k03a",
+              "end": 110,
+              "expanded_url": "https://x.com/Mytshsj/status/2121140690411507935/photo/5",
+              "media_key": "3_2121140682354290688",
+              "start": 87,
+              "url": "https://t.co/cR9Ll9k03a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121140690411507935",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121140682333237248"
+          },
+          {
+            "media_key": "3_2121140682324889600"
+          },
+          {
+            "media_key": "3_2121140682345918464"
+          },
+          {
+            "media_key": "3_2121140682337521664"
+          },
+          {
+            "media_key": "3_2121140682354290688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 619,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "2.0自介置顶🔝❗️\n\n来找我聊天好吗咪咪咪໒꒰ྀི๑⃙⃘• ·̫ •๑⃙⃘꒱ྀི১\n小帐在此@Mtsyye \n\n#自介 #病み垢さんと繋がりたい #病み垢女子と繋がりたい https://t.co/cR9Ll9k03a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121275723914891739",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 781,
+          "like_count": 46986,
+          "listed_count": 0,
+          "media_count": 404,
+          "tweet_count": 2853
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-26T13:23:42.000Z",
+        "description": "@Mtsyye 小帐在此！大帐老被封",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 7,
+                "start": 0,
+                "username": "Mtsyye"
+              }
+            ]
+          }
+        },
+        "id": "2114709422878670848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121271096477692170",
+        "name": "Myt",
+        "pinned_tweet_id": "2121140690411507935",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114709422878670848/1794554095",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732008132034561/BAqvxHHo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 72,
+          "like_count": 4033,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 249
+        },
+        "url": "",
+        "username": "Mytshsj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-12T14:10:00.000Z",
+        "description": "@Mytshsj 大帐！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 8,
+                "start": 0,
+                "username": "Mytshsj"
+              }
+            ]
+          }
+        },
+        "id": "2120881273971585025",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121187069708173328",
+        "name": "Mtsy",
+        "pinned_tweet_id": "2120894190469157174",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121154259421163521/VSx3KbWz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 45,
+          "like_count": 96,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "Mtsyye",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

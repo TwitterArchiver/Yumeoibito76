@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2111434136837869735",
+    "created_at": "2026-10-17T12:28:21.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T13:28:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111434136837869735"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2068297271020855296",
+          "start": 3,
+          "username": "pg419w"
+        },
+        {
+          "end": 28,
+          "id": "1987410381544054785",
+          "start": 12,
+          "username": "zmiaomiao120430"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111434136837869735",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111371376305258702",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pg419w: @zmiaomiao120430 听吧新征程号角吹响。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2111434136837869735",
+        "created_at": "2026-10-17T12:28:21.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:28:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111434136837869735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2068297271020855296",
+              "start": 3,
+              "username": "pg419w"
+            },
+            {
+              "end": 28,
+              "id": "1987410381544054785",
+              "start": 12,
+              "username": "zmiaomiao120430"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111434136837869735",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111371376305258702",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pg419w: @zmiaomiao120430 听吧新征程号角吹响。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068297271020855296",
+        "conversation_id": "2111332872183599420",
+        "created_at": "2026-10-17T08:18:58.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:18:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111371376305258702"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1987410381544054785",
+              "start": 0,
+              "username": "zmiaomiao120430"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111371376305258702",
+        "in_reply_to_user_id": "1987410381544054785",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3160,
+          "like_count": 54,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111332872183599420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zmiaomiao120430 听吧新征程号角吹响。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2111434145230680379",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 788,
+          "following_count": 710,
+          "like_count": 33677,
+          "listed_count": 0,
+          "media_count": 285,
+          "tweet_count": 1960
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T11:38:30.000Z",
+        "description": "於你而言我是一顆星嗎",
+        "id": "2068297271020855296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111376441250095187",
+        "name": "QQ",
+        "pinned_tweet_id": "2110986646598672730",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068297780158939136/Q_CQSfj0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 64,
+          "like_count": 419,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 50
+        },
+        "url": "",
+        "username": "pg419w",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-09T06:42:28.000Z",
+        "description": "妈妈：@ylohcmElan\n感谢投喂呀(●--●)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "ylohcmElan"
+              }
+            ]
+          }
+        },
+        "id": "1987410381544054785",
+        "is_identity_verified": false,
+        "location": "马斯克的卧室",
+        "most_recent_tweet_id": "2111431261986418912",
+        "name": "穷逼没惹任何人",
+        "pinned_tweet_id": "2095382536851685503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987410381544054785/1786250592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086312659969044480/Tb9CAp7-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 663,
+          "following_count": 80,
+          "like_count": 556,
+          "listed_count": 0,
+          "media_count": 218,
+          "tweet_count": 1156
+        },
+        "url": "",
+        "username": "zmiaomiao120430",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107094395019571555",
+    "created_at": "2026-10-05T13:49:29.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T14:49:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107105898720264276"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2084193735081099264",
+          "start": 0,
+          "username": "Jiaaov_y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107105898720264276",
+    "in_reply_to_user_id": "2084193735081099264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107105724375736642",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jiaaov_y 我大概算中长发吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107094395019571555",
+        "created_at": "2026-10-05T13:49:29.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T14:49:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107105898720264276"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2084193735081099264",
+              "start": 0,
+              "username": "Jiaaov_y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107105898720264276",
+        "in_reply_to_user_id": "2084193735081099264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107105724375736642",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jiaaov_y 我大概算中长发吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084193735081099264",
+        "conversation_id": "2107094395019571555",
+        "created_at": "2026-10-05T13:48:47.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T14:48:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107105724375736642"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107105724375736642",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107094395019571555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 26"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107105898720264276",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 568,
+          "like_count": 24572,
+          "listed_count": 0,
+          "media_count": 201,
+          "tweet_count": 1394
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-03T08:25:25.000Z",
+        "description": "5.28🎂/顺女/友一切/name颜慕或小佳/社交障碍/pjsk/喵斯/中文日文粤语⭕️/英语学习中/NSSI/戒割中/轻度ADHD/💊🔪🚬/pr🉑代/坐标深圳罗湖/假期随机刷新在福田次元小镇/普瑞阿片享受者/非常喜欢物理化学和药理学/免🚪/同类互fo/fo全回",
+        "id": "2084193735081099264",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2107105724375736642",
+        "name": "颜慕（出售普瑞",
+        "pinned_tweet_id": "2105670309739418025",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084193735081099264/1787659992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092223716663103488/2lEwOjBg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 147,
+          "following_count": 143,
+          "like_count": 1522,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 166
+        },
+        "url": "",
+        "username": "Jiaaov_y",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

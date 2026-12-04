@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108459662274424832",
+        "3_2108459683266940928",
+        "3_2108459722412281856",
+        "3_2108459746944819200"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108459768209891769",
+    "created_at": "2026-10-09T07:29:16.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T08:29:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108459768209891769"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 51,
+          "start": 48,
+          "tag": "原味"
+        },
+        {
+          "end": 55,
+          "start": 52,
+          "tag": "黑丝"
+        },
+        {
+          "end": 59,
+          "start": 56,
+          "tag": "白丝"
+        },
+        {
+          "end": 69,
+          "start": 60,
+          "tag": "奶龙大战迷你世界"
+        },
+        {
+          "end": 75,
+          "start": 70,
+          "tag": "MC赢了"
+        },
+        {
+          "end": 83,
+          "start": 76,
+          "tag": "迷你世界抄袭"
+        },
+        {
+          "end": 90,
+          "start": 84,
+          "tag": "合成大奶蛙"
+        },
+        {
+          "end": 98,
+          "start": 91,
+          "tag": "特朗普的内衣"
+        },
+        {
+          "end": 102,
+          "start": 99,
+          "tag": "土豆"
+        },
+        {
+          "end": 106,
+          "start": 103,
+          "tag": "解压"
+        },
+        {
+          "end": 111,
+          "start": 107,
+          "tag": "臭鸡蛋"
+        },
+        {
+          "end": 117,
+          "start": 112,
+          "tag": "头盔妈妈"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/H7ZuoAk2BA",
+          "end": 170,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+          "media_key": "3_2108459662274424832",
+          "start": 147,
+          "url": "https://t.co/H7ZuoAk2BA"
+        },
+        {
+          "display_url": "pic.x.com/H7ZuoAk2BA",
+          "end": 170,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+          "media_key": "3_2108459683266940928",
+          "start": 147,
+          "url": "https://t.co/H7ZuoAk2BA"
+        },
+        {
+          "display_url": "pic.x.com/H7ZuoAk2BA",
+          "end": 170,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+          "media_key": "3_2108459722412281856",
+          "start": 147,
+          "url": "https://t.co/H7ZuoAk2BA"
+        },
+        {
+          "display_url": "pic.x.com/H7ZuoAk2BA",
+          "end": 170,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+          "media_key": "3_2108459746944819200",
+          "start": 147,
+          "url": "https://t.co/H7ZuoAk2BA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108459768209891769",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108459662274424832"
+      },
+      {
+        "media_key": "3_2108459683266940928"
+      },
+      {
+        "media_key": "3_2108459722412281856"
+      },
+      {
+        "media_key": "3_2108459746944819200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "出以下四对袜子  没有特殊含义没有明星亲签，特朗普没穿过高市早苗没穿过，只有我穿过  有意dm\n#原味 #黑丝 #白丝 #奶龙大战迷你世界 #MC赢了 #迷你世界抄袭 #合成大奶蛙 #特朗普的内衣 #土豆 #解压 #臭鸡蛋 #头盔妈妈 \n我不是开玩笑的我真的缺钱了我真的出原味以上照片都是本人 https://t.co/H7ZuoAk2BA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 639,
+        "media_key": "3_2108459662274424832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULA5EkbcAAA-e6.jpg",
+        "width": 1079
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2108459683266940928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULA6Sxb0AAV3m7.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2108459722412281856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULA8kmaUAAl2_q.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3140,
+        "media_key": "3_2108459746944819200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULA9__bIAAnqLl.jpg",
+        "width": 2284
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108459662274424832",
+            "3_2108459683266940928",
+            "3_2108459722412281856",
+            "3_2108459746944819200"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108459768209891769",
+        "created_at": "2026-10-09T07:29:16.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T08:29:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108459768209891769"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 48,
+              "tag": "原味"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "黑丝"
+            },
+            {
+              "end": 59,
+              "start": 56,
+              "tag": "白丝"
+            },
+            {
+              "end": 69,
+              "start": 60,
+              "tag": "奶龙大战迷你世界"
+            },
+            {
+              "end": 75,
+              "start": 70,
+              "tag": "MC赢了"
+            },
+            {
+              "end": 83,
+              "start": 76,
+              "tag": "迷你世界抄袭"
+            },
+            {
+              "end": 90,
+              "start": 84,
+              "tag": "合成大奶蛙"
+            },
+            {
+              "end": 98,
+              "start": 91,
+              "tag": "特朗普的内衣"
+            },
+            {
+              "end": 102,
+              "start": 99,
+              "tag": "土豆"
+            },
+            {
+              "end": 106,
+              "start": 103,
+              "tag": "解压"
+            },
+            {
+              "end": 111,
+              "start": 107,
+              "tag": "臭鸡蛋"
+            },
+            {
+              "end": 117,
+              "start": 112,
+              "tag": "头盔妈妈"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/H7ZuoAk2BA",
+              "end": 170,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+              "media_key": "3_2108459662274424832",
+              "start": 147,
+              "url": "https://t.co/H7ZuoAk2BA"
+            },
+            {
+              "display_url": "pic.x.com/H7ZuoAk2BA",
+              "end": 170,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+              "media_key": "3_2108459683266940928",
+              "start": 147,
+              "url": "https://t.co/H7ZuoAk2BA"
+            },
+            {
+              "display_url": "pic.x.com/H7ZuoAk2BA",
+              "end": 170,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+              "media_key": "3_2108459722412281856",
+              "start": 147,
+              "url": "https://t.co/H7ZuoAk2BA"
+            },
+            {
+              "display_url": "pic.x.com/H7ZuoAk2BA",
+              "end": 170,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108459768209891769/photo/1",
+              "media_key": "3_2108459746944819200",
+              "start": 147,
+              "url": "https://t.co/H7ZuoAk2BA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108459768209891769",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108459662274424832"
+          },
+          {
+            "media_key": "3_2108459683266940928"
+          },
+          {
+            "media_key": "3_2108459722412281856"
+          },
+          {
+            "media_key": "3_2108459746944819200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "出以下四对袜子  没有特殊含义没有明星亲签，特朗普没穿过高市早苗没穿过，只有我穿过  有意dm\n#原味 #黑丝 #白丝 #奶龙大战迷你世界 #MC赢了 #迷你世界抄袭 #合成大奶蛙 #特朗普的内衣 #土豆 #解压 #臭鸡蛋 #头盔妈妈 \n我不是开玩笑的我真的缺钱了我真的出原味以上照片都是本人 https://t.co/H7ZuoAk2BA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108459768209891769",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 614,
+          "following_count": 605,
+          "like_count": 27877,
+          "listed_count": 0,
+          "media_count": 240,
+          "tweet_count": 1652
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

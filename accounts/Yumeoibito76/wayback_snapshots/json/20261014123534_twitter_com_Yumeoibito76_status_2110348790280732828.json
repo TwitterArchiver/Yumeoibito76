@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2110348790280732828",
+    "created_at": "2026-10-14T12:35:34.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T13:35:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110348790280732828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2100455535296532480",
+          "start": 3,
+          "username": "Nininadesu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110348790280732828",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110343658948194574",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nininadesu: 唉我真的有点难受了的说。因为感觉一些招聘的感觉就黑奴来的，但是想到这样子也会有人去做就特别难受，太卷了。。但是又没办法怪那些人，大家都要存活，这个社会好残酷呀。到底为什么要进化呀。不要有工作学习这种鬼东西呀。大家一起摘果子好吗？我愿意分一半给你的…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 814,
+        "media_key": "3_2110343651847290880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlyXspbwAACMsP.jpg",
+        "width": 1052
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2110348790280732828",
+        "created_at": "2026-10-14T12:35:34.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T13:35:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110348790280732828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2100455535296532480",
+              "start": 3,
+              "username": "Nininadesu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110348790280732828",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110343658948194574",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nininadesu: 唉我真的有点难受了的说。因为感觉一些招聘的感觉就黑奴来的，但是想到这样子也会有人去做就特别难受，太卷了。。但是又没办法怪那些人，大家都要存活，这个社会好残酷呀。到底为什么要进化呀。不要有工作学习这种鬼东西呀。大家一起摘果子好吗？我愿意分一半给你的…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110343651847290880"
+          ]
+        },
+        "author_id": "2100455535296532480",
+        "conversation_id": "2110343658948194574",
+        "created_at": "2026-10-14T12:15:11.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T13:15:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110343658948194574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eGbGHu9K3t",
+              "end": 147,
+              "expanded_url": "https://x.com/Nininadesu/status/2110343658948194574/photo/1",
+              "media_key": "3_2110343651847290880",
+              "start": 124,
+              "url": "https://t.co/eGbGHu9K3t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110343658948194574",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110343651847290880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 93,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "唉我真的有点难受了的说。因为感觉一些招聘的感觉就黑奴来的，但是想到这样子也会有人去做就特别难受，太卷了。。但是又没办法怪那些人，大家都要存活，这个社会好残酷呀。到底为什么要进化呀。不要有工作学习这种鬼东西呀。大家一起摘果子好吗？我愿意分一半给你的 https://t.co/eGbGHu9K3t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2110348790280732828",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 671,
+          "like_count": 31759,
+          "listed_count": 0,
+          "media_count": 276,
+          "tweet_count": 1876
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T05:24:36.000Z",
+        "description": "名前は:仁仁菜、１９歳、中国人／日本のアニメ・文化が好き／JLPT勉強中／将来は日本で働く予定／#ガルクラ 一生推し／うつ病持ちです／🍡 @",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 53,
+                "start": 48,
+                "tag": "ガルクラ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/2390878368",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/2390878368",
+                "start": 0,
+                "url": "https://t.co/yu9VHY2DaE"
+              }
+            ]
+          }
+        },
+        "id": "2100455535296532480",
+        "is_identity_verified": true,
+        "location": "江蘇省 蘇州市",
+        "most_recent_tweet_id": "2110343658948194574",
+        "name": "カワサキ仁仁菜🦔",
+        "pinned_tweet_id": "2108956318811992407",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100455535296532480/1791466896",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109912001631928320/AF5Hnq4N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 836,
+          "following_count": 663,
+          "like_count": 2791,
+          "listed_count": 1,
+          "media_count": 23,
+          "tweet_count": 65
+        },
+        "url": "https://t.co/yu9VHY2DaE",
+        "username": "Nininadesu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108263240572829696",
+        "3_2108263240585318400",
+        "3_2108263240555958272"
+      ],
+      "media_source_tweet_id": [
+        "2108265015266697536",
+        "2108265015266697536",
+        "2108265015266697536"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108409955426677229",
+    "created_at": "2026-10-09T04:11:20.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T05:11:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108409955426677229"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1559445629004300290",
+          "start": 3,
+          "username": "nomi9724"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kYEb0Up5Wq",
+          "end": 135,
+          "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+          "media_key": "3_2108263240572829696",
+          "start": 112,
+          "url": "https://t.co/kYEb0Up5Wq"
+        },
+        {
+          "display_url": "pic.x.com/kYEb0Up5Wq",
+          "end": 135,
+          "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+          "media_key": "3_2108263240585318400",
+          "start": 112,
+          "url": "https://t.co/kYEb0Up5Wq"
+        },
+        {
+          "display_url": "pic.x.com/kYEb0Up5Wq",
+          "end": 135,
+          "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+          "media_key": "3_2108263240555958272",
+          "start": 112,
+          "url": "https://t.co/kYEb0Up5Wq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108409955426677229",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108263240572829696"
+      },
+      {
+        "media_key": "3_2108263240585318400"
+      },
+      {
+        "media_key": "3_2108263240555958272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108265015266697536",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nomi9724: 再提醒下大家注意下跨圈伪人/机器人，虽然已经有很多人提过了。\n\n简短版：三句话不离胸、发“长胸药药商QQ”、每条推文都带着标签引流的账号，不是真人。\n\n详细分析，它们都有相同的运营模式：\n1.… https://t.co/kYEb0Up5Wq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2108263240572829696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUIOP0tbgAAhmet.jpg",
+        "width": 596
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2108263240585318400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUIOP0waEAAjycu.jpg",
+        "width": 530
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2108263240555958272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUIOP0paEAAGzo6.jpg",
+        "width": 702
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108263240572829696",
+            "3_2108263240585318400",
+            "3_2108263240555958272"
+          ],
+          "media_source_tweet_id": [
+            "2108265015266697536",
+            "2108265015266697536",
+            "2108265015266697536"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108409955426677229",
+        "created_at": "2026-10-09T04:11:20.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T05:11:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108409955426677229"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1559445629004300290",
+              "start": 3,
+              "username": "nomi9724"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kYEb0Up5Wq",
+              "end": 135,
+              "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+              "media_key": "3_2108263240572829696",
+              "start": 112,
+              "url": "https://t.co/kYEb0Up5Wq"
+            },
+            {
+              "display_url": "pic.x.com/kYEb0Up5Wq",
+              "end": 135,
+              "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+              "media_key": "3_2108263240585318400",
+              "start": 112,
+              "url": "https://t.co/kYEb0Up5Wq"
+            },
+            {
+              "display_url": "pic.x.com/kYEb0Up5Wq",
+              "end": 135,
+              "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+              "media_key": "3_2108263240555958272",
+              "start": 112,
+              "url": "https://t.co/kYEb0Up5Wq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108409955426677229",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108263240572829696"
+          },
+          {
+            "media_key": "3_2108263240585318400"
+          },
+          {
+            "media_key": "3_2108263240555958272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108265015266697536",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nomi9724: 再提醒下大家注意下跨圈伪人/机器人，虽然已经有很多人提过了。\n\n简短版：三句话不离胸、发“长胸药药商QQ”、每条推文都带着标签引流的账号，不是真人。\n\n详细分析，它们都有相同的运营模式：\n1.… https://t.co/kYEb0Up5Wq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108263240572829696",
+            "3_2108263240585318400",
+            "3_2108263240555958272"
+          ]
+        },
+        "author_id": "1559445629004300290",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108265015266697536",
+        "created_at": "2026-10-08T18:35:23.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T19:28:23.000Z",
+          "edits_remaining": 2,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108263250953740439",
+          "2108263401302675531",
+          "2108264560570638818",
+          "2108265015266697536"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kYEb0Up5Wq",
+              "end": 120,
+              "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+              "media_key": "3_2108263240572829696",
+              "start": 97,
+              "url": "https://t.co/kYEb0Up5Wq"
+            },
+            {
+              "display_url": "pic.x.com/kYEb0Up5Wq",
+              "end": 120,
+              "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+              "media_key": "3_2108263240585318400",
+              "start": 97,
+              "url": "https://t.co/kYEb0Up5Wq"
+            },
+            {
+              "display_url": "pic.x.com/kYEb0Up5Wq",
+              "end": 120,
+              "expanded_url": "https://x.com/nomi9724/status/2108265015266697536/photo/1",
+              "media_key": "3_2108263240555958272",
+              "start": 97,
+              "url": "https://t.co/kYEb0Up5Wq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108265015266697536",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108263240572829696"
+          },
+          {
+            "media_key": "3_2108263240585318400"
+          },
+          {
+            "media_key": "3_2108263240555958272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "再提醒下大家注意下跨圈伪人/机器人，虽然已经有很多人提过了。\n\n简短版：三句话不离胸、发“长胸药药商QQ”、每条推文都带着标签引流的账号，不是真人。\n\n详细分析，它们都有相同的运营模式：\n1. 主要推文是发送“自己胸部”的图片（实际上估计是从某个顺女那里偷的图），其他的“困境”、“hrt前后对比”、“父母反对”全都在拐弯抹角地提到自己的胸。活的mtf，会分享自己gd、ge、心理状态、现实生活、家庭矛盾、在学业和工作中状况如何，不会每条推文都晒一下自己的胸部；而这些账号几乎不会发类似内容。\n2. 当有真人或者其他机器人问起“如何长胸”，它们就会发送一个糖商QQ，说推荐“长胸药”。真的mtf，有人在做糖商，有人甚至在收门槛、“援交、全国可飞”，但都没有像这样“推荐药商QQ”的。\n3. 这些账号甚至有的和VPN机器人一样，会看似正常地回复他人的推文。\n4. 这些账号的推文大多带有标签，而真人这些账号很少这么做。带标签的目的是什么？引流。\n5. 这些账号的简介很仿真，却常常提到“互fo”而实际上follower远多于gollowing。\n6. 这些账号大多非常旧，有的可以翻到十几年前的早期推文，早期推文都不是中文。看上去这是在盗号和抗风控下产生的模式。\n\n看上去背后应该有一个药商/诈骗/钓鱼团伙，这种模式有很强的运营痕迹。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 3474,
+          "like_count": 86,
+          "quote_count": 2,
+          "reply_count": 10,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "再提醒下大家注意下跨圈伪人/机器人，虽然已经有很多人提过了。\n\n简短版：三句话不离胸、发“长胸药药商QQ”、每条推文都带着标签引流的账号，不是真人。\n\n详细分析，它们都有相同的运营模式：\n1. https://t.co/kYEb0Up5Wq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108409955426677229",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 609,
+          "following_count": 601,
+          "like_count": 27537,
+          "listed_count": 0,
+          "media_count": 236,
+          "tweet_count": 1626
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-16T07:43:26.000Z",
+        "description": "05年生丨指派男丨任意代词丨自称功能健全丨回fo，但不回fo纯盈利账号丨羡慕mtf丨repper暂不翻车丨性取向不明丨疑似AuDHD丨INFJ丨倒错主体丨不墙内不线下丨碎片化文史哲丨不太会安慰人丨擅长自我欺骗丨前进！丨\n\n天堂必须是倒置的\n\n匿名信箱：https://t.co/sjR6C4qhID",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nomi9742",
+                "end": 149,
+                "expanded_url": "https://ngl.link/nomi9742",
+                "start": 126,
+                "url": "https://t.co/sjR6C4qhID"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "example.com",
+                "end": 23,
+                "expanded_url": "http://example.com",
+                "start": 0,
+                "url": "https://t.co/wrSlQRFyOc"
+              }
+            ]
+          }
+        },
+        "id": "1559445629004300290",
+        "is_identity_verified": false,
+        "location": "墙内",
+        "most_recent_tweet_id": "2108406769227862350",
+        "name": "Nomi9724🏳️",
+        "pinned_tweet_id": "2108265015266697536",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100686683297771520/EtUHwGp1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 1415,
+          "like_count": 6812,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 1059
+        },
+        "url": "https://t.co/wrSlQRFyOc",
+        "username": "nomi9724",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

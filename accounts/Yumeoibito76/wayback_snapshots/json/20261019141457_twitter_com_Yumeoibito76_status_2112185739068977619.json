@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2112185739068977619",
+    "created_at": "2026-10-19T14:14:57.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:14:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112185739068977619"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Yumeoibito76/s…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/Yumeoibito76/status/2112184125914566780",
+          "start": 4,
+          "url": "https://t.co/FsTy7KXcvC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112185739068977619",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112184125914566780",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "求扩散 https://t.co/FsTy7KXcvC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2412,
+        "media_key": "3_2112182455860080640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_6wLZaMAAuBME.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2112182481764196352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_6xr5boAA5aex.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2112182505466220544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_6zEMb0AAw8SM.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2112182536122355712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_602ZbUAAtkT2.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112185739068977619",
+        "created_at": "2026-10-19T14:14:57.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:14:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112185739068977619"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Yumeoibito76/s…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/Yumeoibito76/status/2112184125914566780",
+              "start": 4,
+              "url": "https://t.co/FsTy7KXcvC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112185739068977619",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112184125914566780",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "求扩散 https://t.co/FsTy7KXcvC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112182455860080640",
+            "3_2112182481764196352",
+            "3_2112182505466220544",
+            "3_2112182536122355712"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112184125914566780",
+        "created_at": "2026-10-19T14:08:32.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:08:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112184125914566780"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/L3cXD1STaw",
+              "end": 112,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2112184125914566780/photo/1",
+              "media_key": "3_2112182455860080640",
+              "start": 89,
+              "url": "https://t.co/L3cXD1STaw"
+            },
+            {
+              "display_url": "pic.x.com/L3cXD1STaw",
+              "end": 112,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2112184125914566780/photo/1",
+              "media_key": "3_2112182481764196352",
+              "start": 89,
+              "url": "https://t.co/L3cXD1STaw"
+            },
+            {
+              "display_url": "pic.x.com/L3cXD1STaw",
+              "end": 112,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2112184125914566780/photo/1",
+              "media_key": "3_2112182505466220544",
+              "start": 89,
+              "url": "https://t.co/L3cXD1STaw"
+            },
+            {
+              "display_url": "pic.x.com/L3cXD1STaw",
+              "end": 112,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2112184125914566780/photo/1",
+              "media_key": "3_2112182536122355712",
+              "start": 89,
+              "url": "https://t.co/L3cXD1STaw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112184125914566780",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112182455860080640"
+          },
+          {
+            "media_key": "3_2112182481764196352"
+          },
+          {
+            "media_key": "3_2112182505466220544"
+          },
+          {
+            "media_key": "3_2112182536122355712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "有人联系得到这个人吗，好像失踪几天了，然后今天还是昨天我看他QQ显示的手机电量从百分之一变成没有了，就是没电了也没充，一直到现在都是没电的状态，可能是手机坏了或者又自杀了（？） https://t.co/L3cXD1STaw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112185739068977619",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 737,
+          "like_count": 35315,
+          "listed_count": 0,
+          "media_count": 297,
+          "tweet_count": 2080
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

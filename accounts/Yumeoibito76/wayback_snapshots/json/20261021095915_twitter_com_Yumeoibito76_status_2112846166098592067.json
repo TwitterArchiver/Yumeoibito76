@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112803023512915968"
+      ],
+      "media_source_tweet_id": [
+        "2112803045226823985"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Pudding",
+          "id": "864561121675563008",
+          "name": "Pudding"
+        }
+      }
+    ],
+    "conversation_id": "2112846166098592067",
+    "created_at": "2026-10-21T09:59:15.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T10:59:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112846166098592067"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1161686729234849793",
+          "start": 3,
+          "username": "usaprn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/n0IKRpxMbh",
+          "end": 49,
+          "expanded_url": "https://x.com/usaprn/status/2112803045226823985/video/1",
+          "media_key": "13_2112803023512915968",
+          "start": 26,
+          "url": "https://t.co/n0IKRpxMbh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112846166098592067",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2112803023512915968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 177
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112803045226823985",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @usaprn: 頭撫でてと甘えるプリン🐰🍮 https://t.co/n0IKRpxMbh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13613,
+        "height": 720,
+        "media_key": "13_2112803023512915968",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112803023512915968/img/8nEriwhvFmJ5Wiki.jpg",
+        "public_metrics": {
+          "view_count": 3647
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112803023512915968/vid/avc1/348x270/aK97ZNg72IJOlsUn.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112803023512915968/vid/avc1/464x360/VCOQppkZfJxxfDQo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112803023512915968/vid/avc1/930x720/KeE1gS-8euLBBzAH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112803023512915968/pl/302oZsvDi5nfHE-o.m3u8"
+          }
+        ],
+        "width": 930
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112803023512915968"
+          ],
+          "media_source_tweet_id": [
+            "2112803045226823985"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pudding",
+              "id": "864561121675563008",
+              "name": "Pudding"
+            }
+          }
+        ],
+        "conversation_id": "2112846166098592067",
+        "created_at": "2026-10-21T09:59:15.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T10:59:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112846166098592067"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1161686729234849793",
+              "start": 3,
+              "username": "usaprn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/n0IKRpxMbh",
+              "end": 49,
+              "expanded_url": "https://x.com/usaprn/status/2112803045226823985/video/1",
+              "media_key": "13_2112803023512915968",
+              "start": 26,
+              "url": "https://t.co/n0IKRpxMbh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112846166098592067",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112803023512915968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 177
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112803045226823985",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @usaprn: 頭撫でてと甘えるプリン🐰🍮 https://t.co/n0IKRpxMbh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112803023512915968"
+          ]
+        },
+        "author_id": "1161686729234849793",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pudding",
+              "id": "864561121675563008",
+              "name": "Pudding"
+            }
+          }
+        ],
+        "conversation_id": "2112803045226823985",
+        "created_at": "2026-10-21T07:07:54.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:07:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112803045226823985"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n0IKRpxMbh",
+              "end": 37,
+              "expanded_url": "https://x.com/usaprn/status/2112803045226823985/video/1",
+              "media_key": "13_2112803023512915968",
+              "start": 14,
+              "url": "https://t.co/n0IKRpxMbh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112803045226823985",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112803023512915968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 11455,
+          "like_count": 1028,
+          "quote_count": 11,
+          "reply_count": 0,
+          "retweet_count": 177
+        },
+        "reply_settings": "everyone",
+        "text": "頭撫でてと甘えるプリン🐰🍮 https://t.co/n0IKRpxMbh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112846166098592067",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 839,
+          "following_count": 755,
+          "like_count": 36534,
+          "listed_count": 0,
+          "media_count": 307,
+          "tweet_count": 2155
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-14T17:11:14.000Z",
+        "description": "🐰ホーランドロップ♂\n🎂2024年2月14日",
+        "id": "1161686729234849793",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112803045226823985",
+        "name": "おいしいプリン",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1161686729234849793/1713510023",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031140336190578689/OC9cX_zk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2366,
+          "following_count": 410,
+          "like_count": 6090,
+          "listed_count": 18,
+          "media_count": 678,
+          "tweet_count": 1188
+        },
+        "url": "",
+        "username": "usaprn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

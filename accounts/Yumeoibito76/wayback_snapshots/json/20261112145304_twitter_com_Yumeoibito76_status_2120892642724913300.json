@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2120785650152882426",
+    "created_at": "2026-11-12T14:53:04.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T15:53:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120892642724913300"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114973531176112128",
+          "start": 0,
+          "username": "Yuki1161_pcpy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120892642724913300",
+    "in_reply_to_user_id": "2114973531176112128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120785650152882426",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pcpy 马上要见到爱的人了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2120785650152882426",
+        "created_at": "2026-11-12T14:53:04.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:53:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120892642724913300"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114973531176112128",
+              "start": 0,
+              "username": "Yuki1161_pcpy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120892642724913300",
+        "in_reply_to_user_id": "2114973531176112128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120785650152882426",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pcpy 马上要见到爱的人了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114973531176112128",
+        "conversation_id": "2120785650152882426",
+        "created_at": "2026-11-12T07:47:55.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:47:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120785650152882426"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120785650152882426",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1282,
+          "like_count": 39,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "12t感康 250ml碘伏送服"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2120892642724913300",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 936,
+          "following_count": 770,
+          "like_count": 46232,
+          "listed_count": 0,
+          "media_count": 393,
+          "tweet_count": 2739
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/爱人 @Cecey33\n🐱💊🔪🩸📷/混乱中立/欢迎探讨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/RSnRV8boVj"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2120785650152882426",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1794128113",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119461316771688448/0e8ISQeT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 206,
+          "like_count": 18,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 33
+        },
+        "url": "https://t.co/RSnRV8boVj",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

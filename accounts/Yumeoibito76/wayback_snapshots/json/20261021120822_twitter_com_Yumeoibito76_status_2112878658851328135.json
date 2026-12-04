@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2112878658851328135",
+    "created_at": "2026-10-21T12:08:22.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T13:08:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112878658851328135"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 137,
+          "start": 133,
+          "tag": "门槛妹"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2096494030704259072",
+          "start": 3,
+          "username": "aranumono"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112878658851328135",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112850089303810312",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aranumono: 我是音🤍oder 精神状态不稳定\n我需要钱买药...才能变得正常一点拜托了\n\n🚪相关 好友位66r\n只收口令 开放pyq被动回消息\n绿色程度无固定...根据投喂多少决定 投喂越多小音能做的就越多哦\n\n(›´ω`‹ )欢迎同类互转互fo\n#门槛妹 #…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112850077370953728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJZ83VaMAA35xo.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112850077354184705",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJZ83RaUAETKgb.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112850077371047936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJZ83VboAAY3ai.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112850077358444546",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJZ83SbUAIX4LF.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112878658851328135",
+        "created_at": "2026-10-21T12:08:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T13:08:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112878658851328135"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 137,
+              "start": 133,
+              "tag": "门槛妹"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2096494030704259072",
+              "start": 3,
+              "username": "aranumono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112878658851328135",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112850089303810312",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aranumono: 我是音🤍oder 精神状态不稳定\n我需要钱买药...才能变得正常一点拜托了\n\n🚪相关 好友位66r\n只收口令 开放pyq被动回消息\n绿色程度无固定...根据投喂多少决定 投喂越多小音能做的就越多哦\n\n(›´ω`‹ )欢迎同类互转互fo\n#门槛妹 #…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112850077370953728",
+            "3_2112850077354184705",
+            "3_2112850077371047936",
+            "3_2112850077358444546"
+          ]
+        },
+        "author_id": "2096494030704259072",
+        "conversation_id": "2112850089303810312",
+        "created_at": "2026-10-21T10:14:50.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:14:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112850089303810312"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 122,
+              "start": 118,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 127,
+              "start": 123,
+              "tag": "餐券妹"
+            },
+            {
+              "end": 132,
+              "start": 128,
+              "tag": "sub"
+            },
+            {
+              "end": 137,
+              "start": 133,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 142,
+              "start": 138,
+              "tag": "妈妈活"
+            },
+            {
+              "end": 146,
+              "start": 143,
+              "tag": "门槛"
+            },
+            {
+              "end": 150,
+              "start": 147,
+              "tag": "入门"
+            },
+            {
+              "end": 154,
+              "start": 151,
+              "tag": "半绿"
+            },
+            {
+              "end": 158,
+              "start": 155,
+              "tag": "纯绿"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UEFJj0K7zb",
+              "end": 182,
+              "expanded_url": "https://x.com/aranumono/status/2112850089303810312/photo/1",
+              "media_key": "3_2112850077370953728",
+              "start": 159,
+              "url": "https://t.co/UEFJj0K7zb"
+            },
+            {
+              "display_url": "pic.x.com/UEFJj0K7zb",
+              "end": 182,
+              "expanded_url": "https://x.com/aranumono/status/2112850089303810312/photo/1",
+              "media_key": "3_2112850077354184705",
+              "start": 159,
+              "url": "https://t.co/UEFJj0K7zb"
+            },
+            {
+              "display_url": "pic.x.com/UEFJj0K7zb",
+              "end": 182,
+              "expanded_url": "https://x.com/aranumono/status/2112850089303810312/photo/1",
+              "media_key": "3_2112850077371047936",
+              "start": 159,
+              "url": "https://t.co/UEFJj0K7zb"
+            },
+            {
+              "display_url": "pic.x.com/UEFJj0K7zb",
+              "end": 182,
+              "expanded_url": "https://x.com/aranumono/status/2112850089303810312/photo/1",
+              "media_key": "3_2112850077358444546",
+              "start": 159,
+              "url": "https://t.co/UEFJj0K7zb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112850089303810312",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112850077370953728"
+          },
+          {
+            "media_key": "3_2112850077354184705"
+          },
+          {
+            "media_key": "3_2112850077371047936"
+          },
+          {
+            "media_key": "3_2112850077358444546"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 185,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我是音🤍oder 精神状态不稳定\n我需要钱买药...才能变得正常一点拜托了\n\n🚪相关 好友位66r\n只收口令 开放pyq被动回消息\n绿色程度无固定...根据投喂多少决定 投喂越多小音能做的就越多哦\n\n(›´ω`‹ )欢迎同类互转互fo\n#门槛妹 #餐券妹 #sub #爸爸活 #妈妈活 #门槛 #入门 #半绿 #纯绿 https://t.co/UEFJj0K7zb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112878658851328135",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 839,
+          "following_count": 757,
+          "like_count": 36678,
+          "listed_count": 0,
+          "media_count": 308,
+          "tweet_count": 2158
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-06T07:04:07.000Z",
+        "description": "我是音\n\n🚪66只回口令\n精力非常低...任何问题过门回复谢谢",
+        "id": "2096494030704259072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112874370297450985",
+        "name": "無邪気少女肉汁",
+        "pinned_tweet_id": "2112850089303810312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096494030704259072/1788678371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096494892021342208/5E5RXuyK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 57,
+          "like_count": 376,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 112
+        },
+        "url": "",
+        "username": "aranumono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

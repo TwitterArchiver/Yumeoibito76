@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2111488274393178371",
+    "created_at": "2026-10-17T16:03:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:03:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111488274393178371"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1805978078914723840",
+          "start": 3,
+          "username": "DogDie_three"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/TNWx3",
+          "end": 139,
+          "start": 121,
+          "url": "https://t.co/TNWx3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111488274393178371",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105737700783579271",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DogDie_three: 我是了了呀，44互fo\n我好久没弄这个了不知道有没有人，如果能转发一下的话大感谢aa\n想要餐券、地雷、画画、日乙\n后面是一些我的画呀，嗯…我会发一些割、磕、负能等等\n反正就是好想有人来找玩啊…可以给你画画 https://t.co/TNWx3…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1344,
+        "media_key": "3_2105737694320230400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkVRrwbgAAffQo.jpg",
+        "width": 1021
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2105737694303354881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkVRrsaAAEKSBq.jpg",
+        "width": 1546
+      },
+      {
+        "height": 675,
+        "media_key": "3_2105737694294982656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkVRrqaQAAhgiM.jpg",
+        "width": 726
+      },
+      {
+        "height": 1006,
+        "media_key": "3_2105737694278270976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkVRrmbQAAaTzN.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2111488274393178371",
+        "created_at": "2026-10-17T16:03:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:03:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111488274393178371"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1805978078914723840",
+              "start": 3,
+              "username": "DogDie_three"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/TNWx3",
+              "end": 139,
+              "start": 121,
+              "url": "https://t.co/TNWx3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111488274393178371",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105737700783579271",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DogDie_three: 我是了了呀，44互fo\n我好久没弄这个了不知道有没有人，如果能转发一下的话大感谢aa\n想要餐券、地雷、画画、日乙\n后面是一些我的画呀，嗯…我会发一些割、磕、负能等等\n反正就是好想有人来找玩啊…可以给你画画 https://t.co/TNWx3…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105737694320230400",
+            "3_2105737694303354881",
+            "3_2105737694294982656",
+            "3_2105737694278270976"
+          ]
+        },
+        "author_id": "1805978078914723840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105737700783579271",
+        "created_at": "2026-10-01T19:12:45.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T20:12:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105737700783579271"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TNWx3SsPKC",
+              "end": 126,
+              "expanded_url": "https://x.com/DogDie_three/status/2105737700783579271/photo/1",
+              "media_key": "3_2105737694320230400",
+              "start": 103,
+              "url": "https://t.co/TNWx3SsPKC"
+            },
+            {
+              "display_url": "pic.x.com/TNWx3SsPKC",
+              "end": 126,
+              "expanded_url": "https://x.com/DogDie_three/status/2105737700783579271/photo/1",
+              "media_key": "3_2105737694303354881",
+              "start": 103,
+              "url": "https://t.co/TNWx3SsPKC"
+            },
+            {
+              "display_url": "pic.x.com/TNWx3SsPKC",
+              "end": 126,
+              "expanded_url": "https://x.com/DogDie_three/status/2105737700783579271/photo/1",
+              "media_key": "3_2105737694294982656",
+              "start": 103,
+              "url": "https://t.co/TNWx3SsPKC"
+            },
+            {
+              "display_url": "pic.x.com/TNWx3SsPKC",
+              "end": 126,
+              "expanded_url": "https://x.com/DogDie_three/status/2105737700783579271/photo/1",
+              "media_key": "3_2105737694278270976",
+              "start": 103,
+              "url": "https://t.co/TNWx3SsPKC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105737700783579271",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105737694320230400"
+          },
+          {
+            "media_key": "3_2105737694303354881"
+          },
+          {
+            "media_key": "3_2105737694294982656"
+          },
+          {
+            "media_key": "3_2105737694278270976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5900,
+          "like_count": 74,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "我是了了呀，44互fo\n我好久没弄这个了不知道有没有人，如果能转发一下的话大感谢aa\n想要餐券、地雷、画画、日乙\n后面是一些我的画呀，嗯…我会发一些割、磕、负能等等\n反正就是好想有人来找玩啊…可以给你画画 https://t.co/TNWx3SsPKC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2111488274393178371",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 789,
+          "following_count": 711,
+          "like_count": 33969,
+          "listed_count": 0,
+          "media_count": 286,
+          "tweet_count": 1974
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T14:55:14.000Z",
+        "description": "給我煙，給我藥",
+        "id": "1805978078914723840",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2111395460204343783",
+        "name": "咽下我的衣冠冢",
+        "pinned_tweet_id": "2105737700783579271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805978078914723840/1719413972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805978249018920960/rE6iae4O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 310,
+          "like_count": 3502,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 1128
+        },
+        "url": "",
+        "username": "DogDie_three",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

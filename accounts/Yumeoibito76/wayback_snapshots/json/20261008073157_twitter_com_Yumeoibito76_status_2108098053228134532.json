@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107865825311137792"
+      ],
+      "media_source_tweet_id": [
+        "2107865882403979273"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108098053228134532",
+    "created_at": "2026-10-08T07:31:57.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T08:31:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108098053228134532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2095672813944492032",
+          "start": 3,
+          "username": "naipowapepe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/k83tJnUfX2",
+          "end": 47,
+          "expanded_url": "https://x.com/naipowapepe/status/2107865882403979273/video/1",
+          "media_key": "13_2107865825311137792",
+          "start": 24,
+          "url": "https://t.co/k83tJnUfX2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108098053228134532",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2107865825311137792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107865882403979273",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @naipowapepe: 《断臂奶蛙》 https://t.co/k83tJnUfX2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33250,
+        "height": 966,
+        "media_key": "13_2107865825311137792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107865825311137792/img/8Zn_vKVlZnxwLMxv.jpg",
+        "public_metrics": {
+          "view_count": 2601
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107865825311137792/vid/avc1/320x428/STIawlWBXSnkAty7.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107865825311137792/vid/avc1/480x644/odQ_RLHeZbDejYET.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107865825311137792/vid/avc1/720x966/TMY5l_T1vWfKytZm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107865825311137792/pl/EvhtidbKWPONvtpn.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107865825311137792"
+          ],
+          "media_source_tweet_id": [
+            "2107865882403979273"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108098053228134532",
+        "created_at": "2026-10-08T07:31:57.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T08:31:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108098053228134532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2095672813944492032",
+              "start": 3,
+              "username": "naipowapepe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k83tJnUfX2",
+              "end": 47,
+              "expanded_url": "https://x.com/naipowapepe/status/2107865882403979273/video/1",
+              "media_key": "13_2107865825311137792",
+              "start": 24,
+              "url": "https://t.co/k83tJnUfX2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108098053228134532",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107865825311137792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107865882403979273",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @naipowapepe: 《断臂奶蛙》 https://t.co/k83tJnUfX2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107865825311137792"
+          ]
+        },
+        "author_id": "2095672813944492032",
+        "conversation_id": "2107865882403979273",
+        "created_at": "2026-10-07T16:09:23.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T17:09:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107865882403979273"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k83tJnUfX2",
+              "end": 30,
+              "expanded_url": "https://x.com/naipowapepe/status/2107865882403979273/video/1",
+              "media_key": "13_2107865825311137792",
+              "start": 7,
+              "url": "https://t.co/k83tJnUfX2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107865882403979273",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107865825311137792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 4364,
+          "like_count": 95,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "《断臂奶蛙》 https://t.co/k83tJnUfX2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108098053228134532",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 591,
+          "like_count": 26925,
+          "listed_count": 0,
+          "media_count": 223,
+          "tweet_count": 1561
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-04T00:39:32.000Z",
+        "description": "生母弃我，胞兄厌我，世人笑我，似龙非龙，似蛙非蛙，消我泱泱三千恨",
+        "id": "2095672813944492032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108097963470008596",
+        "name": "奶破蛙",
+        "pinned_tweet_id": "2107150489993548219",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095672813944492032/1788482464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095673192862109696/4Hq3_INc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 249,
+          "following_count": 76,
+          "like_count": 1046,
+          "listed_count": 0,
+          "media_count": 754,
+          "tweet_count": 864
+        },
+        "url": "",
+        "username": "naipowapepe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

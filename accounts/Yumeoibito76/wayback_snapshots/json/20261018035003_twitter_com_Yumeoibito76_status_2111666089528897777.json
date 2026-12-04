@@ -1,0 +1,585 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile gaming",
+          "id": "847527946864607232",
+          "name": "Mobile gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.",
+          "id": "1093271119849635840",
+          "name": "Honkai series"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.",
+          "id": "1093271119849635840",
+          "name": "Honkai series"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1197907410582532096",
+          "name": "Roleplaying games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1541880308336713728",
+          "name": "Action games"
+        }
+      }
+    ],
+    "conversation_id": "2111666089528897777",
+    "created_at": "2026-10-18T03:50:03.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T04:50:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111666089528897777"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 134,
+          "start": 128,
+          "tag": "崩壊3rd"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "790475185350598656",
+          "start": 3,
+          "username": "houkai3rd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111666089528897777",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1895
+    },
+    "referenced_tweets": [
+      {
+        "id": "980105828530139137",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @houkai3rd: 【性転換システム】\n次のバージョンアップ後に、ハイペリオンの戦乙女達は自動的に男性になります。\n本日はケビン・カスラナ、雷電牙児、八重楓とテレク・アポカリプスの立ち絵を先行公開致します。\n詳細についてはまたお知らせ致します。\n#崩壊3rd http…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_980105537554546688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DZoIyyhVAAAcQPd.png",
+        "width": 2428
+      },
+      {
+        "height": 4000,
+        "media_key": "3_980105645499105280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DZoI5EpUQAAFY3V.png",
+        "width": 2232
+      },
+      {
+        "height": 4096,
+        "media_key": "3_980105707868467203",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DZoI8s_VMAM85I0.jpg",
+        "width": 2857
+      },
+      {
+        "height": 3922,
+        "media_key": "3_980105756232925184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DZoI_hKUQAAJ3nm.png",
+        "width": 2337
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.",
+              "id": "1093271119849635840",
+              "name": "Honkai series"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.",
+              "id": "1093271119849635840",
+              "name": "Honkai series"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          }
+        ],
+        "conversation_id": "2111666089528897777",
+        "created_at": "2026-10-18T03:50:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T04:50:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111666089528897777"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 134,
+              "start": 128,
+              "tag": "崩壊3rd"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "790475185350598656",
+              "start": 3,
+              "username": "houkai3rd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111666089528897777",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1895
+        },
+        "referenced_tweets": [
+          {
+            "id": "980105828530139137",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @houkai3rd: 【性転換システム】\n次のバージョンアップ後に、ハイペリオンの戦乙女達は自動的に男性になります。\n本日はケビン・カスラナ、雷電牙児、八重楓とテレク・アポカリプスの立ち絵を先行公開致します。\n詳細についてはまたお知らせ致します。\n#崩壊3rd http…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_980105537554546688",
+            "3_980105645499105280",
+            "3_980105707868467203",
+            "3_980105756232925184"
+          ]
+        },
+        "author_id": "790475185350598656",
+        "conversation_id": "980105828530139137",
+        "created_at": "2018-03-31T15:33:33.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2018-03-31T16:03:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "980105828530139137"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 119,
+              "start": 113,
+              "tag": "崩壊3rd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZEYjSxi3mx",
+              "end": 143,
+              "expanded_url": "https://x.com/houkai3rd/status/980105828530139137/photo/1",
+              "media_key": "3_980105537554546688",
+              "start": 120,
+              "url": "https://t.co/ZEYjSxi3mx"
+            },
+            {
+              "display_url": "pic.x.com/ZEYjSxi3mx",
+              "end": 143,
+              "expanded_url": "https://x.com/houkai3rd/status/980105828530139137/photo/1",
+              "media_key": "3_980105645499105280",
+              "start": 120,
+              "url": "https://t.co/ZEYjSxi3mx"
+            },
+            {
+              "display_url": "pic.x.com/ZEYjSxi3mx",
+              "end": 143,
+              "expanded_url": "https://x.com/houkai3rd/status/980105828530139137/photo/1",
+              "media_key": "3_980105707868467203",
+              "start": 120,
+              "url": "https://t.co/ZEYjSxi3mx"
+            },
+            {
+              "display_url": "pic.x.com/ZEYjSxi3mx",
+              "end": 143,
+              "expanded_url": "https://x.com/houkai3rd/status/980105828530139137/photo/1",
+              "media_key": "3_980105756232925184",
+              "start": 120,
+              "url": "https://t.co/ZEYjSxi3mx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "980105828530139137",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_980105537554546688"
+          },
+          {
+            "media_key": "3_980105645499105280"
+          },
+          {
+            "media_key": "3_980105707868467203"
+          },
+          {
+            "media_key": "3_980105756232925184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1096,
+          "impression_count": 0,
+          "like_count": 4155,
+          "quote_count": 541,
+          "reply_count": 77,
+          "retweet_count": 1895
+        },
+        "reply_settings": "everyone",
+        "text": "【性転換システム】\n次のバージョンアップ後に、ハイペリオンの戦乙女達は自動的に男性になります。\n本日はケビン・カスラナ、雷電牙児、八重楓とテレク・アポカリプスの立ち絵を先行公開致します。\n詳細についてはまたお知らせ致します。\n#崩壊3rd https://t.co/ZEYjSxi3mx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2111666089528897777",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 710,
+          "like_count": 34140,
+          "listed_count": 0,
+          "media_count": 287,
+          "tweet_count": 1981
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2049681491685474304/zlYdH8hB_bigger.jpg",
+          "description": "Honkai Impact 3rd",
+          "url": "https://twitter.com/HonkaiImpact3rd",
+          "user_id": [
+            "940045596575989765"
+          ]
+        },
+        "created_at": "2016-10-24T08:49:05.000Z",
+        "description": "本格アクションゲーム『崩壊3rd』の公式アカウント！ゲーム内容や関連情報をお届けします。ハッシュタグ： #崩壊3rd 公式YouTube：https://t.co/VrMUnRlugr HoYoLAB：https://t.co/y3TGqg4IZo",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 58,
+                "start": 52,
+                "tag": "崩壊3rd"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/@Houkai3rd",
+                "end": 92,
+                "expanded_url": "http://youtube.com/@Houkai3rd",
+                "start": 69,
+                "url": "https://t.co/VrMUnRlugr"
+              },
+              {
+                "display_url": "hoyolab.com/home",
+                "end": 124,
+                "expanded_url": "http://hoyolab.com/home",
+                "start": 101,
+                "url": "https://t.co/y3TGqg4IZo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hoyo.link/OEJEZWbFJ",
+                "end": 23,
+                "expanded_url": "https://hoyo.link/OEJEZWbFJ",
+                "start": 0,
+                "url": "https://t.co/hbyzNdFJkl"
+              }
+            ]
+          }
+        },
+        "id": "790475185350598656",
+        "is_identity_verified": false,
+        "location": "戦艦ハイペリオン",
+        "most_recent_tweet_id": "2111283556722807265",
+        "name": "崩壊3rd公式",
+        "pinned_tweet_id": "2088234182572990497",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/790475185350598656/1777521564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049700108116369408/9vFS6X1J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 482048,
+          "following_count": 37,
+          "like_count": 166,
+          "listed_count": 1982,
+          "media_count": 5080,
+          "tweet_count": 7225
+        },
+        "url": "https://t.co/hbyzNdFJkl",
+        "username": "houkai3rd",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

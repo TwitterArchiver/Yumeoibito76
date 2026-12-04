@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2114604030127485017",
+    "created_at": "2026-10-26T06:24:22.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T07:24:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114604030127485017"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1908485213325582337",
+          "start": 3,
+          "username": "qi06190610"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114604030127485017",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114384136114999555",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qi06190610: 医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2114604030127485017",
+        "created_at": "2026-10-26T06:24:22.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T07:24:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114604030127485017"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1908485213325582337",
+              "start": 3,
+              "username": "qi06190610"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114604030127485017",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114384136114999555",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qi06190610: 医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908485213325582337",
+        "conversation_id": "2114384136114999555",
+        "created_at": "2026-10-25T15:50:36.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:50:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114384136114999555"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114384136114999555",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 5029,
+          "like_count": 190,
+          "quote_count": 6,
+          "reply_count": 10,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114604030127485017",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 895,
+          "following_count": 811,
+          "like_count": 39083,
+          "listed_count": 0,
+          "media_count": 321,
+          "tweet_count": 2280
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "欢迎互fo喵w 只回同类会查成分喵\ninfp｜抑郁｜焦虑｜💊🩸｜bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切 偶尔会发一些梦向 没有同理心的傻逼来狗吠全家死光",
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "距离你500m",
+        "most_recent_tweet_id": "2114561997350027742",
+        "name": "鸠",
+        "pinned_tweet_id": "2104964852179685532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1792953350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109962218640998400/5XqV7oBQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 181,
+          "like_count": 1460,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 258
+        },
+        "url": "",
+        "username": "qi06190610",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

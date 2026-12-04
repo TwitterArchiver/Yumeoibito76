@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113495289764175926",
+    "created_at": "2026-10-23T04:58:38.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T05:58:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113495289764175926"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 43,
+          "start": 39,
+          "tag": "门槛哥"
+        },
+        {
+          "end": 47,
+          "start": 44,
+          "tag": "门槛"
+        },
+        {
+          "end": 52,
+          "start": 48,
+          "tag": "门槛妹"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1932018130731311105",
+          "start": 3,
+          "username": "IkTio85598"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113495289764175926",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113490993844805911",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IkTio85598: 我需要门槛 需要钱 求你们 我一分钱都没有了 #门槛哥 #门槛 #门槛妹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113495289764175926",
+        "created_at": "2026-10-23T04:58:38.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:58:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113495289764175926"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 43,
+              "start": 39,
+              "tag": "门槛哥"
+            },
+            {
+              "end": 47,
+              "start": 44,
+              "tag": "门槛"
+            },
+            {
+              "end": 52,
+              "start": 48,
+              "tag": "门槛妹"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1932018130731311105",
+              "start": 3,
+              "username": "IkTio85598"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113495289764175926",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113490993844805911",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IkTio85598: 我需要门槛 需要钱 求你们 我一分钱都没有了 #门槛哥 #门槛 #门槛妹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932018130731311105",
+        "conversation_id": "2113490993844805911",
+        "created_at": "2026-10-23T04:41:34.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:41:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113490993844805911"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 23,
+              "tag": "门槛哥"
+            },
+            {
+              "end": 31,
+              "start": 28,
+              "tag": "门槛"
+            },
+            {
+              "end": 36,
+              "start": 32,
+              "tag": "门槛妹"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113490993844805911",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我需要门槛 需要钱 求你们 我一分钱都没有了 #门槛哥 #门槛 #门槛妹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113495289764175926",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 780,
+          "like_count": 37709,
+          "listed_count": 0,
+          "media_count": 312,
+          "tweet_count": 2202
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "你好 这里是晴天 门槛166/256/520我很需要钱 请帮助我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pome.vip/aa391188cb",
+                "end": 23,
+                "expanded_url": "https://www.pome.vip/aa391188cb",
+                "start": 0,
+                "url": "https://t.co/4AaWowk7GW"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113494605241196826",
+        "name": "晴天",
+        "pinned_tweet_id": "2105888363735851218",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932018286084145152/uiHuBQmB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 47,
+          "like_count": 305,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 293
+        },
+        "url": "https://t.co/4AaWowk7GW",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

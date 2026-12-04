@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2114261991477182774",
+    "created_at": "2026-10-25T09:41:14.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T10:41:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114291182490825059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2071906059443175425",
+          "start": 0,
+          "username": "Leinaxyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114291182490825059",
+    "in_reply_to_user_id": "2071906059443175425",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114261991477182774",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Leinaxyy 无需补充，立即开方"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2114261991477182774",
+        "created_at": "2026-10-25T09:41:14.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T10:41:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114291182490825059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2071906059443175425",
+              "start": 0,
+              "username": "Leinaxyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114291182490825059",
+        "in_reply_to_user_id": "2071906059443175425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114261991477182774",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Leinaxyy 无需补充，立即开方"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071906059443175425",
+        "conversation_id": "2114261991477182774",
+        "created_at": "2026-10-25T07:45:14.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:45:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114261991477182774"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114261991477182774",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "您已确诊过此疾病并使用过药，且无相关禁忌症和不良反应。请问您是否还有信息需要补充？如无，请点击下方红色按钮，我将依据病情为您开具处方。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114291182490825059",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 804,
+          "like_count": 38925,
+          "listed_count": 0,
+          "media_count": 319,
+          "tweet_count": 2266
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T10:39:23.000Z",
+        "description": "喜欢所有人但只想跟温柔的人说话",
+        "id": "2071906059443175425",
+        "is_identity_verified": false,
+        "location": "不知道",
+        "most_recent_tweet_id": "2114281641036157143",
+        "name": "XyuyX",
+        "pinned_tweet_id": "2108184585452556473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071906059443175425/1788022450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098062252419244032/_8aXJIey_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 147,
+          "following_count": 95,
+          "like_count": 696,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 423
+        },
+        "url": "",
+        "username": "Leinaxyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

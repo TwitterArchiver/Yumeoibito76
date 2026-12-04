@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2114184833723453673",
+    "created_at": "2026-10-25T02:38:38.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T03:38:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114184833723453673"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2039182183806459904",
+          "start": 3,
+          "username": "XiaoHai13426966"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114184833723453673",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114063913574936800",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XiaoHai13426966: 你们好 我是海岸 前世被扼杀时隔一年回来了\n生理性别 心理性别都为女 我喜欢女孩子\n属性：le-p sub/m \n23年11.25入圈药理 生日是11.24\n我会玩币圈 喜欢经济学和哲学 \nip广东 具体坐标15r/次 纯绿 300r/…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2114063896013340672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVap6aJagAAenod.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114063895996551168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVap6aFaUAAD7oM.jpg",
+        "width": 1364
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2114184833723453673",
+        "created_at": "2026-10-25T02:38:38.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114184833723453673"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2039182183806459904",
+              "start": 3,
+              "username": "XiaoHai13426966"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114184833723453673",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114063913574936800",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XiaoHai13426966: 你们好 我是海岸 前世被扼杀时隔一年回来了\n生理性别 心理性别都为女 我喜欢女孩子\n属性：le-p sub/m \n23年11.25入圈药理 生日是11.24\n我会玩币圈 喜欢经济学和哲学 \nip广东 具体坐标15r/次 纯绿 300r/…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114063896013340672",
+            "3_2114063895996551168"
+          ]
+        },
+        "author_id": "2039182183806459904",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114063913574936800",
+        "created_at": "2026-10-24T18:38:09.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T19:38:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114063913574936800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hk4113HpMY",
+              "end": 191,
+              "expanded_url": "https://x.com/XiaoHai13426966/status/2114063913574936800/photo/1",
+              "media_key": "3_2114063896013340672",
+              "start": 168,
+              "url": "https://t.co/Hk4113HpMY"
+            },
+            {
+              "display_url": "pic.x.com/Hk4113HpMY",
+              "end": 191,
+              "expanded_url": "https://x.com/XiaoHai13426966/status/2114063913574936800/photo/1",
+              "media_key": "3_2114063895996551168",
+              "start": 168,
+              "url": "https://t.co/Hk4113HpMY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114063913574936800",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114063896013340672"
+          },
+          {
+            "media_key": "3_2114063895996551168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 139,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "你们好 我是海岸 前世被扼杀时隔一年回来了\n生理性别 心理性别都为女 我喜欢女孩子\n属性：le-p sub/m \n23年11.25入圈药理 生日是11.24\n我会玩币圈 喜欢经济学和哲学 \nip广东 具体坐标15r/次 纯绿 300r/天\n我非常会聊天 擅长提供情绪价值 知识面广 各种话题都接得住 \n请女孩子们转推起来 抽3个5.2 https://t.co/Hk4113HpMY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114184833723453673",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 803,
+          "like_count": 38768,
+          "listed_count": 0,
+          "media_count": 318,
+          "tweet_count": 2257
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T03:25:11.000Z",
+        "description": "转世重生的10086+次｜名字就是称呼｜欢迎和我互fo……",
+        "id": "2039182183806459904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114071704976961693",
+        "name": "海岸❄️",
+        "pinned_tweet_id": "2114063913574936800",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039182183806459904/1776919132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047173012563398656/pmWREtbC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 121,
+          "like_count": 94,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 124
+        },
+        "url": "",
+        "username": "XiaoHai13426966",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

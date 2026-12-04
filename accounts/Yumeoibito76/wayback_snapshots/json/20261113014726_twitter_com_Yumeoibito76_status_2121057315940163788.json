@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120923298184024064",
+        "3_2120923304307650560",
+        "3_2120923314134941696",
+        "3_2120923320275398656"
+      ],
+      "media_source_tweet_id": [
+        "2120923325409226800",
+        "2120923325409226800",
+        "2120923325409226800",
+        "2120923325409226800"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2121057315940163788",
+    "created_at": "2026-11-13T01:47:26.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T02:47:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121057315940163788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1644666970762276865",
+          "start": 3,
+          "username": "wywi47030093259"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fbM8XujlFX",
+          "end": 127,
+          "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/1",
+          "media_key": "3_2120923298184024064",
+          "start": 104,
+          "url": "https://t.co/fbM8XujlFX"
+        },
+        {
+          "display_url": "pic.x.com/fbM8XujlFX",
+          "end": 127,
+          "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/2",
+          "media_key": "3_2120923304307650560",
+          "start": 104,
+          "url": "https://t.co/fbM8XujlFX"
+        },
+        {
+          "display_url": "pic.x.com/fbM8XujlFX",
+          "end": 127,
+          "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/3",
+          "media_key": "3_2120923314134941696",
+          "start": 104,
+          "url": "https://t.co/fbM8XujlFX"
+        },
+        {
+          "display_url": "pic.x.com/fbM8XujlFX",
+          "end": 127,
+          "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/4",
+          "media_key": "3_2120923320275398656",
+          "start": 104,
+          "url": "https://t.co/fbM8XujlFX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121057315940163788",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120923298184024064"
+      },
+      {
+        "media_key": "3_2120923304307650560"
+      },
+      {
+        "media_key": "3_2120923314134941696"
+      },
+      {
+        "media_key": "3_2120923320275398656"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120923325409226800",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wywi47030093259: 重發自介⬆️\n你可以叫我09或是自取\n台灣｜未成年｜金牛｜les\n-\n焦慮症｜燥鬱症｜地雷女\n-\nod｜割手｜自殺未遂\n-\n混坑非常多\n查成分互fo\n騷擾的我會封鎖 https://t.co/fbM8XujlFX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2120923298184024064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8IgKgb0AAL52E.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2556,
+        "media_key": "3_2120923304307650560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8IghUa8AAVtMl.jpg",
+        "width": 3408
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2120923314134941696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8IhF7bgAAQgdV.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1062,
+        "media_key": "3_2120923320275398656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8IhczbcAAtjuf.jpg",
+        "width": 1061
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120923298184024064",
+            "3_2120923304307650560",
+            "3_2120923314134941696",
+            "3_2120923320275398656"
+          ],
+          "media_source_tweet_id": [
+            "2120923325409226800",
+            "2120923325409226800",
+            "2120923325409226800",
+            "2120923325409226800"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2121057315940163788",
+        "created_at": "2026-11-13T01:47:26.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:47:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121057315940163788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1644666970762276865",
+              "start": 3,
+              "username": "wywi47030093259"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 127,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/1",
+              "media_key": "3_2120923298184024064",
+              "start": 104,
+              "url": "https://t.co/fbM8XujlFX"
+            },
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 127,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/2",
+              "media_key": "3_2120923304307650560",
+              "start": 104,
+              "url": "https://t.co/fbM8XujlFX"
+            },
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 127,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/3",
+              "media_key": "3_2120923314134941696",
+              "start": 104,
+              "url": "https://t.co/fbM8XujlFX"
+            },
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 127,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/4",
+              "media_key": "3_2120923320275398656",
+              "start": 104,
+              "url": "https://t.co/fbM8XujlFX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121057315940163788",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120923298184024064"
+          },
+          {
+            "media_key": "3_2120923304307650560"
+          },
+          {
+            "media_key": "3_2120923314134941696"
+          },
+          {
+            "media_key": "3_2120923320275398656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120923325409226800",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wywi47030093259: 重發自介⬆️\n你可以叫我09或是自取\n台灣｜未成年｜金牛｜les\n-\n焦慮症｜燥鬱症｜地雷女\n-\nod｜割手｜自殺未遂\n-\n混坑非常多\n查成分互fo\n騷擾的我會封鎖 https://t.co/fbM8XujlFX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120923298184024064",
+            "3_2120923304307650560",
+            "3_2120923314134941696",
+            "3_2120923320275398656"
+          ]
+        },
+        "author_id": "1644666970762276865",
+        "conversation_id": "2120923325409226800",
+        "created_at": "2026-11-12T16:55:00.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:55:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120923325409226800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 106,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/1",
+              "media_key": "3_2120923298184024064",
+              "start": 83,
+              "url": "https://t.co/fbM8XujlFX"
+            },
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 106,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/2",
+              "media_key": "3_2120923304307650560",
+              "start": 83,
+              "url": "https://t.co/fbM8XujlFX"
+            },
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 106,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/3",
+              "media_key": "3_2120923314134941696",
+              "start": 83,
+              "url": "https://t.co/fbM8XujlFX"
+            },
+            {
+              "display_url": "pic.x.com/fbM8XujlFX",
+              "end": 106,
+              "expanded_url": "https://x.com/wywi47030093259/status/2120923325409226800/photo/4",
+              "media_key": "3_2120923320275398656",
+              "start": 83,
+              "url": "https://t.co/fbM8XujlFX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120923325409226800",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120923298184024064"
+          },
+          {
+            "media_key": "3_2120923304307650560"
+          },
+          {
+            "media_key": "3_2120923314134941696"
+          },
+          {
+            "media_key": "3_2120923320275398656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3333,
+          "like_count": 80,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "重發自介⬆️\n你可以叫我09或是自取\n台灣｜未成年｜金牛｜les\n-\n焦慮症｜燥鬱症｜地雷女\n-\nod｜割手｜自殺未遂\n-\n混坑非常多\n查成分互fo\n騷擾的我會封鎖 https://t.co/fbM8XujlFX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121057315940163788",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 776,
+          "like_count": 46570,
+          "listed_count": 0,
+          "media_count": 397,
+          "tweet_count": 2789
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-08T11:42:27.000Z",
+        "description": "地雷女｜自殘｜2010｜台灣｜高中生｜od ｜恐男\n只認識女孩子",
+        "id": "1644666970762276865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121039359642312916",
+        "name": "yuki",
+        "pinned_tweet_id": "2120923325409226800",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1644666970762276865/1724767978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068316122106253312/szx4k8jB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 53,
+          "like_count": 962,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 205
+        },
+        "url": "",
+        "username": "wywi47030093259",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

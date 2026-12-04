@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2112168844055961901",
+    "created_at": "2026-10-19T13:07:49.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:07:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112168844055961901"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "400930646",
+          "start": 3,
+          "username": "dotNoso"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112168844055961901",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122361
+    },
+    "referenced_tweets": [
+      {
+        "id": "268466325842694144",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dotNoso: Kobe is going to end up dying in a helicopter crash"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112168844055961901",
+        "created_at": "2026-10-19T13:07:49.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:07:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112168844055961901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "400930646",
+              "start": 3,
+              "username": "dotNoso"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112168844055961901",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122361
+        },
+        "referenced_tweets": [
+          {
+            "id": "268466325842694144",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dotNoso: Kobe is going to end up dying in a helicopter crash"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "400930646",
+        "conversation_id": "268466325842694144",
+        "created_at": "2012-11-13T21:32:14.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2012-11-13T22:02:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "268466325842694144"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "268466325842694144",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21207,
+          "impression_count": 0,
+          "like_count": 270806,
+          "quote_count": 132194,
+          "reply_count": 27230,
+          "retweet_count": 122361
+        },
+        "reply_settings": "everyone",
+        "text": "Kobe is going to end up dying in a helicopter crash"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112168844055961901",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 734,
+          "like_count": 35246,
+          "listed_count": 0,
+          "media_count": 296,
+          "tweet_count": 2077
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-29T19:58:00.000Z",
+        "description": "The revolution is about to be televised",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "itunes.apple.com/us/album/good-…",
+                "end": 23,
+                "expanded_url": "http://itunes.apple.com/us/album/good-kid-m.a.a.d-city-deluxe/id565833795",
+                "start": 0,
+                "url": "https://t.co/P32CEvZ97v"
+              }
+            ]
+          }
+        },
+        "id": "400930646",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112077868129718312",
+        "name": "dot",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/400930646/1784947741",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1040686080071094273/wxUHh6XW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32895,
+          "following_count": 1149,
+          "like_count": 98796,
+          "listed_count": 20,
+          "media_count": 10316,
+          "tweet_count": 61646
+        },
+        "url": "https://t.co/P32CEvZ97v",
+        "username": "dotNoso",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

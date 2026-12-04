@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2116565144822288799",
+    "created_at": "2026-10-31T16:17:09.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T17:17:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116565144822288799"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1883327848074846208",
+          "start": 3,
+          "username": "NORI_05241111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116565144822288799",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116472349734342688",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NORI_05241111: 请帮帮我，这是我最后的求助。\n如果没有人的话我会选择去死的道路。\n因为这些让我太焦虑了。未知的未来好可怕。\n我不知道你们能不能看见长条 。但是我只能撕开自己伤疤漏出来给大家看，我保证这些都是真的 \n我不说如果是假的全家死完，对我家里人，对我…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116472302812737536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84WIobMAAX3QI.jpg",
+        "width": 266
+      },
+      {
+        "height": 3789,
+        "media_key": "3_2116472316955869184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84W9UaQAAkzK4.jpg",
+        "width": 936
+      },
+      {
+        "height": 1620,
+        "media_key": "3_2116472330453188608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84XvmbAAAEb_A.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1524,
+        "media_key": "3_2116472339508658176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84YRVagAAM5nu.jpg",
+        "width": 1118
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2116565144822288799",
+        "created_at": "2026-10-31T16:17:09.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:17:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116565144822288799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1883327848074846208",
+              "start": 3,
+              "username": "NORI_05241111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116565144822288799",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116472349734342688",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NORI_05241111: 请帮帮我，这是我最后的求助。\n如果没有人的话我会选择去死的道路。\n因为这些让我太焦虑了。未知的未来好可怕。\n我不知道你们能不能看见长条 。但是我只能撕开自己伤疤漏出来给大家看，我保证这些都是真的 \n我不说如果是假的全家死完，对我家里人，对我…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116472302812737536",
+            "3_2116472316955869184",
+            "3_2116472330453188608",
+            "3_2116472339508658176"
+          ]
+        },
+        "author_id": "1883327848074846208",
+        "conversation_id": "2116472349734342688",
+        "created_at": "2026-10-31T10:08:24.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116472349734342688"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472302812737536",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            },
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472316955869184",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            },
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472330453188608",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            },
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472339508658176",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116472349734342688",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116472302812737536"
+          },
+          {
+            "media_key": "3_2116472316955869184"
+          },
+          {
+            "media_key": "3_2116472330453188608"
+          },
+          {
+            "media_key": "3_2116472339508658176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 6758,
+          "like_count": 50,
+          "quote_count": 4,
+          "reply_count": 4,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "请帮帮我，这是我最后的求助。\n如果没有人的话我会选择去死的道路。\n因为这些让我太焦虑了。未知的未来好可怕。\n我不知道你们能不能看见长条 。但是我只能撕开自己伤疤漏出来给大家看，我保证这些都是真的 \n我不说如果是假的全家死完，对我家里人，对我弟弟来说太温柔了\n如果是假的我直播吞一千根针 。 https://t.co/T8YqDll38x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2116565144822288799",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 907,
+          "following_count": 730,
+          "like_count": 41313,
+          "listed_count": 0,
+          "media_count": 342,
+          "tweet_count": 2419
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-26T01:35:34.000Z",
+        "description": "对不起，再见",
+        "id": "1883327848074846208",
+        "is_identity_verified": false,
+        "location": "离你0.2km",
+        "most_recent_tweet_id": "2116563195855053181",
+        "name": "物语の亡魂6.0",
+        "pinned_tweet_id": "2112568786876588209",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883327848074846208/1766035503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114056852510273536/ViXI6Jkt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 63,
+          "like_count": 52,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 142
+        },
+        "url": "",
+        "username": "NORI_05241111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2117697096375783729",
+    "created_at": "2026-11-03T19:17:46.000Z",
+    "display_text_range": [
+      8,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T20:17:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117697764956230088"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2102797599933923328",
+          "start": 0,
+          "username": "oTvTor"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117697764956230088",
+    "in_reply_to_user_id": "2102797599933923328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117697279213859301",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oTvTor 头盔…是丑蛋…好丑…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2117697096375783729",
+        "created_at": "2026-11-03T19:17:46.000Z",
+        "display_text_range": [
+          8,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T20:17:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117697764956230088"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2102797599933923328",
+              "start": 0,
+              "username": "oTvTor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117697764956230088",
+        "in_reply_to_user_id": "2102797599933923328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117697279213859301",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oTvTor 头盔…是丑蛋…好丑…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102797599933923328",
+        "conversation_id": "2117697096375783729",
+        "created_at": "2026-11-03T19:15:50.000Z",
+        "display_text_range": [
+          14,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T20:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117697279213859301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117697279213859301",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117697096375783729",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 头盔……不丑不丑( ´͈ ॢꇴ `͈ॢ)･*♡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2117697764956230088",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 936,
+          "following_count": 752,
+          "like_count": 43362,
+          "listed_count": 0,
+          "media_count": 361,
+          "tweet_count": 2575
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T16:35:16.000Z",
+        "description": "娥是薏米！备用@yimiTvT\n06/心理生理都是女/双相/od/自伤/同类互fo\n长时间没动静就是被封了",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "yimiTvT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yimitvt",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yimitvt",
+                "start": 0,
+                "url": "https://t.co/dmDJo7JvIT"
+              }
+            ]
+          }
+        },
+        "id": "2102797599933923328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117697454527414460",
+        "name": "薏米TvT",
+        "pinned_tweet_id": "2117143977090806016",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102797599933923328/1790362012",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102799475429560320/OedD8DIw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1663,
+          "following_count": 200,
+          "like_count": 3613,
+          "listed_count": 1,
+          "media_count": 68,
+          "tweet_count": 948
+        },
+        "url": "https://t.co/dmDJo7JvIT",
+        "username": "oTvTor",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

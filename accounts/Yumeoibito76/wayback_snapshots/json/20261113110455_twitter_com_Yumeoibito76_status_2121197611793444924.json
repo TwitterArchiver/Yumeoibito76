@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2121164779544797242",
+    "created_at": "2026-11-13T11:04:55.000Z",
+    "display_text_range": [
+      9,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T12:04:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121197611793444924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2032861173780267008",
+          "start": 0,
+          "username": "Cang390"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121197611793444924",
+    "in_reply_to_user_id": "2032861173780267008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121197195177468221",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cang390 没有！它从来不参与战斗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2121164779544797242",
+        "created_at": "2026-11-13T11:04:55.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:04:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121197611793444924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2032861173780267008",
+              "start": 0,
+              "username": "Cang390"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121197611793444924",
+        "in_reply_to_user_id": "2032861173780267008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121197195177468221",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cang390 没有！它从来不参与战斗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032861173780267008",
+        "conversation_id": "2121164779544797242",
+        "created_at": "2026-11-13T11:03:15.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121197195177468221"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121197195177468221",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121196904327549201",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 那我要看战斗脸😠"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121197611793444924",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 778,
+          "like_count": 46942,
+          "listed_count": 0,
+          "media_count": 403,
+          "tweet_count": 2835
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-14T16:47:40.000Z",
+        "description": "你好！我是沧弦，精神不稳定，不建政\n好闺蜜：@yaoieloop  @DingGongYinLin\n最稀饭的姐姐：@Kiririn0912\n妹妹：@kohoshi_tsumu\n提问：https://t.co/NRSho5MxA9\n暗黑小号：@cangxian120 \n简介不全，会慢慢补",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 22,
+                "username": "yaoieloop"
+              },
+              {
+                "end": 49,
+                "start": 34,
+                "username": "DingGongYinLin"
+              },
+              {
+                "end": 69,
+                "start": 57,
+                "username": "Kiririn0912"
+              },
+              {
+                "end": 87,
+                "start": 73,
+                "username": "kohoshi_tsumu"
+              },
+              {
+                "end": 132,
+                "start": 120,
+                "username": "cangxian120"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/cang390/clo",
+                "end": 114,
+                "expanded_url": "https://ngl.link/cang390/clo",
+                "start": 91,
+                "url": "https://t.co/NRSho5MxA9"
+              }
+            ]
+          }
+        },
+        "id": "2032861173780267008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121197195177468221",
+        "name": "沧弦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032861173780267008/1789008560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121144833012289536/ci2tXw_Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 250,
+          "like_count": 18060,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 1362
+        },
+        "url": "",
+        "username": "Cang390",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

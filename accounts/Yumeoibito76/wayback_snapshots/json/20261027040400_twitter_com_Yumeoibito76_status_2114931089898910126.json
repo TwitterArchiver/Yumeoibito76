@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114857274325811200"
+      ],
+      "media_source_tweet_id": [
+        "2114857403707498873"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2114931089898910126",
+    "created_at": "2026-10-27T04:04:00.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T05:04:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114931089898910126"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1272820253366661120",
+          "start": 3,
+          "username": "zhinchora"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dG9SlOwdpV",
+          "end": 111,
+          "expanded_url": "https://x.com/zhinchora/status/2114857403707498873/video/1",
+          "media_key": "13_2114857274325811200",
+          "start": 88,
+          "url": "https://t.co/dG9SlOwdpV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114931089898910126",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2114857274325811200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114857403707498873",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhinchora: idek what im adding to this shitty kevmei game It was never serious… 😂😂😂 https://t.co/dG9SlOwdpV"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 38008,
+        "height": 1354,
+        "media_key": "13_2114857274325811200",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114857274325811200/img/pHJY7EQh6Umd5Sgp.jpg",
+        "public_metrics": {
+          "view_count": 1929
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114857274325811200/vid/avc1/320x270/fOq89_7f0O-YVSyb.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114857274325811200/vid/avc1/426x360/3_EPxKU3biqBu8Pt.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114857274325811200/vid/avc1/854x720/wBGLhDRa1QqNirP-.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114857274325811200/pl/i1SOEtBmfWgWsFgF.m3u8?tag=14"
+          }
+        ],
+        "width": 1606
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114857274325811200"
+          ],
+          "media_source_tweet_id": [
+            "2114857403707498873"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114931089898910126",
+        "created_at": "2026-10-27T04:04:00.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114931089898910126"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1272820253366661120",
+              "start": 3,
+              "username": "zhinchora"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dG9SlOwdpV",
+              "end": 111,
+              "expanded_url": "https://x.com/zhinchora/status/2114857403707498873/video/1",
+              "media_key": "13_2114857274325811200",
+              "start": 88,
+              "url": "https://t.co/dG9SlOwdpV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114931089898910126",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2114857274325811200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114857403707498873",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhinchora: idek what im adding to this shitty kevmei game It was never serious… 😂😂😂 https://t.co/dG9SlOwdpV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114857274325811200"
+          ]
+        },
+        "author_id": "1272820253366661120",
+        "conversation_id": "2114857403707498873",
+        "created_at": "2026-10-26T23:11:11.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:11:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114857403707498873"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dG9SlOwdpV",
+              "end": 96,
+              "expanded_url": "https://x.com/zhinchora/status/2114857403707498873/video/1",
+              "media_key": "13_2114857274325811200",
+              "start": 73,
+              "url": "https://t.co/dG9SlOwdpV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114857403707498873",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2114857274325811200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 2870,
+          "like_count": 268,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "idek what im adding to this shitty kevmei game It was never serious… 😂😂😂 https://t.co/dG9SlOwdpV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常碎碎念账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114931089898910126",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 812,
+          "like_count": 39596,
+          "listed_count": 0,
+          "media_count": 325,
+          "tweet_count": 2304
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-16T09:16:20.000Z",
+        "description": "zhinchora is like a shinchora a bit too freaky and free\nTHIS MEANS IF UR LESS THAN 18 GET OUT..\nmain: @shinchora",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 102,
+                "username": "shinchora"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hoyolab.com/accountCenter/…",
+                "end": 23,
+                "expanded_url": "https://www.hoyolab.com/accountCenter/postList?id=125061023",
+                "start": 0,
+                "url": "https://t.co/VlBUJOmvNf"
+              }
+            ]
+          }
+        },
+        "id": "1272820253366661120",
+        "is_identity_verified": false,
+        "location": "Monaco",
+        "most_recent_tweet_id": "2114918757894422608",
+        "name": "zhinchora",
+        "pinned_tweet_id": "2096437568258658648",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114187907611119616/LddRP0ei_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1509,
+          "following_count": 9,
+          "like_count": 4805,
+          "listed_count": 3,
+          "media_count": 803,
+          "tweet_count": 4405
+        },
+        "url": "https://t.co/VlBUJOmvNf",
+        "username": "zhinchora",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

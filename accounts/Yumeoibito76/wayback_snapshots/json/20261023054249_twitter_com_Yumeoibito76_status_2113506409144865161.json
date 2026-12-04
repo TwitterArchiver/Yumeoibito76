@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113506409144865161",
+    "created_at": "2026-10-23T05:42:49.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T06:42:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113506409144865161"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 69,
+          "start": 61,
+          "tag": "是双向情感障碍"
+        },
+        {
+          "end": 75,
+          "start": 71,
+          "tag": "06年"
+        },
+        {
+          "end": 96,
+          "start": 92,
+          "tag": "思诺思"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2080899557987319808",
+          "start": 3,
+          "username": "jpjjp0615"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113506409144865161",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113503625897288160",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jpjjp0615: 这里是哇咔\n大家好 / 现在是一个新人or@060105o 原粉丝1400+ /账号被封/ #是双向情感障碍/ #06年/ 165/108斤/现在正在吃 #思诺思 /希望路过的宝宝幸福快乐 平安顺遂/ 大家可以互关互赞 宝宝们 /互fo回来 _:(…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3128,
+        "media_key": "3_2113503611644944384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSsVkOaIAAggbu.jpg",
+        "width": 1521
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2113503620218163200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSsWEKbEAA0k68.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113506409144865161",
+        "created_at": "2026-10-23T05:42:49.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:42:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113506409144865161"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 69,
+              "start": 61,
+              "tag": "是双向情感障碍"
+            },
+            {
+              "end": 75,
+              "start": 71,
+              "tag": "06年"
+            },
+            {
+              "end": 96,
+              "start": 92,
+              "tag": "思诺思"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2080899557987319808",
+              "start": 3,
+              "username": "jpjjp0615"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113506409144865161",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113503625897288160",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jpjjp0615: 这里是哇咔\n大家好 / 现在是一个新人or@060105o 原粉丝1400+ /账号被封/ #是双向情感障碍/ #06年/ 165/108斤/现在正在吃 #思诺思 /希望路过的宝宝幸福快乐 平安顺遂/ 大家可以互关互赞 宝宝们 /互fo回来 _:(…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113503611644944384",
+            "3_2113503620218163200"
+          ]
+        },
+        "author_id": "2080899557987319808",
+        "conversation_id": "2113503625897288160",
+        "created_at": "2026-10-23T05:31:46.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:31:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113503625897288160"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 46,
+              "tag": "是双向情感障碍"
+            },
+            {
+              "end": 60,
+              "start": 56,
+              "tag": "06年"
+            },
+            {
+              "end": 81,
+              "start": 77,
+              "tag": "思诺思"
+            },
+            {
+              "end": 143,
+              "start": 140,
+              "tag": "五块"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5WKAqb16SM",
+              "end": 167,
+              "expanded_url": "https://x.com/jpjjp0615/status/2113503625897288160/photo/1",
+              "media_key": "3_2113503611644944384",
+              "start": 144,
+              "url": "https://t.co/5WKAqb16SM"
+            },
+            {
+              "display_url": "pic.x.com/5WKAqb16SM",
+              "end": 167,
+              "expanded_url": "https://x.com/jpjjp0615/status/2113503625897288160/photo/1",
+              "media_key": "3_2113503620218163200",
+              "start": 144,
+              "url": "https://t.co/5WKAqb16SM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113503625897288160",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113503611644944384"
+          },
+          {
+            "media_key": "3_2113503620218163200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这里是哇咔\n大家好 / 现在是一个新人or@060105o 原粉丝1400+ /账号被封/ #是双向情感障碍/ #06年/ 165/108斤/现在正在吃 #思诺思 /希望路过的宝宝幸福快乐 平安顺遂/ 大家可以互关互赞 宝宝们 /互fo回来 _:(´□`」 ∠):_#门槛只需要 #五块 https://t.co/5WKAqb16SM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113506409144865161",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 780,
+          "like_count": 37752,
+          "listed_count": 0,
+          "media_count": 312,
+          "tweet_count": 2204
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-25T06:15:47.000Z",
+        "description": "哇咔/双相情感障碍/自残/ 双性恋/生活推/疾病生活日记录/治愈/满怀希望就会所向披靡/希望可以和更多的人成为朋友 一起聊天 /(。•ω•。)ノ♡/树洞博主/即使你没有米但是你真诚有趣有分享生活的欲望你依然可以和我成为朋友/成为你的树洞 倾诉心中压力 为你而活 门槛🚪5块钱 梦想是每天喝的起中药",
+        "id": "2080899557987319808",
+        "is_identity_verified": false,
+        "location": "5块钱门槛520门槛 288门槛",
+        "most_recent_tweet_id": "2113505621702222061",
+        "name": "哇咔(双向疾病日记录)",
+        "pinned_tweet_id": "2113503625897288160",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2080899557987319808/1787190779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091507442140184576/_0Gx3P5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 156,
+          "like_count": 778,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 328
+        },
+        "url": "",
+        "username": "jpjjp0615",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

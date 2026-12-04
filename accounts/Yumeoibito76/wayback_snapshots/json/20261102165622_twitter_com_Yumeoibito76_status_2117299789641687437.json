@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2117299789641687437",
+    "created_at": "2026-11-02T16:56:22.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T17:56:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117299789641687437"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2049482845324746752",
+          "start": 3,
+          "username": "Henry404gd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117299789641687437",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1720
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117161035899478218",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Henry404gd: AT MY FUNERAL, DON'T CRY.\nI've been dead inside for a long time, and you all didn't care."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2117299789641687437",
+        "created_at": "2026-11-02T16:56:22.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T17:56:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117299789641687437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2049482845324746752",
+              "start": 3,
+              "username": "Henry404gd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117299789641687437",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1720
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117161035899478218",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Henry404gd: AT MY FUNERAL, DON'T CRY.\nI've been dead inside for a long time, and you all didn't care."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2049482845324746752",
+        "conversation_id": "2117161035899478218",
+        "created_at": "2026-11-02T07:45:00.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T08:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117161035899478218"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117161035899478218",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 623,
+          "impression_count": 186698,
+          "like_count": 8113,
+          "quote_count": 50,
+          "reply_count": 58,
+          "retweet_count": 1720
+        },
+        "reply_settings": "everyone",
+        "text": "AT MY FUNERAL, DON'T CRY.\nI've been dead inside for a long time, and you all didn't care."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2117299789641687437",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 926,
+          "following_count": 742,
+          "like_count": 42574,
+          "listed_count": 0,
+          "media_count": 351,
+          "tweet_count": 2510
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-29T13:36:27.000Z",
+        "description": "random shii ☄️🚬",
+        "id": "2049482845324746752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117292657458188624",
+        "name": "Henry",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2049482845324746752/1786630044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088328794339786754/LL464guK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1753,
+          "following_count": 180,
+          "like_count": 27216,
+          "listed_count": 3,
+          "media_count": 5,
+          "tweet_count": 30613
+        },
+        "url": "",
+        "username": "Henry404gd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

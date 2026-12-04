@@ -1,0 +1,125 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107854966539100376",
+    "created_at": "2026-10-07T15:26:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T16:26:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107854966539100376"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107854966539100376",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我现在大概安静下来了，但是四肢还是一直控制不住地抽抽，有点像冷得发抖但是我已经关了空调了，刚才一直找不到我想打出来的字，感觉特别生气特别无助就哭了，但是那个字明明就在输入法第一个，我不知道为什么我刚刚像是完全看不见，然后休学办下来了，过两天去广州把我的行李都带回来，我一想到要去学校就又哭了，我也不知道为什么要哭我就是好害怕好难受"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我现在大概安静下来了，但是四肢还是一直控制不住地抽抽，有点像冷得发抖但是我已经关了空调了，刚才一直找不到我想打出来的字，感觉特别生气特别无助就哭了，但是那个字明明就在输入法第一个，我不知道为什么我刚刚像是完全看不见，然后休学办下来了，过两天去广州把我的行李都带回来，我一想到要去学"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107854966539100376",
+        "created_at": "2026-10-07T15:26:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:26:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107854966539100376"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107854966539100376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我现在大概安静下来了，但是四肢还是一直控制不住地抽抽，有点像冷得发抖但是我已经关了空调了，刚才一直找不到我想打出来的字，感觉特别生气特别无助就哭了，但是那个字明明就在输入法第一个，我不知道为什么我刚刚像是完全看不见，然后休学办下来了，过两天去广州把我的行李都带回来，我一想到要去学校就又哭了，我也不知道为什么要哭我就是好害怕好难受"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我现在大概安静下来了，但是四肢还是一直控制不住地抽抽，有点像冷得发抖但是我已经关了空调了，刚才一直找不到我想打出来的字，感觉特别生气特别无助就哭了，但是那个字明明就在输入法第一个，我不知道为什么我刚刚像是完全看不见，然后休学办下来了，过两天去广州把我的行李都带回来，我一想到要去学"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107854966539100376",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 584,
+          "like_count": 26375,
+          "listed_count": 0,
+          "media_count": 218,
+          "tweet_count": 1524
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

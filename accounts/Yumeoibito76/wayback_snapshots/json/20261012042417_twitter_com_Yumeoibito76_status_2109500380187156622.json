@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109241250432028673"
+      ],
+      "media_source_tweet_id": [
+        "2109241819750191486"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109500380187156622",
+    "created_at": "2026-10-12T04:24:17.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T05:24:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109500380187156622"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "952736598306639872",
+          "start": 3,
+          "username": "Koutyuke_514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oU28X1saCt",
+          "end": 67,
+          "expanded_url": "https://x.com/Koutyuke_514/status/2109241819750191486/video/1",
+          "media_key": "13_2109241250432028673",
+          "start": 44,
+          "url": "https://t.co/oU28X1saCt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109500380187156622",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2109241250432028673"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109241819750191486",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Koutyuke_514: 超弦千劫の開幕連続回避の個人的オススメのやり方です https://t.co/oU28X1saCt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 59669,
+        "height": 1080,
+        "media_key": "13_2109241250432028673",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109241250432028673/img/s1KJ0Niplbkb_EO-.jpg",
+        "public_metrics": {
+          "view_count": 4177
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109241250432028673/vid/avc1/480x270/UbDZQleJz0guaJ-8.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109241250432028673/vid/avc1/640x360/ZYf-lmUKWxfoJJAj.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109241250432028673/vid/avc1/1280x720/bKxlDxKLcfBxSen_.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109241250432028673/pl/TnFXAJ0hs5Hkbf36.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109241250432028673"
+          ],
+          "media_source_tweet_id": [
+            "2109241819750191486"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109500380187156622",
+        "created_at": "2026-10-12T04:24:17.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T05:24:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109500380187156622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "952736598306639872",
+              "start": 3,
+              "username": "Koutyuke_514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oU28X1saCt",
+              "end": 67,
+              "expanded_url": "https://x.com/Koutyuke_514/status/2109241819750191486/video/1",
+              "media_key": "13_2109241250432028673",
+              "start": 44,
+              "url": "https://t.co/oU28X1saCt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109500380187156622",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109241250432028673"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109241819750191486",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Koutyuke_514: 超弦千劫の開幕連続回避の個人的オススメのやり方です https://t.co/oU28X1saCt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109241250432028673"
+          ]
+        },
+        "author_id": "952736598306639872",
+        "conversation_id": "2109241819750191486",
+        "created_at": "2026-10-11T11:16:52.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:16:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109241819750191486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oU28X1saCt",
+              "end": 49,
+              "expanded_url": "https://x.com/Koutyuke_514/status/2109241819750191486/video/1",
+              "media_key": "13_2109241250432028673",
+              "start": 26,
+              "url": "https://t.co/oU28X1saCt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109241819750191486",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109241250432028673"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 7494,
+          "like_count": 162,
+          "quote_count": 5,
+          "reply_count": 1,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "超弦千劫の開幕連続回避の個人的オススメのやり方です https://t.co/oU28X1saCt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109500380187156622",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 706,
+          "following_count": 646,
+          "like_count": 30045,
+          "listed_count": 0,
+          "media_count": 267,
+          "tweet_count": 1799
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-15T02:58:00.000Z",
+        "description": "๑壁,用例,紅蓮超弦の人\n๑主成分は思考の書き散らしや独白、ゆるふわゲーム雑記、コスメ、地雷&ロリータ\n๑崩壊3rd、アークナイツ、NTE、ンィー、NIKKE、スタレetc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@koutyuke_514",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@koutyuke_514",
+                "start": 0,
+                "url": "https://t.co/q51HMHFBlK"
+              }
+            ]
+          }
+        },
+        "id": "952736598306639872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109314737951723867",
+        "name": "ひめちゅけ",
+        "pinned_tweet_id": "2108543014247264281",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/952736598306639872/1701982834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1305019505400193024/H83QwMEG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1424,
+          "following_count": 1271,
+          "like_count": 46822,
+          "listed_count": 17,
+          "media_count": 5064,
+          "tweet_count": 36429
+        },
+        "url": "https://t.co/q51HMHFBlK",
+        "username": "Koutyuke_514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

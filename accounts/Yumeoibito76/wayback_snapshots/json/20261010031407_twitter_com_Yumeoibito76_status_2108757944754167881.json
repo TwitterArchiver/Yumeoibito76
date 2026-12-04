@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108563764673126448",
+    "created_at": "2026-10-10T03:14:07.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T04:14:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108757944754167881"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2090691594127343616",
+          "start": 0,
+          "username": "lysander1359"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108757944754167881",
+    "in_reply_to_user_id": "2090691594127343616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108669320637321479",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lysander1359 妈妈"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108563764673126448",
+        "created_at": "2026-10-10T03:14:07.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:14:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108757944754167881"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2090691594127343616",
+              "start": 0,
+              "username": "lysander1359"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108757944754167881",
+        "in_reply_to_user_id": "2090691594127343616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108669320637321479",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lysander1359 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090691594127343616",
+        "conversation_id": "2108563764673126448",
+        "created_at": "2026-10-09T21:21:57.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T22:21:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108669320637321479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108669320637321479",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108563764673126448",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 媽媽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108757944754167881",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 657,
+          "following_count": 617,
+          "like_count": 28332,
+          "listed_count": 0,
+          "media_count": 256,
+          "tweet_count": 1713
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T06:48:43.000Z",
+        "description": "☠🩸🚬💤☠\nISTP-T 谷歌豬夢男🐖🐖 座標台灣 ftm/x 未hrt 很pass🤔泛性戀（？）重度消腫比綜合症 查成分互fo🥰 互關標準：是人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pighub.top",
+                "end": 23,
+                "expanded_url": "https://pighub.top/",
+                "start": 0,
+                "url": "https://t.co/TUluCKVTf9"
+              }
+            ]
+          }
+        },
+        "id": "2090691594127343616",
+        "is_identity_verified": false,
+        "location": "level-974",
+        "most_recent_tweet_id": "2108699134488371334",
+        "name": "Lysander",
+        "pinned_tweet_id": "2108670494681776157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090691594127343616/1791579028",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108661394065469440/wXs2gNOz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 170,
+          "like_count": 8184,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 835
+        },
+        "url": "https://t.co/TUluCKVTf9",
+        "username": "lysander1359",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

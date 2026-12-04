@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2114180779278569557",
+    "created_at": "2026-10-25T02:22:32.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T03:22:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114180779278569557"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lil_tea_cpp/st…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/lil_tea_cpp/status/2114176548014362873",
+          "start": 18,
+          "url": "https://t.co/8hQHuUCnVc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114180779278569557",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114176548014362873",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有灵感了，我想给我的兔子改名叫普瑞 https://t.co/8hQHuUCnVc"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2114180779278569557",
+        "created_at": "2026-10-25T02:22:32.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:22:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114180779278569557"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lil_tea_cpp/st…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/lil_tea_cpp/status/2114176548014362873",
+              "start": 18,
+              "url": "https://t.co/8hQHuUCnVc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114180779278569557",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114176548014362873",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有灵感了，我想给我的兔子改名叫普瑞 https://t.co/8hQHuUCnVc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990368873632436224",
+        "conversation_id": "2114176548014362873",
+        "created_at": "2026-10-25T02:05:43.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:05:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114176548014362873"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/leaf3loveu/sta…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/leaf3loveu/status/2114169458717872441",
+              "start": 31,
+              "url": "https://t.co/YUTrzAP0St"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114176548014362873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114169458717872441",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我姐家的兔子叫多多, 我自从开始 od 之后每次听到都在憋笑 https://t.co/YUTrzAP0St"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114180779278569557",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 803,
+          "like_count": 38720,
+          "listed_count": 0,
+          "media_count": 317,
+          "tweet_count": 2255
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-17T10:38:23.000Z",
+        "description": "she/her, infp\n媳妇: @TSKrwglq\n偶像: @bghtnya\n妈妈: @Irosas_sub\n闺蜜: @error4221018\n双相 + adhd + bpd + cptsd\nsuper coder; trash rapper\nemail: lil.tea.cpp@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 18,
+                "username": "TSKrwglq"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "bghtnya"
+              },
+              {
+                "end": 56,
+                "start": 45,
+                "username": "Irosas_sub"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "error4221018"
+              }
+            ]
+          }
+        },
+        "id": "1990368873632436224",
+        "is_identity_verified": false,
+        "location": "我在 0531 很想霜月",
+        "most_recent_tweet_id": "2114177198831878507",
+        "name": "lil_tea 你茶姐🍥",
+        "pinned_tweet_id": "2110342769533423945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990368873632436224/1786183551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098846514810699776/bKU9exnL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 481,
+          "following_count": 623,
+          "like_count": 27254,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 2737
+        },
+        "url": "",
+        "username": "lil_tea_cpp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

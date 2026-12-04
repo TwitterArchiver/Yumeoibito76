@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2115633499487302102",
+    "created_at": "2026-10-29T02:35:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T03:35:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115633499487302102"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2108201065019789312",
+          "start": 3,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115633499487302102",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 82
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115415002366824954",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hujisheng05: 大家好我是菜菜，我的800fo大号应该是申诉不回来了，所以我来寻回互关Σ_(꒪ཀ꒪」∠) Ⳋ\n这条转发➕关注➕评论，\n抽一个52r🧧两个8.88🧧【11.5开奖】\np2是我的脸p3是我的一些史画，p4是本人（无不良引导，遵医嘱用药）\n然后就是某…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1077,
+        "media_key": "3_2115414861186547712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVt2m7mbQAAyIGW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1223,
+        "media_key": "3_2115414871349342208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVt2nhdbMAA5fvW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2115414902580133888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVt2pVzbQAAQ1E0.jpg",
+        "width": 1080
+      },
+      {
+        "duration_ms": 69199,
+        "height": 720,
+        "media_key": "13_2115414955793305601",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115414955793305601/img/8VW-xh1ZTaItOyCD.jpg",
+        "public_metrics": {
+          "view_count": 222
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/vid/avc1/480x270/EbUwcuPj1QYvDGBA.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/vid/avc1/640x360/H68dkQBrz3FWLP2m.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/vid/avc1/1280x720/753KedO8mKn0SWSJ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/pl/pMeVm_wR7pv5K39K.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2115633499487302102",
+        "created_at": "2026-10-29T02:35:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:35:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115633499487302102"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2108201065019789312",
+              "start": 3,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115633499487302102",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115415002366824954",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hujisheng05: 大家好我是菜菜，我的800fo大号应该是申诉不回来了，所以我来寻回互关Σ_(꒪ཀ꒪」∠) Ⳋ\n这条转发➕关注➕评论，\n抽一个52r🧧两个8.88🧧【11.5开奖】\np2是我的脸p3是我的一些史画，p4是本人（无不良引导，遵医嘱用药）\n然后就是某…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115414861186547712",
+            "3_2115414871349342208",
+            "3_2115414902580133888",
+            "13_2115414955793305601"
+          ]
+        },
+        "author_id": "2108201065019789312",
+        "conversation_id": "2115415002366824954",
+        "created_at": "2026-10-28T12:06:53.000Z",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115415002366824954"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "3_2115414861186547712",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            },
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "3_2115414871349342208",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            },
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "3_2115414902580133888",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            },
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "13_2115414955793305601",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115415002366824954",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115414861186547712"
+          },
+          {
+            "media_key": "3_2115414871349342208"
+          },
+          {
+            "media_key": "3_2115414902580133888"
+          },
+          {
+            "media_key": "13_2115414955793305601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2100,
+          "like_count": 103,
+          "quote_count": 0,
+          "reply_count": 62,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "大家好我是菜菜，我的800fo大号应该是申诉不回来了，所以我来寻回互关Σ_(꒪ཀ꒪」∠) Ⳋ\n这条转发➕关注➕评论，\n抽一个52r🧧两个8.88🧧【11.5开奖】\np2是我的脸p3是我的一些史画，p4是本人（无不良引导，遵医嘱用药）\n然后就是某些别吃别盯着我举报了行吗，举报的全+包庇\np1是之前的帖子开奖情况🙏🏻 https://t.co/RxP7LFPzss"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常碎碎念账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2115633499487302102",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 907,
+          "following_count": 729,
+          "like_count": 40463,
+          "listed_count": 0,
+          "media_count": 333,
+          "tweet_count": 2361
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜，主号@nanahime1cpc 又被封了，夺舍了槲寄生老师🥹💖寻回互关中！｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜感谢相遇感谢认识｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2115472361759912013",
+        "name": "菜菜警官（夺舍版）",
+        "pinned_tweet_id": "2115415002366824954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1791469474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 246,
+          "like_count": 962,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 261
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

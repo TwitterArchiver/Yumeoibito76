@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2094514537777262593",
+        "3_2094514537764671488"
+      ],
+      "media_source_tweet_id": [
+        "2094514549710020959",
+        "2094514549710020959"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113275137462006154",
+    "created_at": "2026-10-22T14:23:50.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T15:23:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113275137462006154"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 33,
+          "tag": "门槛"
+        },
+        {
+          "end": 40,
+          "start": 37,
+          "tag": "女高"
+        },
+        {
+          "end": 45,
+          "start": 41,
+          "tag": "爸爸活"
+        },
+        {
+          "end": 51,
+          "start": 46,
+          "tag": "线下非绿"
+        },
+        {
+          "end": 57,
+          "start": 52,
+          "tag": "全国可飞"
+        },
+        {
+          "end": 61,
+          "start": 58,
+          "tag": "上海"
+        },
+        {
+          "end": 66,
+          "start": 62,
+          "tag": "江浙沪"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2810989664",
+          "start": 3,
+          "username": "____skrgirl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UMSmjD6zjN",
+          "end": 90,
+          "expanded_url": "https://x.com/____skrgirl/status/2094514549710020959/photo/1",
+          "media_key": "3_2094514537777262593",
+          "start": 67,
+          "url": "https://t.co/UMSmjD6zjN"
+        },
+        {
+          "display_url": "pic.x.com/UMSmjD6zjN",
+          "end": 90,
+          "expanded_url": "https://x.com/____skrgirl/status/2094514549710020959/photo/1",
+          "media_key": "3_2094514537764671488",
+          "start": 67,
+          "url": "https://t.co/UMSmjD6zjN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113275137462006154",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2094514537777262593"
+      },
+      {
+        "media_key": "3_2094514537764671488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2094514549710020959",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @____skrgirl: 我喜欢你们….\n欢迎互转互fo\n#门槛 #女高 #爸爸活 #线下非绿 #全国可飞 #上海 #江浙沪 https://t.co/UMSmjD6zjN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1438,
+        "media_key": "3_2094514537777262593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRE13_ka8AEMUyD.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2094514537764671488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRE13_ha0AAx5Qu.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2094514537777262593",
+            "3_2094514537764671488"
+          ],
+          "media_source_tweet_id": [
+            "2094514549710020959",
+            "2094514549710020959"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113275137462006154",
+        "created_at": "2026-10-22T14:23:50.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:23:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113275137462006154"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "门槛"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "女高"
+            },
+            {
+              "end": 45,
+              "start": 41,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 51,
+              "start": 46,
+              "tag": "线下非绿"
+            },
+            {
+              "end": 57,
+              "start": 52,
+              "tag": "全国可飞"
+            },
+            {
+              "end": 61,
+              "start": 58,
+              "tag": "上海"
+            },
+            {
+              "end": 66,
+              "start": 62,
+              "tag": "江浙沪"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2810989664",
+              "start": 3,
+              "username": "____skrgirl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UMSmjD6zjN",
+              "end": 90,
+              "expanded_url": "https://x.com/____skrgirl/status/2094514549710020959/photo/1",
+              "media_key": "3_2094514537777262593",
+              "start": 67,
+              "url": "https://t.co/UMSmjD6zjN"
+            },
+            {
+              "display_url": "pic.x.com/UMSmjD6zjN",
+              "end": 90,
+              "expanded_url": "https://x.com/____skrgirl/status/2094514549710020959/photo/1",
+              "media_key": "3_2094514537764671488",
+              "start": 67,
+              "url": "https://t.co/UMSmjD6zjN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113275137462006154",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2094514537777262593"
+          },
+          {
+            "media_key": "3_2094514537764671488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2094514549710020959",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @____skrgirl: 我喜欢你们….\n欢迎互转互fo\n#门槛 #女高 #爸爸活 #线下非绿 #全国可飞 #上海 #江浙沪 https://t.co/UMSmjD6zjN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2094514537777262593",
+            "3_2094514537764671488"
+          ]
+        },
+        "author_id": "2810989664",
+        "conversation_id": "2094514549710020959",
+        "created_at": "2026-08-31T19:55:57.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-31T20:55:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2094514549710020959"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 16,
+              "tag": "门槛"
+            },
+            {
+              "end": 23,
+              "start": 20,
+              "tag": "女高"
+            },
+            {
+              "end": 28,
+              "start": 24,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "线下非绿"
+            },
+            {
+              "end": 40,
+              "start": 35,
+              "tag": "全国可飞"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "上海"
+            },
+            {
+              "end": 49,
+              "start": 45,
+              "tag": "江浙沪"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UMSmjD6zjN",
+              "end": 73,
+              "expanded_url": "https://x.com/____skrgirl/status/2094514549710020959/photo/1",
+              "media_key": "3_2094514537777262593",
+              "start": 50,
+              "url": "https://t.co/UMSmjD6zjN"
+            },
+            {
+              "display_url": "pic.x.com/UMSmjD6zjN",
+              "end": 73,
+              "expanded_url": "https://x.com/____skrgirl/status/2094514549710020959/photo/1",
+              "media_key": "3_2094514537764671488",
+              "start": 50,
+              "url": "https://t.co/UMSmjD6zjN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2094514549710020959",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2094514537777262593"
+          },
+          {
+            "media_key": "3_2094514537764671488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4870,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "我喜欢你们….\n欢迎互转互fo\n#门槛 #女高 #爸爸活 #线下非绿 #全国可飞 #上海 #江浙沪 https://t.co/UMSmjD6zjN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113275137462006154",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 774,
+          "like_count": 37247,
+          "listed_count": 0,
+          "media_count": 311,
+          "tweet_count": 2184
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-09-15T09:23:49.000Z",
+        "description": "你曾经那么疼痛的悲伤在今天的我看来只是孩子气",
+        "id": "2810989664",
+        "is_identity_verified": false,
+        "location": "88/288/520 口令赞赏码备注wx号",
+        "most_recent_tweet_id": "2113271677153161302",
+        "name": "喵",
+        "pinned_tweet_id": "2094514549710020959",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2810989664/1783556013",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102635392961019905/Mh7ifWo3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 772,
+          "following_count": 37,
+          "like_count": 2182,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 401
+        },
+        "url": "",
+        "username": "____skrgirl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Advertising",
+          "id": "857878521472888832",
+          "name": "Advertising"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Advertising",
+          "id": "857878521472888832",
+          "name": "Advertising"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272636957504356352",
+          "name": "Business professions"
+        }
+      }
+    ],
+    "conversation_id": "2121070094210240739",
+    "created_at": "2026-11-13T02:38:12.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T03:38:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121070094210240739"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Eyaaaad/status…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/Eyaaaad/status/2120969599307174324",
+          "start": 3,
+          "url": "https://t.co/BVhw23aCJp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121070094210240739",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120969599307174324",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我操 https://t.co/BVhw23aCJp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 740,
+        "media_key": "3_2120969559435829248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8yk7GW4AAp8NP.png",
+        "width": 740
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Advertising",
+              "id": "857878521472888832",
+              "name": "Advertising"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Advertising",
+              "id": "857878521472888832",
+              "name": "Advertising"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272636957504356352",
+              "name": "Business professions"
+            }
+          }
+        ],
+        "conversation_id": "2121070094210240739",
+        "created_at": "2026-11-13T02:38:12.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T03:38:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121070094210240739"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Eyaaaad/status…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/Eyaaaad/status/2120969599307174324",
+              "start": 3,
+              "url": "https://t.co/BVhw23aCJp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121070094210240739",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120969599307174324",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我操 https://t.co/BVhw23aCJp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120969559435829248"
+          ]
+        },
+        "author_id": "252992709",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1134409430462750720",
+              "name": "Eyaad AlHamoud (إيـاد الحمود)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Advertising",
+              "id": "857878521472888832",
+              "name": "Advertising"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Advertising",
+              "id": "857878521472888832",
+              "name": "Advertising"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272636957504356352",
+              "name": "Business professions"
+            }
+          }
+        ],
+        "conversation_id": "2120969599307174324",
+        "created_at": "2026-11-12T19:58:52.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T20:58:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120969599307174324"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hedGNFi1mo",
+              "end": 132,
+              "expanded_url": "https://x.com/Eyaaaad/status/2120969599307174324/photo/1",
+              "media_key": "3_2120969559435829248",
+              "start": 109,
+              "url": "https://t.co/hedGNFi1mo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120969599307174324",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "3_2120969559435829248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 252,
+          "impression_count": 285474,
+          "like_count": 1445,
+          "quote_count": 721,
+          "reply_count": 250,
+          "retweet_count": 467
+        },
+        "reply_settings": "everyone",
+        "text": "قبل قليل...\n\nالإعلان عن تحديث جديد في منصة X يخولك لرفع حتى 20 صورة بدلاً من الحد السابق الذي كان 4 صور فقط. https://t.co/hedGNFi1mo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121070094210240739",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 942,
+          "following_count": 776,
+          "like_count": 46635,
+          "listed_count": 0,
+          "media_count": 397,
+          "tweet_count": 2798
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-02-16T10:14:02.000Z",
+        "description": "أنشر غرائب الأخبار والمقاطع والدراسات العالمية التي قد لاينشرها الإعلام .. للتواصل: واتساب https://t.co/Y1A2URL2ua ads.eyaaaad@gmail.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Wa.me/966564550608",
+                "end": 114,
+                "expanded_url": "http://Wa.me/966564550608",
+                "start": 91,
+                "url": "https://t.co/Y1A2URL2ua"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "snapchat.com/add/eyad.alham…",
+                "end": 23,
+                "expanded_url": "https://www.snapchat.com/add/eyad.alhamoud",
+                "start": 0,
+                "url": "https://t.co/VXrOwKBcdO"
+              }
+            ]
+          }
+        },
+        "id": "252992709",
+        "is_identity_verified": true,
+        "location": "رخصة فال 1100050534",
+        "most_recent_tweet_id": "2121046678723584077",
+        "name": "إياد الحمود",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/252992709/1623437779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1617557465997918210/wRkbwWP0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4475511,
+          "following_count": 829,
+          "like_count": 16778,
+          "listed_count": 4647,
+          "media_count": 20582,
+          "tweet_count": 74486
+        },
+        "url": "https://t.co/VXrOwKBcdO",
+        "username": "Eyaaaad",
+        "verified": true,
+        "verified_type": "blue",
+        "withheld": {
+          "country_codes": [
+            "AE"
+          ]
+        }
+      }
+    ]
+  }
+}

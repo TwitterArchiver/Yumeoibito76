@@ -1,0 +1,471 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111861697577115649",
+        "3_2111861697560420353",
+        "3_2111861697568780288",
+        "3_2111861697627439104"
+      ],
+      "media_source_tweet_id": [
+        "2111861727885148293",
+        "2111861727885148293",
+        "2111861727885148293",
+        "2111861727885148293"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2112007623927378351",
+    "created_at": "2026-10-19T02:27:11.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T03:27:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112007623927378351"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1675444856288870401",
+          "start": 3,
+          "username": "Maedarikuonly1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SnKkfPgCUS",
+          "end": 133,
+          "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+          "media_key": "3_2111861697577115649",
+          "start": 110,
+          "url": "https://t.co/SnKkfPgCUS"
+        },
+        {
+          "display_url": "pic.x.com/SnKkfPgCUS",
+          "end": 133,
+          "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+          "media_key": "3_2111861697560420353",
+          "start": 110,
+          "url": "https://t.co/SnKkfPgCUS"
+        },
+        {
+          "display_url": "pic.x.com/SnKkfPgCUS",
+          "end": 133,
+          "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+          "media_key": "3_2111861697568780288",
+          "start": 110,
+          "url": "https://t.co/SnKkfPgCUS"
+        },
+        {
+          "display_url": "pic.x.com/SnKkfPgCUS",
+          "end": 133,
+          "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+          "media_key": "3_2111861697627439104",
+          "start": 110,
+          "url": "https://t.co/SnKkfPgCUS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112007623927378351",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111861697577115649"
+      },
+      {
+        "media_key": "3_2111861697560420353"
+      },
+      {
+        "media_key": "3_2111861697568780288"
+      },
+      {
+        "media_key": "3_2111861697627439104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111861727885148293",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Maedarikuonly1: 号主已成年/双相情感障碍/overdose/🈹\n找我互fo吧，我需要小看一下成分，年龄特别小的宝宝我就不回了你懂的，我不放割图了我被马斯克盯上了别再封我了别赶我走…\n帮我转转帖喵 https://t.co/SnKkfPgCUS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111861697577115649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7XBlrWYAETZCC.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111861697560420353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7XBlnXoAEs5fz.jpg",
+        "width": 1536
+      },
+      {
+        "height": 675,
+        "media_key": "3_2111861697568780288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7XBlpXMAA_izK.jpg",
+        "width": 900
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111861697627439104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7XBl3WQAApg0I.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111861697577115649",
+            "3_2111861697560420353",
+            "3_2111861697568780288",
+            "3_2111861697627439104"
+          ],
+          "media_source_tweet_id": [
+            "2111861727885148293",
+            "2111861727885148293",
+            "2111861727885148293",
+            "2111861727885148293"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112007623927378351",
+        "created_at": "2026-10-19T02:27:11.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:27:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112007623927378351"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1675444856288870401",
+              "start": 3,
+              "username": "Maedarikuonly1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 133,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697577115649",
+              "start": 110,
+              "url": "https://t.co/SnKkfPgCUS"
+            },
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 133,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697560420353",
+              "start": 110,
+              "url": "https://t.co/SnKkfPgCUS"
+            },
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 133,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697568780288",
+              "start": 110,
+              "url": "https://t.co/SnKkfPgCUS"
+            },
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 133,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697627439104",
+              "start": 110,
+              "url": "https://t.co/SnKkfPgCUS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112007623927378351",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111861697577115649"
+          },
+          {
+            "media_key": "3_2111861697560420353"
+          },
+          {
+            "media_key": "3_2111861697568780288"
+          },
+          {
+            "media_key": "3_2111861697627439104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111861727885148293",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Maedarikuonly1: 号主已成年/双相情感障碍/overdose/🈹\n找我互fo吧，我需要小看一下成分，年龄特别小的宝宝我就不回了你懂的，我不放割图了我被马斯克盯上了别再封我了别赶我走…\n帮我转转帖喵 https://t.co/SnKkfPgCUS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111861697577115649",
+            "3_2111861697560420353",
+            "3_2111861697568780288",
+            "3_2111861697627439104"
+          ]
+        },
+        "author_id": "1675444856288870401",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111861727885148293",
+        "created_at": "2026-10-18T16:47:27.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:47:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111861727885148293"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 113,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697577115649",
+              "start": 90,
+              "url": "https://t.co/SnKkfPgCUS"
+            },
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 113,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697560420353",
+              "start": 90,
+              "url": "https://t.co/SnKkfPgCUS"
+            },
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 113,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697568780288",
+              "start": 90,
+              "url": "https://t.co/SnKkfPgCUS"
+            },
+            {
+              "display_url": "pic.x.com/SnKkfPgCUS",
+              "end": 113,
+              "expanded_url": "https://x.com/Maedarikuonly1/status/2111861727885148293/photo/1",
+              "media_key": "3_2111861697627439104",
+              "start": 90,
+              "url": "https://t.co/SnKkfPgCUS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111861727885148293",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111861697577115649"
+          },
+          {
+            "media_key": "3_2111861697560420353"
+          },
+          {
+            "media_key": "3_2111861697568780288"
+          },
+          {
+            "media_key": "3_2111861697627439104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1030,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "号主已成年/双相情感障碍/overdose/🈹\n找我互fo吧，我需要小看一下成分，年龄特别小的宝宝我就不回了你懂的，我不放割图了我被马斯克盯上了别再封我了别赶我走…\n帮我转转帖喵 https://t.co/SnKkfPgCUS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112007623927378351",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 816,
+          "following_count": 731,
+          "like_count": 34680,
+          "listed_count": 0,
+          "media_count": 293,
+          "tweet_count": 2043
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-02T10:02:43.000Z",
+        "description": "我的ID叫干嘛\n爱着沃尔玛塑料袋，备孕中。少管我是谁，认识我的肯定认得出来。想fo就fo，我不会无缘由取关任何人。最喜欢的运动是左脑揍右脑，右脑再打回来，谁也不吃亏。",
+        "id": "1675444856288870401",
+        "is_identity_verified": false,
+        "location": "Украина",
+        "most_recent_tweet_id": "2111904949001195716",
+        "name": "Она не хочет умирать🍀",
+        "pinned_tweet_id": "2111861727885148293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1675444856288870401/1761213390",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986111679604903936/qclllEvE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 700,
+          "following_count": 351,
+          "like_count": 5046,
+          "listed_count": 0,
+          "media_count": 263,
+          "tweet_count": 1746
+        },
+        "url": "",
+        "username": "Maedarikuonly1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

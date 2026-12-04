@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119057601468174336"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2119057614852014273",
+    "created_at": "2026-11-07T13:21:20.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:21:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119057614852014273"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/jnj8VHACYW",
+          "end": 78,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2119057614852014273/photo/1",
+          "media_key": "3_2119057601468174336",
+          "start": 55,
+          "url": "https://t.co/jnj8VHACYW"
+        },
+        {
+          "display_url": "x.com/Yumeoibito76/s…",
+          "end": 102,
+          "expanded_url": "https://twitter.com/Yumeoibito76/status/2119054379076710558",
+          "start": 79,
+          "url": "https://t.co/ZkXZbRuZ3I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119057614852014273",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119057601468174336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119054379076710558",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "sos，求助，救命，我在全部聊天和群聊里面都没法直接看到这个群，得搜蒋介石才能找到这个群，有人知道要怎么办吗 https://t.co/jnj8VHACYW https://t.co/ZkXZbRuZ3I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 398,
+        "media_key": "3_2119057601468174336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhnqUoaEAA07JN.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119057601468174336"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2119057614852014273",
+        "created_at": "2026-11-07T13:21:20.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:21:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119057614852014273"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jnj8VHACYW",
+              "end": 78,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2119057614852014273/photo/1",
+              "media_key": "3_2119057601468174336",
+              "start": 55,
+              "url": "https://t.co/jnj8VHACYW"
+            },
+            {
+              "display_url": "x.com/Yumeoibito76/s…",
+              "end": 102,
+              "expanded_url": "https://twitter.com/Yumeoibito76/status/2119054379076710558",
+              "start": 79,
+              "url": "https://t.co/ZkXZbRuZ3I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119057614852014273",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119057601468174336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119054379076710558",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "sos，求助，救命，我在全部聊天和群聊里面都没法直接看到这个群，得搜蒋介石才能找到这个群，有人知道要怎么办吗 https://t.co/jnj8VHACYW https://t.co/ZkXZbRuZ3I"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2119054379076710558",
+        "created_at": "2026-11-07T13:08:28.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:08:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119054379076710558"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/chat/group_join/g2119053152750330039/1R9c0mWML5",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2117114183275937793/k65qNL8S?format=png&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117114183275937793/k65qNL8S?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/WIzt6udZzC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119054379076710558",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/WIzt6udZzC你们可以进来伤害蒋介石的肛门"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2119057614852014273",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 935,
+          "following_count": 760,
+          "like_count": 44916,
+          "listed_count": 0,
+          "media_count": 379,
+          "tweet_count": 2659
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

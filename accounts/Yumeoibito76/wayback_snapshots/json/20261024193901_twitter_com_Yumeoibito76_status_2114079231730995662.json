@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2114079231730995662",
+    "created_at": "2026-10-24T19:39:01.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T20:39:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114079231730995662"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2114079231730995662",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我的头七应该在春天，最潮湿的季节任由尸体腐烂发臭\n然后不知道敏感肌马斯克会不会把这条也判违规\n然后我突然想问为什么春药要叫做伟哥？\n说到伟哥，我想起来我原神兑换码还没换\n话又说回来，我今天买了一个bjd坐垫和站立支撑架，然后我刚刚揉眼睛变得很痛\n然后我现在很饿了，我喝水不知道为什么是苦的，\n然后我的兔子就在窗外，我很焦虑不知道该怎么办，他们会打架啊，我服了，然后那个小的兔子今天摔了一跤，从高处掉下来，差不多一米二的高度掉下来，它才刚满月的，我怕它会不会摔残了，\n然后我想再充几个月蓝V，但是我又想充崩三的大月卡，但是我又没什么钱了，"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我的头七应该在春天，最潮湿的季节任由尸体腐烂发臭\n然后不知道敏感肌马斯克会不会把这条也判违规\n然后我突然想问为什么春药要叫做伟哥？\n说到伟哥，我想起来我原神兑换码还没换\n话又说回来，我今天买了一个bjd坐垫和站立支撑架，然后我刚刚揉眼睛变得很痛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2114079231730995662",
+        "created_at": "2026-10-24T19:39:01.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:39:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114079231730995662"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114079231730995662",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我的头七应该在春天，最潮湿的季节任由尸体腐烂发臭\n然后不知道敏感肌马斯克会不会把这条也判违规\n然后我突然想问为什么春药要叫做伟哥？\n说到伟哥，我想起来我原神兑换码还没换\n话又说回来，我今天买了一个bjd坐垫和站立支撑架，然后我刚刚揉眼睛变得很痛\n然后我现在很饿了，我喝水不知道为什么是苦的，\n然后我的兔子就在窗外，我很焦虑不知道该怎么办，他们会打架啊，我服了，然后那个小的兔子今天摔了一跤，从高处掉下来，差不多一米二的高度掉下来，它才刚满月的，我怕它会不会摔残了，\n然后我想再充几个月蓝V，但是我又想充崩三的大月卡，但是我又没什么钱了，"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的头七应该在春天，最潮湿的季节任由尸体腐烂发臭\n然后不知道敏感肌马斯克会不会把这条也判违规\n然后我突然想问为什么春药要叫做伟哥？\n说到伟哥，我想起来我原神兑换码还没换\n话又说回来，我今天买了一个bjd坐垫和站立支撑架，然后我刚刚揉眼睛变得很痛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114079231730995662",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 877,
+          "following_count": 795,
+          "like_count": 38679,
+          "listed_count": 0,
+          "media_count": 316,
+          "tweet_count": 2253
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

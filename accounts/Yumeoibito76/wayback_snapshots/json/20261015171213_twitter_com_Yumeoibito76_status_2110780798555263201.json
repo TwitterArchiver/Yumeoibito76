@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2110780798555263201",
+    "created_at": "2026-10-15T17:12:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T18:12:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110780798555263201"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1979689097196392448",
+          "start": 3,
+          "username": "daenerystopia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110780798555263201",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2129
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110483872341164231",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @daenerystopia: ser uma pessoa que têm ideações suicidas desde os 11 anos e que sempre viu o suicídio como uma opção faz com que vc olhe…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2110780798555263201",
+        "created_at": "2026-10-15T17:12:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T18:12:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110780798555263201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1979689097196392448",
+              "start": 3,
+              "username": "daenerystopia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110780798555263201",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2129
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110483872341164231",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @daenerystopia: ser uma pessoa que têm ideações suicidas desde os 11 anos e que sempre viu o suicídio como uma opção faz com que vc olhe…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1979689097196392448",
+        "conversation_id": "2110483872341164231",
+        "created_at": "2026-10-14T21:32:20.000Z",
+        "display_text_range": [
+          0,
+          235
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T22:32:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110483872341164231"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110483872341164231",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 342,
+          "impression_count": 75062,
+          "like_count": 9494,
+          "quote_count": 77,
+          "reply_count": 37,
+          "retweet_count": 2129
+        },
+        "reply_settings": "everyone",
+        "text": "ser uma pessoa que têm ideações suicidas desde os 11 anos e que sempre viu o suicídio como uma opção faz com que vc olhe pra vida miserável dos outros e pense com frequência \"eu realmente não sei como essa pessoa nunca tentou se matar\""
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2110780798555263201",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 764,
+          "following_count": 682,
+          "like_count": 32735,
+          "listed_count": 0,
+          "media_count": 278,
+          "tweet_count": 1909
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-18T23:20:46.000Z",
+        "description": "faço lobotomia à domicílio",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "aligooning.straw.page",
+                "end": 23,
+                "expanded_url": "https://aligooning.straw.page",
+                "start": 0,
+                "url": "https://t.co/XiQsMwUGH8"
+              }
+            ]
+          }
+        },
+        "id": "1979689097196392448",
+        "is_identity_verified": false,
+        "location": "25⠀profic⠀pt-br / eng",
+        "most_recent_tweet_id": "2110770779717500985",
+        "name": "maddu ☭",
+        "pinned_tweet_id": "2093000834657267994",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979689097196392448/1790886462",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105756446415548416/kmQDqw4z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 330,
+          "like_count": 74056,
+          "listed_count": 0,
+          "media_count": 1577,
+          "tweet_count": 5885
+        },
+        "url": "https://t.co/XiQsMwUGH8",
+        "username": "daenerystopia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

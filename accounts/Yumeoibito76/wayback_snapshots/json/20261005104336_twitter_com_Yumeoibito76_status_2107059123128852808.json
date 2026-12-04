@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106773947714846720",
+        "3_2106773947731599360"
+      ],
+      "media_source_tweet_id": [
+        "2106773954203714035",
+        "2106773954203714035"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107059123128852808",
+    "created_at": "2026-10-05T10:43:36.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T11:43:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107059123128852808"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1808992703310680064",
+          "start": 3,
+          "username": "terminalATE"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tgJD3R9Bjw",
+          "end": 98,
+          "expanded_url": "https://x.com/terminalATE/status/2106773954203714035/photo/1",
+          "media_key": "3_2106773947714846720",
+          "start": 75,
+          "url": "https://t.co/tgJD3R9Bjw"
+        },
+        {
+          "display_url": "pic.x.com/tgJD3R9Bjw",
+          "end": 98,
+          "expanded_url": "https://x.com/terminalATE/status/2106773954203714035/photo/1",
+          "media_key": "3_2106773947731599360",
+          "start": 75,
+          "url": "https://t.co/tgJD3R9Bjw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107059123128852808",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2106773947714846720"
+      },
+      {
+        "media_key": "3_2106773947731599360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 287
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106773954203714035",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @terminalATE: that time i logged into hi3 and senti was having a moment https://t.co/tgJD3R9Bjw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1430,
+        "media_key": "3_2106773947714846720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzDvkeXQAAJfDn.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1013,
+        "media_key": "3_2106773947731599360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzDvkiW4AABeXN.jpg",
+        "width": 845
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106773947714846720",
+            "3_2106773947731599360"
+          ],
+          "media_source_tweet_id": [
+            "2106773954203714035",
+            "2106773954203714035"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107059123128852808",
+        "created_at": "2026-10-05T10:43:36.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:43:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107059123128852808"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1808992703310680064",
+              "start": 3,
+              "username": "terminalATE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tgJD3R9Bjw",
+              "end": 98,
+              "expanded_url": "https://x.com/terminalATE/status/2106773954203714035/photo/1",
+              "media_key": "3_2106773947714846720",
+              "start": 75,
+              "url": "https://t.co/tgJD3R9Bjw"
+            },
+            {
+              "display_url": "pic.x.com/tgJD3R9Bjw",
+              "end": 98,
+              "expanded_url": "https://x.com/terminalATE/status/2106773954203714035/photo/1",
+              "media_key": "3_2106773947731599360",
+              "start": 75,
+              "url": "https://t.co/tgJD3R9Bjw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107059123128852808",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2106773947714846720"
+          },
+          {
+            "media_key": "3_2106773947731599360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 287
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106773954203714035",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @terminalATE: that time i logged into hi3 and senti was having a moment https://t.co/tgJD3R9Bjw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106773947714846720",
+            "3_2106773947731599360"
+          ]
+        },
+        "author_id": "1808992703310680064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106773954203714035",
+        "created_at": "2026-10-04T15:50:27.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T16:50:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106773954203714035"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tgJD3R9Bjw",
+              "end": 81,
+              "expanded_url": "https://x.com/terminalATE/status/2106773954203714035/photo/1",
+              "media_key": "3_2106773947714846720",
+              "start": 58,
+              "url": "https://t.co/tgJD3R9Bjw"
+            },
+            {
+              "display_url": "pic.x.com/tgJD3R9Bjw",
+              "end": 81,
+              "expanded_url": "https://x.com/terminalATE/status/2106773954203714035/photo/1",
+              "media_key": "3_2106773947731599360",
+              "start": 58,
+              "url": "https://t.co/tgJD3R9Bjw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106773954203714035",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2106773947714846720"
+          },
+          {
+            "media_key": "3_2106773947731599360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 311,
+          "impression_count": 36422,
+          "like_count": 3405,
+          "quote_count": 7,
+          "reply_count": 16,
+          "retweet_count": 287
+        },
+        "reply_settings": "everyone",
+        "text": "that time i logged into hi3 and senti was having a moment https://t.co/tgJD3R9Bjw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107059123128852808",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 573,
+          "following_count": 563,
+          "like_count": 24294,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 1367
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-04T22:34:13.000Z",
+        "description": "the iconic terminalATE that you’ve likely heard all about loved and blocked by many😍 marisa honkai’s biggest bully",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "terminalate.straw.page",
+                "end": 23,
+                "expanded_url": "https://terminalate.straw.page",
+                "start": 0,
+                "url": "https://t.co/wbYmgMwUir"
+              }
+            ]
+          }
+        },
+        "id": "1808992703310680064",
+        "is_identity_verified": false,
+        "location": "she/her",
+        "most_recent_tweet_id": "2106952658313453681",
+        "name": "prometheus no. 17",
+        "pinned_tweet_id": "1811482078745121165",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1808992703310680064/1731872104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984868463072944128/7Saz3CKh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2706,
+          "following_count": 582,
+          "like_count": 20872,
+          "listed_count": 10,
+          "media_count": 6225,
+          "tweet_count": 17023
+        },
+        "url": "https://t.co/wbYmgMwUir",
+        "username": "terminalATE",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120468073388122112"
+      ],
+      "media_source_tweet_id": [
+        "2120469117321060659"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2120835482862924277",
+    "created_at": "2026-11-12T11:05:56.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T12:05:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120835482862924277"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 84,
+          "start": 70,
+          "tag": "GenshinImpact"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1765421318873481220",
+          "start": 3,
+          "username": "lyn49556"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oZufQRquHP",
+          "end": 108,
+          "expanded_url": "https://x.com/lyn49556/status/2120469117321060659/video/1",
+          "media_key": "13_2120468073388122112",
+          "start": 85,
+          "url": "https://t.co/oZufQRquHP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120835482862924277",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2120468073388122112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 263
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120469117321060659",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lyn49556: Genshin NEEDS stop with these auto playing cutscenes 😭\n\n#GenshinImpact https://t.co/oZufQRquHP"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10377,
+        "height": 890,
+        "media_key": "13_2120468073388122112",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120468073388122112/img/T9rTNUm5ncD2aWSr.jpg",
+        "public_metrics": {
+          "view_count": 31405
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120468073388122112/vid/avc1/326x270/dEsvQNucx1rzh3NT.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120468073388122112/vid/avc1/1080x890/3L7aKvCdJqzv1lnb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120468073388122112/pl/UPWf1HVnI5tRB8vf.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120468073388122112/vid/avc1/872x720/YBxgEZTsvNTEK7ml.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120468073388122112/vid/avc1/436x360/vwPg1V1PSQSFDa78.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120468073388122112"
+          ],
+          "media_source_tweet_id": [
+            "2120469117321060659"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2120835482862924277",
+        "created_at": "2026-11-12T11:05:56.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:05:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120835482862924277"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 84,
+              "start": 70,
+              "tag": "GenshinImpact"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1765421318873481220",
+              "start": 3,
+              "username": "lyn49556"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oZufQRquHP",
+              "end": 108,
+              "expanded_url": "https://x.com/lyn49556/status/2120469117321060659/video/1",
+              "media_key": "13_2120468073388122112",
+              "start": 85,
+              "url": "https://t.co/oZufQRquHP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120835482862924277",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2120468073388122112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 263
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120469117321060659",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lyn49556: Genshin NEEDS stop with these auto playing cutscenes 😭\n\n#GenshinImpact https://t.co/oZufQRquHP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120468073388122112"
+          ]
+        },
+        "author_id": "1765421318873481220",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2120469117321060659",
+        "created_at": "2026-11-11T10:50:08.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T11:50:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120469117321060659"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 70,
+              "start": 56,
+              "tag": "GenshinImpact"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oZufQRquHP",
+              "end": 94,
+              "expanded_url": "https://x.com/lyn49556/status/2120469117321060659/video/1",
+              "media_key": "13_2120468073388122112",
+              "start": 71,
+              "url": "https://t.co/oZufQRquHP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120469117321060659",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2120468073388122112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 209,
+          "impression_count": 48672,
+          "like_count": 3535,
+          "quote_count": 27,
+          "reply_count": 20,
+          "retweet_count": 263
+        },
+        "reply_settings": "everyone",
+        "text": "Genshin NEEDS stop with these auto playing cutscenes 😭\n\n#GenshinImpact https://t.co/oZufQRquHP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2120835482862924277",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 930,
+          "following_count": 768,
+          "like_count": 46136,
+          "listed_count": 0,
+          "media_count": 392,
+          "tweet_count": 2727
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-06T16:57:33.000Z",
+        "description": "All about Gacha, Memes, News, Anime, Etc.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lootbar.gg/shop/Lyn",
+                "end": 23,
+                "expanded_url": "https://lootbar.gg/shop/Lyn",
+                "start": 0,
+                "url": "https://t.co/IBQGxE9Jf9"
+              }
+            ]
+          }
+        },
+        "id": "1765421318873481220",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2120827809983844363",
+        "name": "lyn",
+        "pinned_tweet_id": "2120087781406077120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1765421318873481220/1735455068",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1873260444502376450/w2bymgpY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104260,
+          "following_count": 62,
+          "like_count": 582,
+          "listed_count": 197,
+          "media_count": 8838,
+          "tweet_count": 11592
+        },
+        "url": "https://t.co/IBQGxE9Jf9",
+        "username": "lyn49556",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

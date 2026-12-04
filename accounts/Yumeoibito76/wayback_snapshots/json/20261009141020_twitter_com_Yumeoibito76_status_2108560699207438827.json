@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108459768209891769",
+    "created_at": "2026-10-09T14:10:20.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:10:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108560699207438827"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 23,
+          "start": 14,
+          "tag": "奶龙大战迷你世界"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1689906518446182400",
+          "start": 0,
+          "username": "KiriyoruYuki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108560699207438827",
+    "in_reply_to_user_id": "1689906518446182400",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108560148172321119",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KiriyoruYuki #奶龙大战迷你世界"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108459768209891769",
+        "created_at": "2026-10-09T14:10:20.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:10:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108560699207438827"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 14,
+              "tag": "奶龙大战迷你世界"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1689906518446182400",
+              "start": 0,
+              "username": "KiriyoruYuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108560699207438827",
+        "in_reply_to_user_id": "1689906518446182400",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108560148172321119",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KiriyoruYuki #奶龙大战迷你世界"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689906518446182400",
+        "conversation_id": "2108459768209891769",
+        "created_at": "2026-10-09T14:08:09.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:08:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108560148172321119"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108560148172321119",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108459768209891769",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 😨何tag"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108560699207438827",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 627,
+          "following_count": 608,
+          "like_count": 28131,
+          "listed_count": 0,
+          "media_count": 248,
+          "tweet_count": 1681
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T07:48:33.000Z",
+        "description": "07｜是一个混了18年然后发现自己废物一个可是又想打好游戏玩刀做刀学日语润学还想当男娘于是觉醒自恨人格妄图提升自己但只能在广东某破本读计算机的同时慢慢向成为人类迈进的生理男心理enby🏳️‍🌈的永恒轮回重度玩家呀\n欢迎找我闲聊,或者打永恒轮回,在没有现实顾虑的这里\n也许我能给你些不一样的回复,或者和你打永恒轮回",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KiriyoruYuki",
+                "end": 23,
+                "expanded_url": "http://t.me/KiriyoruYuki",
+                "start": 0,
+                "url": "https://t.co/RnF1R1Npho"
+              }
+            ]
+          }
+        },
+        "id": "1689906518446182400",
+        "is_identity_verified": false,
+        "location": "feel free to DM→",
+        "most_recent_tweet_id": "2108560148172321119",
+        "name": "霧夜 ユキ",
+        "pinned_tweet_id": "2107131272137158741",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689906518446182400/1787450981",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083227485802815488/ioOTPdeG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 298,
+          "following_count": 380,
+          "like_count": 3546,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 846
+        },
+        "url": "https://t.co/RnF1R1Npho",
+        "username": "KiriyoruYuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

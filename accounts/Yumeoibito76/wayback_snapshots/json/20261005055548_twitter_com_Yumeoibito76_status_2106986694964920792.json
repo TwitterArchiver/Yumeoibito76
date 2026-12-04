@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2045106090950696960",
+        "3_2045106090959142912"
+      ],
+      "media_source_tweet_id": [
+        "2045106098928333080",
+        "2045106098928333080"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2106986694964920792",
+    "created_at": "2026-10-05T05:55:48.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T06:55:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106986694964920792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2041223587873312769",
+          "start": 3,
+          "username": "duorendusk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lE9dCKfAUs",
+          "end": 69,
+          "expanded_url": "https://x.com/duorendusk/status/2045106098928333080/photo/1",
+          "media_key": "3_2045106090950696960",
+          "start": 46,
+          "url": "https://t.co/lE9dCKfAUs"
+        },
+        {
+          "display_url": "pic.x.com/lE9dCKfAUs",
+          "end": 69,
+          "expanded_url": "https://x.com/duorendusk/status/2045106098928333080/photo/1",
+          "media_key": "3_2045106090959142912",
+          "start": 46,
+          "url": "https://t.co/lE9dCKfAUs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106986694964920792",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2045106090950696960"
+      },
+      {
+        "media_key": "3_2045106090959142912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2045106098928333080",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @duorendusk: 这条推发完，号就炸了😭😭😭\n现推友找回中，求转发扩散！！！ https://t.co/lE9dCKfAUs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2045106090950696960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HGGtJ38aoAAaCgA.jpg",
+        "width": 644
+      },
+      {
+        "height": 1199,
+        "media_key": "3_2045106090959142912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HGGtJ3-bgAAiE5P.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2045106090950696960",
+            "3_2045106090959142912"
+          ],
+          "media_source_tweet_id": [
+            "2045106098928333080",
+            "2045106098928333080"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2106986694964920792",
+        "created_at": "2026-10-05T05:55:48.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T06:55:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106986694964920792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2041223587873312769",
+              "start": 3,
+              "username": "duorendusk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lE9dCKfAUs",
+              "end": 69,
+              "expanded_url": "https://x.com/duorendusk/status/2045106098928333080/photo/1",
+              "media_key": "3_2045106090950696960",
+              "start": 46,
+              "url": "https://t.co/lE9dCKfAUs"
+            },
+            {
+              "display_url": "pic.x.com/lE9dCKfAUs",
+              "end": 69,
+              "expanded_url": "https://x.com/duorendusk/status/2045106098928333080/photo/1",
+              "media_key": "3_2045106090959142912",
+              "start": 46,
+              "url": "https://t.co/lE9dCKfAUs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106986694964920792",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2045106090950696960"
+          },
+          {
+            "media_key": "3_2045106090959142912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2045106098928333080",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @duorendusk: 这条推发完，号就炸了😭😭😭\n现推友找回中，求转发扩散！！！ https://t.co/lE9dCKfAUs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2045106090950696960",
+            "3_2045106090959142912"
+          ]
+        },
+        "author_id": "2041223587873312769",
+        "conversation_id": "2045106098928333080",
+        "created_at": "2026-04-17T11:44:24.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-17T12:44:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2045106098928333080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lE9dCKfAUs",
+              "end": 53,
+              "expanded_url": "https://x.com/duorendusk/status/2045106098928333080/photo/1",
+              "media_key": "3_2045106090950696960",
+              "start": 30,
+              "url": "https://t.co/lE9dCKfAUs"
+            },
+            {
+              "display_url": "pic.x.com/lE9dCKfAUs",
+              "end": 53,
+              "expanded_url": "https://x.com/duorendusk/status/2045106098928333080/photo/1",
+              "media_key": "3_2045106090959142912",
+              "start": 30,
+              "url": "https://t.co/lE9dCKfAUs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2045106098928333080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2045106090950696960"
+          },
+          {
+            "media_key": "3_2045106090959142912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 8383,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "这条推发完，号就炸了😭😭😭\n现推友找回中，求转发扩散！！！ https://t.co/lE9dCKfAUs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2106986694964920792",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 560,
+          "like_count": 24239,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 1366
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T18:37:09.000Z",
+        "description": "你好，我是白羽      荒诞主义者 / 双向 / BPD / ADHD / 双向确诊，ADHD确诊，异性症确诊，神经痛确诊，徘徊在漂浮与坠落之间，在精神内耗里寻找平衡    \n\n记录化学平衡与精神碎片",
+        "id": "2041223587873312769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106767808898199812",
+        "name": "白羽🏳️‍⚧️🍥三代目",
+        "pinned_tweet_id": "2045106098928333080",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041225867570057217/wsh03C5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 491,
+          "following_count": 366,
+          "like_count": 375,
+          "listed_count": 1,
+          "media_count": 52,
+          "tweet_count": 682
+        },
+        "url": "",
+        "username": "duorendusk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

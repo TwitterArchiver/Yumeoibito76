@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2112138892858265871",
+    "created_at": "2026-10-19T11:08:48.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T12:08:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112138892858265871"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1865519193405222912",
+          "start": 3,
+          "username": "MiaoGe86898"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112138892858265871",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112044158080970891",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MiaoGe86898: 我现在已经不敢跳楼了，怕我死之后一堆人在我尸体前面用那个  小浣熊特效   拍视频发网上，评论区一堆人发有有有免免免求求求111。我真的特别爱你，为什么你会流泪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112138892858265871",
+        "created_at": "2026-10-19T11:08:48.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:08:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112138892858265871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1865519193405222912",
+              "start": 3,
+              "username": "MiaoGe86898"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112138892858265871",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112044158080970891",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MiaoGe86898: 我现在已经不敢跳楼了，怕我死之后一堆人在我尸体前面用那个  小浣熊特效   拍视频发网上，评论区一堆人发有有有免免免求求求111。我真的特别爱你，为什么你会流泪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1865519193405222912",
+        "conversation_id": "2112044158080970891",
+        "created_at": "2026-10-19T04:52:21.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T05:52:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112044158080970891"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112044158080970891",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 12652,
+          "like_count": 350,
+          "quote_count": 0,
+          "reply_count": 47,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "我现在已经不敢跳楼了，怕我死之后一堆人在我尸体前面用那个  小浣熊特效   拍视频发网上，评论区一堆人发有有有免免免求求求111。我真的特别爱你，为什么你会流泪"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112138893550309833",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 734,
+          "like_count": 35223,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2071
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-07T22:10:20.000Z",
+        "description": "08女\n提问箱：https://t.co/Cp8n3VpCTb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/iii72998",
+                "end": 31,
+                "expanded_url": "https://ngl.link/iii72998",
+                "start": 8,
+                "url": "https://t.co/Cp8n3VpCTb"
+              }
+            ]
+          }
+        },
+        "id": "1865519193405222912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112110547349254616",
+        "name": "人类好无聊啊这个地球完蛋了。",
+        "pinned_tweet_id": "2106380011024568365",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111468618353643520/jpZhgz_A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1267,
+          "following_count": 24,
+          "like_count": 229,
+          "listed_count": 2,
+          "media_count": 189,
+          "tweet_count": 1051
+        },
+        "url": "",
+        "username": "MiaoGe86898",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

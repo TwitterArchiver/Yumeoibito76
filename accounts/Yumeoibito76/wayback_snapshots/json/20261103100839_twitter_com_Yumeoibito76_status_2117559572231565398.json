@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2117559572231565398",
+    "created_at": "2026-11-03T10:08:39.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T11:08:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117559572231565398"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1949716486211194880",
+          "start": 3,
+          "username": "urmybbi"
+        },
+        {
+          "end": 29,
+          "id": "1547310220631855106",
+          "start": 13,
+          "username": "MiPapaMeAbandno"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117559572231565398",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117449154968621355",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @urmybbi: @MiPapaMeAbandno 你如果在中国持有一克海洛因，警察会立马把你关进监狱，法官会立马判决你炮刑，然后你会被囚车以300公里每小时的速度立马押往刑场，随后被3000mm口径的加农炮在0.0001秒内轰成中微子。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2117559572231565398",
+        "created_at": "2026-11-03T10:08:39.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T11:08:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117559572231565398"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1949716486211194880",
+              "start": 3,
+              "username": "urmybbi"
+            },
+            {
+              "end": 29,
+              "id": "1547310220631855106",
+              "start": 13,
+              "username": "MiPapaMeAbandno"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117559572231565398",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117449154968621355",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @urmybbi: @MiPapaMeAbandno 你如果在中国持有一克海洛因，警察会立马把你关进监狱，法官会立马判决你炮刑，然后你会被囚车以300公里每小时的速度立马押往刑场，随后被3000mm口径的加农炮在0.0001秒内轰成中微子。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1949716486211194880",
+        "conversation_id": "2117212603264983314",
+        "created_at": "2026-11-03T02:49:53.000Z",
+        "display_text_range": [
+          17,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:49:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117449154968621355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1547310220631855106",
+              "start": 0,
+              "username": "MiPapaMeAbandno"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117449154968621355",
+        "in_reply_to_user_id": "1547310220631855106",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 13559,
+          "like_count": 193,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117212603264983314",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MiPapaMeAbandno 你如果在中国持有一克海洛因，警察会立马把你关进监狱，法官会立马判决你炮刑，然后你会被囚车以300公里每小时的速度立马押往刑场，随后被3000mm口径的加农炮在0.0001秒内轰成中微子。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2117559572231565398",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 931,
+          "following_count": 748,
+          "like_count": 42896,
+          "listed_count": 0,
+          "media_count": 353,
+          "tweet_count": 2535
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-28T06:20:27.000Z",
+        "description": "07 qs100…？Product Design and Manufacture｜篮球｜模联｜stock market｜大奶理论创始人｜vibe小子｜最屌playlist拥有者｜single｜ choose life",
+        "id": "1949716486211194880",
+        "is_identity_verified": false,
+        "location": "Seattle, WA",
+        "most_recent_tweet_id": "2117542933801132078",
+        "name": "穆艮野",
+        "pinned_tweet_id": "2109176872278143394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1949716486211194880/1791784524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114678929403625472/XHNgck9t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 473,
+          "following_count": 512,
+          "like_count": 816,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 1260
+        },
+        "url": "",
+        "username": "urmybbi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-13T20:01:26.000Z",
+        "description": "Reach Heaven through violence.\nAbstenerse fachas y engendros similares\n@MeGus_tanLocas\n\nhttps://t.co/dmodUmE9EG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 71,
+                "username": "MeGus_tanLocas"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "instagram.com/vodkad4euros?i…",
+                "end": 111,
+                "expanded_url": "https://www.instagram.com/vodkad4euros?igsh=MWV0Mm9oemh4ZWhyMA==",
+                "start": 88,
+                "url": "https://t.co/dmodUmE9EG"
+              }
+            ]
+          }
+        },
+        "id": "1547310220631855106",
+        "is_identity_verified": false,
+        "location": "Alicante, España",
+        "most_recent_tweet_id": "2117518730502541465",
+        "name": "padre.faltar",
+        "pinned_tweet_id": "2075171908547420453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1547310220631855106/1786740349",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084208991098265600/Wq1L-y5w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 342,
+          "like_count": 52051,
+          "listed_count": 0,
+          "media_count": 1426,
+          "tweet_count": 10846
+        },
+        "url": "",
+        "username": "MiPapaMeAbandno",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

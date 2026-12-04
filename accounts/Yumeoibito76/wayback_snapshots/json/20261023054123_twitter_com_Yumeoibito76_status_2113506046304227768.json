@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113486894600429568",
+        "3_2113486894613065728"
+      ],
+      "media_source_tweet_id": [
+        "2113486907024031801",
+        "2113486907024031801"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113506046304227768",
+    "created_at": "2026-10-23T05:41:23.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T06:41:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113506046304227768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1930268976011001856",
+          "start": 3,
+          "username": "llajjxiaomi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Nzz5XzU0jH",
+          "end": 88,
+          "expanded_url": "https://x.com/llajjxiaomi/status/2113486907024031801/photo/1",
+          "media_key": "3_2113486894600429568",
+          "start": 65,
+          "url": "https://t.co/Nzz5XzU0jH"
+        },
+        {
+          "display_url": "pic.x.com/Nzz5XzU0jH",
+          "end": 88,
+          "expanded_url": "https://x.com/llajjxiaomi/status/2113486907024031801/photo/1",
+          "media_key": "3_2113486894613065728",
+          "start": 65,
+          "url": "https://t.co/Nzz5XzU0jH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113506046304227768",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113486894600429568"
+      },
+      {
+        "media_key": "3_2113486894613065728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113486907024031801",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @llajjxiaomi: 我去你妈的臭傻子😂把您挂出来就把我所有帖子给举报了😂😂😂这不是心虚这是什么？你到底在急什么急？ https://t.co/Nzz5XzU0jH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2532,
+        "media_key": "3_2113486894600429568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSdIgYaIAAoh7N.jpg",
+        "width": 1170
+      },
+      {
+        "height": 2532,
+        "media_key": "3_2113486894613065728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSdIgba8AAWMyP.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113486894600429568",
+            "3_2113486894613065728"
+          ],
+          "media_source_tweet_id": [
+            "2113486907024031801",
+            "2113486907024031801"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113506046304227768",
+        "created_at": "2026-10-23T05:41:23.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113506046304227768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1930268976011001856",
+              "start": 3,
+              "username": "llajjxiaomi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Nzz5XzU0jH",
+              "end": 88,
+              "expanded_url": "https://x.com/llajjxiaomi/status/2113486907024031801/photo/1",
+              "media_key": "3_2113486894600429568",
+              "start": 65,
+              "url": "https://t.co/Nzz5XzU0jH"
+            },
+            {
+              "display_url": "pic.x.com/Nzz5XzU0jH",
+              "end": 88,
+              "expanded_url": "https://x.com/llajjxiaomi/status/2113486907024031801/photo/1",
+              "media_key": "3_2113486894613065728",
+              "start": 65,
+              "url": "https://t.co/Nzz5XzU0jH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113506046304227768",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113486894600429568"
+          },
+          {
+            "media_key": "3_2113486894613065728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113486907024031801",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @llajjxiaomi: 我去你妈的臭傻子😂把您挂出来就把我所有帖子给举报了😂😂😂这不是心虚这是什么？你到底在急什么急？ https://t.co/Nzz5XzU0jH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113486894600429568",
+            "3_2113486894613065728"
+          ]
+        },
+        "author_id": "1930268976011001856",
+        "conversation_id": "2113486907024031801",
+        "created_at": "2026-10-23T04:25:19.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:25:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113486907024031801"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Nzz5XzU0jH",
+              "end": 71,
+              "expanded_url": "https://x.com/llajjxiaomi/status/2113486907024031801/photo/1",
+              "media_key": "3_2113486894600429568",
+              "start": 48,
+              "url": "https://t.co/Nzz5XzU0jH"
+            },
+            {
+              "display_url": "pic.x.com/Nzz5XzU0jH",
+              "end": 71,
+              "expanded_url": "https://x.com/llajjxiaomi/status/2113486907024031801/photo/1",
+              "media_key": "3_2113486894613065728",
+              "start": 48,
+              "url": "https://t.co/Nzz5XzU0jH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113486907024031801",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113486894600429568"
+          },
+          {
+            "media_key": "3_2113486894613065728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 547,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我去你妈的臭傻子😂把您挂出来就把我所有帖子给举报了😂😂😂这不是心虚这是什么？你到底在急什么急？ https://t.co/Nzz5XzU0jH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113506046304227768",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 780,
+          "like_count": 37749,
+          "listed_count": 0,
+          "media_count": 312,
+          "tweet_count": 2203
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-04T14:23:17.000Z",
+        "description": "0D/自傷/病垢",
+        "id": "1930268976011001856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113493422200037607",
+        "name": "琳雨一直走",
+        "pinned_tweet_id": "2091028356305408239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1930268976011001856/1782748124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090603992703520768/T945XX1t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 79,
+          "like_count": 5290,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 107
+        },
+        "url": "",
+        "username": "llajjxiaomi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

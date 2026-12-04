@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111788702875680768"
+      ],
+      "media_source_tweet_id": [
+        "2111788719560851879"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112008898924474777",
+    "created_at": "2026-10-19T02:32:15.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T03:32:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112008898924474777"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2000311512490196992",
+          "start": 3,
+          "username": "datattore"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0E78Q8PlqP",
+          "end": 89,
+          "expanded_url": "https://x.com/datattore/status/2111788719560851879/video/1",
+          "media_key": "13_2111788702875680768",
+          "start": 66,
+          "url": "https://t.co/0E78Q8PlqP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112008898924474777",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2111788702875680768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1370
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111788719560851879",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @datattore: pretending idgaf about 7.2 so that it comes faster https://t.co/0E78Q8PlqP"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6811,
+        "height": 816,
+        "media_key": "13_2111788702875680768",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111788702875680768/img/NSLNdHGgFgsSFhQT.jpg",
+        "public_metrics": {
+          "view_count": 23664
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111788702875680768/vid/avc1/320x362/55San_pGAB9b1apI.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111788702875680768/vid/avc1/480x544/c-xje6ss6REv5Kh-.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111788702875680768/vid/avc1/720x816/RcIXbUR27anWr33c.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111788702875680768/pl/KpGq3e4HRdUB--NU.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111788702875680768"
+          ],
+          "media_source_tweet_id": [
+            "2111788719560851879"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112008898924474777",
+        "created_at": "2026-10-19T02:32:15.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:32:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112008898924474777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2000311512490196992",
+              "start": 3,
+              "username": "datattore"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0E78Q8PlqP",
+              "end": 89,
+              "expanded_url": "https://x.com/datattore/status/2111788719560851879/video/1",
+              "media_key": "13_2111788702875680768",
+              "start": 66,
+              "url": "https://t.co/0E78Q8PlqP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112008898924474777",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2111788702875680768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1370
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111788719560851879",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @datattore: pretending idgaf about 7.2 so that it comes faster https://t.co/0E78Q8PlqP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111788702875680768"
+          ]
+        },
+        "author_id": "2000311512490196992",
+        "conversation_id": "2111788719560851879",
+        "created_at": "2026-10-18T11:57:20.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111788719560851879"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0E78Q8PlqP",
+              "end": 74,
+              "expanded_url": "https://x.com/datattore/status/2111788719560851879/video/1",
+              "media_key": "13_2111788702875680768",
+              "start": 51,
+              "url": "https://t.co/0E78Q8PlqP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111788719560851879",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2111788702875680768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 169,
+          "impression_count": 40642,
+          "like_count": 7629,
+          "quote_count": 21,
+          "reply_count": 6,
+          "retweet_count": 1370
+        },
+        "reply_settings": "everyone",
+        "text": "pretending idgaf about 7.2 so that it comes faster https://t.co/0E78Q8PlqP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112008898924474777",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 816,
+          "following_count": 731,
+          "like_count": 34721,
+          "listed_count": 0,
+          "media_count": 293,
+          "tweet_count": 2046
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-14T21:06:49.000Z",
+        "description": "#1 dottore apologist",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "soljeil.straw.page",
+                "end": 23,
+                "expanded_url": "http://soljeil.straw.page",
+                "start": 0,
+                "url": "https://t.co/1ZNaQyZvh7"
+              }
+            ]
+          }
+        },
+        "id": "2000311512490196992",
+        "is_identity_verified": false,
+        "location": "21",
+        "most_recent_tweet_id": "2111968158349455563",
+        "name": "sol 🧪 (widowed)",
+        "pinned_tweet_id": "2065195283311468872",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000311512490196992/1782512011",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070638392061083648/VT_Y9Qdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3212,
+          "following_count": 92,
+          "like_count": 24913,
+          "listed_count": 11,
+          "media_count": 1438,
+          "tweet_count": 10337
+        },
+        "url": "https://t.co/1ZNaQyZvh7",
+        "username": "datattore",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

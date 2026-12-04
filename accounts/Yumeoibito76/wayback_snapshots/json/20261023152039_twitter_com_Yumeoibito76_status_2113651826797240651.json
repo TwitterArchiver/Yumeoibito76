@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113651826797240651",
+    "created_at": "2026-10-23T15:20:39.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T16:20:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113651826797240651"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1334447535113424900",
+          "start": 3,
+          "username": "cllllllljy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113651826797240651",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 205
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112955160905584815",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cllllllljy: 如果要聊黄色请一开始就聊黄色，先讲一些可爱的话题聊的好好的后面又突然聊骚好恶心好恐怖，像泰迪熊突然长了几把"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113651826797240651",
+        "created_at": "2026-10-23T15:20:39.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:20:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113651826797240651"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1334447535113424900",
+              "start": 3,
+              "username": "cllllllljy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113651826797240651",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 205
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112955160905584815",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cllllllljy: 如果要聊黄色请一开始就聊黄色，先讲一些可爱的话题聊的好好的后面又突然聊骚好恶心好恐怖，像泰迪熊突然长了几把"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1334447535113424900",
+        "conversation_id": "2112955160905584815",
+        "created_at": "2026-10-21T17:12:21.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T18:12:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112955160905584815"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112955160905584815",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 124992,
+          "like_count": 5395,
+          "quote_count": 16,
+          "reply_count": 292,
+          "retweet_count": 205
+        },
+        "reply_settings": "everyone",
+        "text": "如果要聊黄色请一开始就聊黄色，先讲一些可爱的话题聊的好好的后面又突然聊骚好恶心好恐怖，像泰迪熊突然长了几把"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113651826797240651",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 782,
+          "like_count": 38038,
+          "listed_count": 0,
+          "media_count": 313,
+          "tweet_count": 2213
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-03T10:41:14.000Z",
+        "description": "爱看大奶/强制爱/体型差/\n小狗（指犬科犬属四足哺乳动物）/可以叫我大富翁🌝\n匿名提问箱https://t.co/fl8vvbdIpw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/177536",
+                "end": 67,
+                "expanded_url": "https://ngl.link/177536",
+                "start": 44,
+                "url": "https://t.co/fl8vvbdIpw"
+              }
+            ]
+          }
+        },
+        "id": "1334447535113424900",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113645189550211093",
+        "name": "做一位平凡的亿万富翁",
+        "pinned_tweet_id": "2107887036325941480",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1334447535113424900/1731746982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1857707440936009728/LpZvoVV0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1520,
+          "following_count": 164,
+          "like_count": 1740,
+          "listed_count": 3,
+          "media_count": 207,
+          "tweet_count": 4597
+        },
+        "url": "",
+        "username": "cllllllljy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

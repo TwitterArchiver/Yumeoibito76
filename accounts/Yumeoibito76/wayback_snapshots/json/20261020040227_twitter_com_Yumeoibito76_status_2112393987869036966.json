@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111786028256354304"
+      ],
+      "media_source_tweet_id": [
+        "2111786040986050922"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2112393987869036966",
+    "created_at": "2026-10-20T04:02:27.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T05:02:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112393987869036966"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1863439189909618688",
+          "start": 3,
+          "username": "hsn8086xe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dx6BnAOGnC",
+          "end": 38,
+          "expanded_url": "https://x.com/hsn8086xe/status/2111786040986050922/photo/1",
+          "media_key": "3_2111786028256354304",
+          "start": 15,
+          "url": "https://t.co/dx6BnAOGnC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112393987869036966",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2111786028256354304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 51
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111786040986050922",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hsn8086xe: https://t.co/dx6BnAOGnC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1131,
+        "media_key": "3_2111786028256354304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6SNDfaYAA9QLy.jpg",
+        "width": 802
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111786028256354304"
+          ],
+          "media_source_tweet_id": [
+            "2111786040986050922"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112393987869036966",
+        "created_at": "2026-10-20T04:02:27.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T05:02:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112393987869036966"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1863439189909618688",
+              "start": 3,
+              "username": "hsn8086xe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dx6BnAOGnC",
+              "end": 38,
+              "expanded_url": "https://x.com/hsn8086xe/status/2111786040986050922/photo/1",
+              "media_key": "3_2111786028256354304",
+              "start": 15,
+              "url": "https://t.co/dx6BnAOGnC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112393987869036966",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2111786028256354304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 51
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111786040986050922",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hsn8086xe: https://t.co/dx6BnAOGnC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111786028256354304"
+          ]
+        },
+        "author_id": "1863439189909618688",
+        "conversation_id": "2111786040986050922",
+        "created_at": "2026-10-18T11:46:41.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:46:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111786040986050922"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dx6BnAOGnC",
+              "end": 23,
+              "expanded_url": "https://x.com/hsn8086xe/status/2111786040986050922/photo/1",
+              "media_key": "3_2111786028256354304",
+              "start": 0,
+              "url": "https://t.co/dx6BnAOGnC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111786040986050922",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2111786028256354304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 12161,
+          "like_count": 1171,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 51
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/dx6BnAOGnC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112393987869036966",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 830,
+          "following_count": 741,
+          "like_count": 35696,
+          "listed_count": 0,
+          "media_count": 297,
+          "tweet_count": 2103
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-12-02T04:25:11.000Z",
+        "description": "",
+        "id": "1863439189909618688",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2112361567606186201",
+        "name": "hsn.bot",
+        "pinned_tweet_id": "2100823651490894097",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100823574361817088/77RA33ps_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37806,
+          "following_count": 359,
+          "like_count": 266,
+          "listed_count": 111,
+          "media_count": 19847,
+          "tweet_count": 19953
+        },
+        "url": "",
+        "username": "hsn8086xe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

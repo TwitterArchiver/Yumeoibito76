@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109292197086675239",
+    "created_at": "2026-10-11T14:37:03.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T15:37:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109292197086675239"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2108125038805491712",
+          "start": 3,
+          "username": "6mibz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109292197086675239",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109289440086819185",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @6mibz: 爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n🚪188/320/666/888/2400\n188🚪可以长期聊天 ➕验证\n除了口令其他不回复 喜欢礼貌的\n转发➕评论11➕点赞抽3*免费电子宠物三天 1…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1737,
+        "media_key": "3_2109289427659108352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWzjxgbsAAK20S.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2109289427650715648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWzjxeboAAmhHZ.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1733,
+        "media_key": "3_2109289427621294080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWzjxXasAAkKfh.jpg",
+        "width": 1440
+      },
+      {
+        "height": 680,
+        "media_key": "3_2109289427604475905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWzjxTaEAE6H2O.jpg",
+        "width": 670
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109292197086675239",
+        "created_at": "2026-10-11T14:37:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:37:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109292197086675239"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2108125038805491712",
+              "start": 3,
+              "username": "6mibz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109292197086675239",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109289440086819185",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @6mibz: 爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n🚪188/320/666/888/2400\n188🚪可以长期聊天 ➕验证\n除了口令其他不回复 喜欢礼貌的\n转发➕评论11➕点赞抽3*免费电子宠物三天 1…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109289427659108352",
+            "3_2109289427650715648",
+            "3_2109289427621294080",
+            "3_2109289427604475905"
+          ]
+        },
+        "author_id": "2108125038805491712",
+        "conversation_id": "2109289440086819185",
+        "created_at": "2026-10-11T14:26:05.000Z",
+        "display_text_range": [
+          0,
+          178
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:26:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109289440086819185"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 148,
+              "start": 145,
+              "tag": "上海"
+            },
+            {
+              "end": 154,
+              "start": 149,
+              "tag": "电子宠物"
+            },
+            {
+              "end": 158,
+              "start": 155,
+              "tag": "萝莉"
+            },
+            {
+              "end": 162,
+              "start": 159,
+              "tag": "少萝"
+            },
+            {
+              "end": 166,
+              "start": 163,
+              "tag": "幼女"
+            },
+            {
+              "end": 170,
+              "start": 167,
+              "tag": "反差"
+            },
+            {
+              "end": 174,
+              "start": 171,
+              "tag": "非绿"
+            },
+            {
+              "end": 178,
+              "start": 175,
+              "tag": "性奴"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x4yoY0NM0M",
+              "end": 202,
+              "expanded_url": "https://x.com/6mibz/status/2109289440086819185/photo/1",
+              "media_key": "3_2109289427659108352",
+              "start": 179,
+              "url": "https://t.co/x4yoY0NM0M"
+            },
+            {
+              "display_url": "pic.x.com/x4yoY0NM0M",
+              "end": 202,
+              "expanded_url": "https://x.com/6mibz/status/2109289440086819185/photo/1",
+              "media_key": "3_2109289427650715648",
+              "start": 179,
+              "url": "https://t.co/x4yoY0NM0M"
+            },
+            {
+              "display_url": "pic.x.com/x4yoY0NM0M",
+              "end": 202,
+              "expanded_url": "https://x.com/6mibz/status/2109289440086819185/photo/1",
+              "media_key": "3_2109289427621294080",
+              "start": 179,
+              "url": "https://t.co/x4yoY0NM0M"
+            },
+            {
+              "display_url": "pic.x.com/x4yoY0NM0M",
+              "end": 202,
+              "expanded_url": "https://x.com/6mibz/status/2109289440086819185/photo/1",
+              "media_key": "3_2109289427604475905",
+              "start": 179,
+              "url": "https://t.co/x4yoY0NM0M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109289440086819185",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109289427659108352"
+          },
+          {
+            "media_key": "3_2109289427650715648"
+          },
+          {
+            "media_key": "3_2109289427621294080"
+          },
+          {
+            "media_key": "3_2109289427604475905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n🚪188/320/666/888/2400\n188🚪可以长期聊天 ➕验证\n除了口令其他不回复 喜欢礼貌的\n转发➕评论11➕点赞抽3*免费电子宠物三天 1*66🧧 10月31开 记得查收 #上海 #电子宠物 #萝莉 #少萝 #幼女 #反差 #非绿 #性奴 https://t.co/x4yoY0NM0M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109292197086675239",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 695,
+          "following_count": 643,
+          "like_count": 29737,
+          "listed_count": 0,
+          "media_count": 266,
+          "tweet_count": 1781
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T09:20:08.000Z",
+        "description": "我的号忘记密码啦@xio1789457\n找个金主爸爸\n爱穿小裙子 代付裙子可以免费线下",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 8,
+                "username": "xio1789457"
+              }
+            ]
+          }
+        },
+        "id": "2108125038805491712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109292200861499683",
+        "name": "彤彤",
+        "pinned_tweet_id": "2109289440086819185",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108125377591988224/UP30hyoq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 21,
+          "like_count": 0,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 17
+        },
+        "url": "",
+        "username": "6mibz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

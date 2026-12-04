@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114321309723246592"
+      ],
+      "media_source_tweet_id": [
+        "2114371405395427342"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2114629510054531417",
+    "created_at": "2026-10-26T08:05:37.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T09:05:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114629510054531417"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1562677302143565824",
+          "start": 3,
+          "username": "t_tuelhinhos"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rHrXFieQy6",
+          "end": 135,
+          "expanded_url": "https://x.com/t_tuelhinhos/status/2114371405395427342/video/1",
+          "media_key": "13_2114321309723246592",
+          "start": 112,
+          "url": "https://t.co/rHrXFieQy6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114629510054531417",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2114321309723246592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 573
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114371405395427342",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @t_tuelhinhos: Lebre que mesmo desconfiada não recusa uma bananinha, realmente coelhos e lebres amam bananas https://t.co/rHrXFieQy6"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6733,
+        "height": 640,
+        "media_key": "13_2114321309723246592",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114321309723246592/img/487WOV56g1qp5qLd.jpg",
+        "public_metrics": {
+          "view_count": 23365
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114321309723246592/vid/avc1/320x320/zcpfxsCBGqJtbKt8.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114321309723246592/vid/avc1/540x540/vhw26n7BLPUjbebW.mp4?tag=14"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114321309723246592/vid/avc1/640x640/VvNHonVTYWRiArku.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114321309723246592/pl/ppi6yacXIiEZgZ8V.m3u8?tag=14"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114321309723246592"
+          ],
+          "media_source_tweet_id": [
+            "2114371405395427342"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2114629510054531417",
+        "created_at": "2026-10-26T08:05:37.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:05:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114629510054531417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1562677302143565824",
+              "start": 3,
+              "username": "t_tuelhinhos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rHrXFieQy6",
+              "end": 135,
+              "expanded_url": "https://x.com/t_tuelhinhos/status/2114371405395427342/video/1",
+              "media_key": "13_2114321309723246592",
+              "start": 112,
+              "url": "https://t.co/rHrXFieQy6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114629510054531417",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2114321309723246592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 573
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114371405395427342",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @t_tuelhinhos: Lebre que mesmo desconfiada não recusa uma bananinha, realmente coelhos e lebres amam bananas https://t.co/rHrXFieQy6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114321309723246592"
+          ]
+        },
+        "author_id": "1562677302143565824",
+        "conversation_id": "2114371405395427342",
+        "created_at": "2026-10-25T15:00:00.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114371405395427342"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rHrXFieQy6",
+              "end": 117,
+              "expanded_url": "https://x.com/t_tuelhinhos/status/2114371405395427342/video/1",
+              "media_key": "13_2114321309723246592",
+              "start": 94,
+              "url": "https://t.co/rHrXFieQy6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114371405395427342",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2114321309723246592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 520,
+          "impression_count": 50608,
+          "like_count": 4120,
+          "quote_count": 73,
+          "reply_count": 7,
+          "retweet_count": 573
+        },
+        "reply_settings": "everyone",
+        "text": "Lebre que mesmo desconfiada não recusa uma bananinha, realmente coelhos e lebres amam bananas https://t.co/rHrXFieQy6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114629510054531417",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 895,
+          "following_count": 811,
+          "like_count": 39188,
+          "listed_count": 0,
+          "media_count": 321,
+          "tweet_count": 2283
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-25T05:44:49.000Z",
+        "description": "Está é uma pagina de compilação e coleção de conteúdos sobre coelho, vale ressaltar que não sou dono de nenhum dos conteúdos postados!",
+        "id": "1562677302143565824",
+        "is_identity_verified": false,
+        "location": "Aos pés da Yggdrasil",
+        "most_recent_tweet_id": "2114462004740010058",
+        "name": "Tuelhinhos 🐇",
+        "pinned_tweet_id": "2033647891131076800",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1562677302143565824/1740805888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1970638790797488128/qiNeFgLh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7061,
+          "following_count": 75,
+          "like_count": 63220,
+          "listed_count": 31,
+          "media_count": 6006,
+          "tweet_count": 20426
+        },
+        "url": "",
+        "username": "t_tuelhinhos",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

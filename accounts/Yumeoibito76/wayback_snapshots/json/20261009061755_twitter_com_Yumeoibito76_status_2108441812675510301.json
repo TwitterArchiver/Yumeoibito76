@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106132336513310720"
+      ],
+      "media_source_tweet_id": [
+        "2108220875556426236"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2108441812675510301",
+    "created_at": "2026-10-09T06:17:55.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T07:17:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108441812675510301"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1358539444362608641",
+          "start": 3,
+          "username": "mikasagrada"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eXcNF0aac5",
+          "end": 109,
+          "expanded_url": "https://x.com/mikasagrada/status/2108220875556426236/photo/1",
+          "media_key": "3_2106132336513310720",
+          "start": 86,
+          "url": "https://t.co/eXcNF0aac5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108441812675510301",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2106132336513310720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4444
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108220875556426236",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mikasagrada: Acreditem em mim, não há nada mais irritante no Twitter do que isso. https://t.co/eXcNF0aac5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1013,
+        "media_key": "3_2106132336513310720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTp8M4fW4AAbdtD.jpg",
+        "width": 977
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106132336513310720"
+          ],
+          "media_source_tweet_id": [
+            "2108220875556426236"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2108441812675510301",
+        "created_at": "2026-10-09T06:17:55.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T07:17:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108441812675510301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1358539444362608641",
+              "start": 3,
+              "username": "mikasagrada"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eXcNF0aac5",
+              "end": 109,
+              "expanded_url": "https://x.com/mikasagrada/status/2108220875556426236/photo/1",
+              "media_key": "3_2106132336513310720",
+              "start": 86,
+              "url": "https://t.co/eXcNF0aac5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108441812675510301",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2106132336513310720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4444
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108220875556426236",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mikasagrada: Acreditem em mim, não há nada mais irritante no Twitter do que isso. https://t.co/eXcNF0aac5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106132336513310720"
+          ]
+        },
+        "author_id": "1358539444362608641",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2108220875556426236",
+        "created_at": "2026-10-08T15:40:00.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108220875556426236"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eXcNF0aac5",
+              "end": 92,
+              "expanded_url": "https://x.com/mikasagrada/status/2108220875556426236/photo/1",
+              "media_key": "3_2106132336513310720",
+              "start": 69,
+              "url": "https://t.co/eXcNF0aac5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108220875556426236",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2106132336513310720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 296,
+          "impression_count": 549855,
+          "like_count": 30148,
+          "quote_count": 126,
+          "reply_count": 172,
+          "retweet_count": 4444
+        },
+        "reply_settings": "everyone",
+        "text": "Acreditem em mim, não há nada mais irritante no Twitter do que isso. https://t.co/eXcNF0aac5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108441812675510301",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 614,
+          "following_count": 606,
+          "like_count": 27837,
+          "listed_count": 0,
+          "media_count": 238,
+          "tweet_count": 1647
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-07T22:13:49.000Z",
+        "description": "Tenho uma legião de divas | segue ae divas | contato dm 📩",
+        "id": "1358539444362608641",
+        "is_identity_verified": false,
+        "location": "Beverly Hills, CA",
+        "most_recent_tweet_id": "2108392025036935304",
+        "name": "mika",
+        "pinned_tweet_id": "2067636854963233171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1358539444362608641/1773801866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034098419405574144/zB7RtS9O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87093,
+          "following_count": 6,
+          "like_count": 41383,
+          "listed_count": 46,
+          "media_count": 2600,
+          "tweet_count": 4725
+        },
+        "url": "",
+        "username": "mikasagrada",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

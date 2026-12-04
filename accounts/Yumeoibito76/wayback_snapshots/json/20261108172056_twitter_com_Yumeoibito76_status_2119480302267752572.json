@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2119480302267752572",
+    "created_at": "2026-11-08T17:20:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T18:20:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119480302267752572"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2096988586201735168",
+          "start": 3,
+          "username": "yuj1ang_owo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119480302267752572",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119437706107453826",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuj1ang_owo: 🧬置顶自介🧬\n可以叫我鱼酱！🐟\n11年高一未成年\n📎mdd/od/🈹\n💕地蕾系/量产型/cosplay\n喜欢粉色/蓝色\n💗🚪纯绿不接任何线上线下还有个书包要背\n有男友不要骚扰我了\n🩵🩵谢谢你们喜欢我\n同类同好可以互fo！！！ https://t…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119437667209474048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnBVD2acAAOvsc.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2119437667217944577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnBVD4bsAEQs-j.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2119480302267752572",
+        "created_at": "2026-11-08T17:20:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T18:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119480302267752572"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2096988586201735168",
+              "start": 3,
+              "username": "yuj1ang_owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119480302267752572",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119437706107453826",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuj1ang_owo: 🧬置顶自介🧬\n可以叫我鱼酱！🐟\n11年高一未成年\n📎mdd/od/🈹\n💕地蕾系/量产型/cosplay\n喜欢粉色/蓝色\n💗🚪纯绿不接任何线上线下还有个书包要背\n有男友不要骚扰我了\n🩵🩵谢谢你们喜欢我\n同类同好可以互fo！！！ https://t…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119437667209474048",
+            "3_2119437667217944577"
+          ]
+        },
+        "author_id": "2096988586201735168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2119437706107453826",
+        "created_at": "2026-11-08T14:31:41.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:31:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119437706107453826"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iEG8mGuMZV",
+              "end": 136,
+              "expanded_url": "https://x.com/yuj1ang_owo/status/2119437706107453826/photo/1",
+              "media_key": "3_2119437667209474048",
+              "start": 113,
+              "url": "https://t.co/iEG8mGuMZV"
+            },
+            {
+              "display_url": "pic.x.com/iEG8mGuMZV",
+              "end": 136,
+              "expanded_url": "https://x.com/yuj1ang_owo/status/2119437706107453826/photo/1",
+              "media_key": "3_2119437667217944577",
+              "start": 113,
+              "url": "https://t.co/iEG8mGuMZV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119437706107453826",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119437667209474048"
+          },
+          {
+            "media_key": "3_2119437667217944577"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2066,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "🧬置顶自介🧬\n可以叫我鱼酱！🐟\n11年高一未成年\n📎mdd/od/🈹\n💕地蕾系/量产型/cosplay\n喜欢粉色/蓝色\n💗🚪纯绿不接任何线上线下还有个书包要背\n有男友不要骚扰我了\n🩵🩵谢谢你们喜欢我\n同类同好可以互fo！！！ https://t.co/iEG8mGuMZV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2119480302267752572",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 933,
+          "following_count": 763,
+          "like_count": 45258,
+          "listed_count": 0,
+          "media_count": 384,
+          "tweet_count": 2668
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T15:47:26.000Z",
+        "description": "11 女\n🚪52纯绿\n诞生日12.19",
+        "id": "2096988586201735168",
+        "is_identity_verified": false,
+        "location": "夜之城",
+        "most_recent_tweet_id": "2119469370934190246",
+        "name": "🧬🧬yuj1ang",
+        "pinned_tweet_id": "2119437706107453826",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096988586201735168/1794036677",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097269445098131457/f6Iw5a2__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 37,
+          "like_count": 103,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 42
+        },
+        "url": "",
+        "username": "yuj1ang_owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

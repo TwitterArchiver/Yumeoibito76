@@ -1,0 +1,439 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107265828874080256",
+        "3_2107265828869873664",
+        "3_2107265829075292160",
+        "3_2107265828869787648"
+      ],
+      "media_source_tweet_id": [
+        "2107265838168645865",
+        "2107265838168645865",
+        "2107265838168645865",
+        "2107265838168645865"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109254130913153307",
+    "created_at": "2026-10-11T12:05:47.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:05:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109254130913153307"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2047229696379846656",
+          "start": 3,
+          "username": "Khip87dk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VW18Da0lYd",
+          "end": 70,
+          "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+          "media_key": "3_2107265828874080256",
+          "start": 47,
+          "url": "https://t.co/VW18Da0lYd"
+        },
+        {
+          "display_url": "pic.x.com/VW18Da0lYd",
+          "end": 70,
+          "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+          "media_key": "3_2107265828869873664",
+          "start": 47,
+          "url": "https://t.co/VW18Da0lYd"
+        },
+        {
+          "display_url": "pic.x.com/VW18Da0lYd",
+          "end": 70,
+          "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+          "media_key": "3_2107265829075292160",
+          "start": 47,
+          "url": "https://t.co/VW18Da0lYd"
+        },
+        {
+          "display_url": "pic.x.com/VW18Da0lYd",
+          "end": 70,
+          "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+          "media_key": "3_2107265828869787648",
+          "start": 47,
+          "url": "https://t.co/VW18Da0lYd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109254130913153307",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107265828874080256"
+      },
+      {
+        "media_key": "3_2107265828869873664"
+      },
+      {
+        "media_key": "3_2107265829075292160"
+      },
+      {
+        "media_key": "3_2107265828869787648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107265838168645865",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Khip87dk: 你好 我是爱歌二世\n这里是简介和🚪项目 互关麻烦帮转ww互转私我 https://t.co/VW18Da0lYd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 705,
+        "media_key": "3_2107265828874080256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6DG0lb0AA4TSq.jpg",
+        "width": 1047
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107265828869873664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6DG0kboAAZYS5.jpg",
+        "width": 1318
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107265829075292160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6DG1VaEAARezR.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2107265828869787648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6DG0kaUAAcBL1.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107265828874080256",
+            "3_2107265828869873664",
+            "3_2107265829075292160",
+            "3_2107265828869787648"
+          ],
+          "media_source_tweet_id": [
+            "2107265838168645865",
+            "2107265838168645865",
+            "2107265838168645865",
+            "2107265838168645865"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109254130913153307",
+        "created_at": "2026-10-11T12:05:47.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:05:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109254130913153307"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2047229696379846656",
+              "start": 3,
+              "username": "Khip87dk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 70,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265828874080256",
+              "start": 47,
+              "url": "https://t.co/VW18Da0lYd"
+            },
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 70,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265828869873664",
+              "start": 47,
+              "url": "https://t.co/VW18Da0lYd"
+            },
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 70,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265829075292160",
+              "start": 47,
+              "url": "https://t.co/VW18Da0lYd"
+            },
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 70,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265828869787648",
+              "start": 47,
+              "url": "https://t.co/VW18Da0lYd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109254130913153307",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107265828874080256"
+          },
+          {
+            "media_key": "3_2107265828869873664"
+          },
+          {
+            "media_key": "3_2107265829075292160"
+          },
+          {
+            "media_key": "3_2107265828869787648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107265838168645865",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Khip87dk: 你好 我是爱歌二世\n这里是简介和🚪项目 互关麻烦帮转ww互转私我 https://t.co/VW18Da0lYd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107265828874080256",
+            "3_2107265828869873664",
+            "3_2107265829075292160",
+            "3_2107265828869787648"
+          ]
+        },
+        "author_id": "2047229696379846656",
+        "conversation_id": "2107265838168645865",
+        "created_at": "2026-10-06T00:25:01.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T01:25:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107265838168645865"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 56,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265828874080256",
+              "start": 33,
+              "url": "https://t.co/VW18Da0lYd"
+            },
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 56,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265828869873664",
+              "start": 33,
+              "url": "https://t.co/VW18Da0lYd"
+            },
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 56,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265829075292160",
+              "start": 33,
+              "url": "https://t.co/VW18Da0lYd"
+            },
+            {
+              "display_url": "pic.x.com/VW18Da0lYd",
+              "end": 56,
+              "expanded_url": "https://x.com/Khip87dk/status/2107265838168645865/photo/1",
+              "media_key": "3_2107265828869787648",
+              "start": 33,
+              "url": "https://t.co/VW18Da0lYd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107265838168645865",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107265828874080256"
+          },
+          {
+            "media_key": "3_2107265828869873664"
+          },
+          {
+            "media_key": "3_2107265829075292160"
+          },
+          {
+            "media_key": "3_2107265828869787648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 695,
+          "like_count": 20,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "你好 我是爱歌二世\n这里是简介和🚪项目 互关麻烦帮转ww互转私我 https://t.co/VW18Da0lYd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109254130913153307",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 690,
+          "following_count": 639,
+          "like_count": 29569,
+          "listed_count": 0,
+          "media_count": 265,
+          "tweet_count": 1772
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T08:27:23.000Z",
+        "description": "我是小咲 @DesireLovet1qi的二世\n🚪52纯绿 不接非绿没有线下",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 5,
+                "username": "DesireLovet1qi"
+              }
+            ]
+          }
+        },
+        "id": "2047229696379846656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108967621953716444",
+        "name": "愛歌（二世",
+        "pinned_tweet_id": "2107265838168645865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047229696379846656/1776933337",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105845436292476928/1xaJWhrP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 103,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "Khip87dk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

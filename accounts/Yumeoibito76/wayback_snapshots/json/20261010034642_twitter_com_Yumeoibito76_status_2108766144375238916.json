@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108766135600713728"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108595647905763736",
+    "created_at": "2026-10-10T03:46:42.000Z",
+    "display_text_range": [
+      15,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T04:46:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108766144375238916"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2089890624392536064",
+          "start": 0,
+          "username": "friedricew2hvr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sN2xv98ih4",
+          "end": 39,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108766144375238916/photo/1",
+          "media_key": "3_2108766135600713728",
+          "start": 16,
+          "url": "https://t.co/sN2xv98ih4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108766144375238916",
+    "in_reply_to_user_id": "2089890624392536064",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2108766135600713728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108764474521886735",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@friedricew2hvr https://t.co/sN2xv98ih4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 524,
+        "media_key": "3_2108766135600713728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPXoKrakAA-pJ3.jpg",
+        "width": 378
+      },
+      {
+        "height": 639,
+        "media_key": "3_2108764466129125376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPWG_aXwAADKdx.jpg",
+        "width": 456
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108766135600713728"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108595647905763736",
+        "created_at": "2026-10-10T03:46:42.000Z",
+        "display_text_range": [
+          15,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:46:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108766144375238916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2089890624392536064",
+              "start": 0,
+              "username": "friedricew2hvr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sN2xv98ih4",
+              "end": 39,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108766144375238916/photo/1",
+              "media_key": "3_2108766135600713728",
+              "start": 16,
+              "url": "https://t.co/sN2xv98ih4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108766144375238916",
+        "in_reply_to_user_id": "2089890624392536064",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108766135600713728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108764474521886735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@friedricew2hvr https://t.co/sN2xv98ih4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108764466129125376"
+          ]
+        },
+        "author_id": "2089890624392536064",
+        "conversation_id": "2108595647905763736",
+        "created_at": "2026-10-10T03:40:04.000Z",
+        "display_text_range": [
+          14,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:40:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108764474521886735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/iz3IsEDoNU",
+              "end": 65,
+              "expanded_url": "https://x.com/friedricew2hvr/status/2108764474521886735/photo/1",
+              "media_key": "3_2108764466129125376",
+              "start": 42,
+              "url": "https://t.co/iz3IsEDoNU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108764474521886735",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108764466129125376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108595647905763736",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 对不起以前不知道这是你，还能复合吗〔花花花〕〔赞赞赞〕 https://t.co/iz3IsEDoNU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108766144375238916",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 658,
+          "following_count": 617,
+          "like_count": 28333,
+          "listed_count": 0,
+          "media_count": 257,
+          "tweet_count": 1716
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T01:43:14.000Z",
+        "description": "烤玉米https://t.co/y8W7UG2CHS留言区",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3words.ngl.link/yueshi86156",
+                "end": 26,
+                "expanded_url": "https://3words.ngl.link/yueshi86156",
+                "start": 3,
+                "url": "https://t.co/y8W7UG2CHS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "people.com",
+                "end": 23,
+                "expanded_url": "http://www.people.com",
+                "start": 0,
+                "url": "https://t.co/dAg9GW5HXA"
+              }
+            ]
+          }
+        },
+        "id": "2089890624392536064",
+        "is_identity_verified": false,
+        "location": "北京玉泉山",
+        "most_recent_tweet_id": "2108765460850233694",
+        "name": "胡锦涛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089890624392536064/1791107957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108511183133343744/FRKypZrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 677,
+          "following_count": 261,
+          "like_count": 1660,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 790
+        },
+        "url": "https://t.co/dAg9GW5HXA",
+        "username": "friedricew2hvr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2120916837122900140",
+    "created_at": "2026-11-13T01:41:15.000Z",
+    "display_text_range": [
+      41,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T02:41:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121055761140957244"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1454495858083307521",
+          "start": 0,
+          "username": "BBY16lab"
+        },
+        {
+          "end": 26,
+          "id": "1811393690008756225",
+          "start": 10,
+          "username": "_korekuni_ryuji"
+        },
+        {
+          "end": 40,
+          "id": "2112604091545444353",
+          "start": 27,
+          "username": "Yumeoibito67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121055761140957244",
+    "in_reply_to_user_id": "1454495858083307521",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121050932444311555",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BBY16lab @_korekuni_ryuji @Yumeoibito67 谢谢你呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2120916837122900140",
+        "created_at": "2026-11-13T01:41:15.000Z",
+        "display_text_range": [
+          41,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:41:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121055761140957244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1454495858083307521",
+              "start": 0,
+              "username": "BBY16lab"
+            },
+            {
+              "end": 26,
+              "id": "1811393690008756225",
+              "start": 10,
+              "username": "_korekuni_ryuji"
+            },
+            {
+              "end": 40,
+              "id": "2112604091545444353",
+              "start": 27,
+              "username": "Yumeoibito67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121055761140957244",
+        "in_reply_to_user_id": "1454495858083307521",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121050932444311555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBY16lab @_korekuni_ryuji @Yumeoibito67 谢谢你呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1454495858083307521",
+        "conversation_id": "2120916837122900140",
+        "created_at": "2026-11-13T01:22:04.000Z",
+        "display_text_range": [
+          45,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:22:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121050932444311555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            },
+            {
+              "end": 30,
+              "id": "1811393690008756225",
+              "start": 14,
+              "username": "_korekuni_ryuji"
+            },
+            {
+              "end": 44,
+              "id": "2112604091545444353",
+              "start": 31,
+              "username": "Yumeoibito67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121050932444311555",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120916837122900140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 @_korekuni_ryuji @Yumeoibito67 兔兔可爱 老大可爱☺️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121055761140957244",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 775,
+          "like_count": 46561,
+          "listed_count": 0,
+          "media_count": 397,
+          "tweet_count": 2782
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-30T17:10:26.000Z",
+        "description": "锡/锡锡/小锡 友一切 Mtx 2? 人生失败 精神错乱\n真心碎碎念… 负能 🔪 💊 低精力 欢迎互fo交友 \n死者为大 你让让我 防丢:@Sendaikaren\n\n焦虑是主菜 我的生命是调料",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 69,
+                "username": "Sendaikaren"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tatewa1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tatewa1",
+                "start": 0,
+                "url": "https://t.co/uTTlaadaIn"
+              }
+            ]
+          }
+        },
+        "id": "1454495858083307521",
+        "is_identity_verified": false,
+        "location": "一只会上网的琉璃蛱蝶",
+        "most_recent_tweet_id": "2121051398548922638",
+        "name": "锡色蝶",
+        "pinned_tweet_id": "2100137256354742486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454495858083307521/1642517325",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926128381436833793/eLQht1TC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1618,
+          "following_count": 1051,
+          "like_count": 40827,
+          "listed_count": 4,
+          "media_count": 275,
+          "tweet_count": 5905
+        },
+        "url": "https://t.co/uTTlaadaIn",
+        "username": "BBY16lab",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-11T13:34:50.000Z",
+        "description": "我是物语，头像自设禁存\n前世:@Mikatsuki_iryu  我易燃易爆炸\n地雷系/重力系/病娇全肯定bot\n🚪68纯绿，看情况回，黄门槛请私聊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 15,
+                "username": "Mikatsuki_iryu"
+              }
+            ]
+          }
+        },
+        "id": "1811393690008756225",
+        "is_identity_verified": false,
+        "location": "Kasukabe-shi, Saitama",
+        "most_recent_tweet_id": "2120929949947449839",
+        "name": "♪物语咏叹调♪🐈‍⬛",
+        "pinned_tweet_id": "2112088264849125640",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811393690008756225/1794419558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120583447907536896/viNQ_bpX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 497,
+          "following_count": 270,
+          "like_count": 3032,
+          "listed_count": 3,
+          "media_count": 192,
+          "tweet_count": 2697
+        },
+        "url": "",
+        "username": "_korekuni_ryuji",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T17:58:51.000Z",
+        "description": "只是防炸号平时不常看 大概率回fo 有事请私信大号@Yumeoibito76",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 25,
+                "username": "Yumeoibito76"
+              }
+            ]
+          }
+        },
+        "id": "2112604091545444353",
+        "is_identity_verified": false,
+        "location": "子宫",
+        "most_recent_tweet_id": "2120917687346033052",
+        "name": "2.0亡魂",
+        "pinned_tweet_id": "2120915650650812778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112604091545444353/1793151278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115255885882970112/RD7cH7Aq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 154,
+          "like_count": 151,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "Yumeoibito67",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2106670536751280128"
+      ],
+      "media_source_tweet_id": [
+        "2106670550168764732"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2106986763398889784",
+    "created_at": "2026-10-05T05:56:04.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T06:56:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106986763398889784"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2079878488954216448",
+          "start": 3,
+          "username": "xoxolovelayla"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8Ub2LDm07B",
+          "end": 42,
+          "expanded_url": "https://x.com/xoxolovelayla/status/2106670550168764732/video/1",
+          "media_key": "13_2106670536751280128",
+          "start": 19,
+          "url": "https://t.co/8Ub2LDm07B"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106986763398889784",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2106670536751280128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3147
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106670550168764732",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xoxolovelayla: https://t.co/8Ub2LDm07B"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7163,
+        "height": 576,
+        "media_key": "13_2106670536751280128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106670536751280128/img/Hb9AsTTFnLsorzC-.jpg",
+        "public_metrics": {
+          "view_count": 181227
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106670536751280128/vid/avc1/336x270/aywSBOmhDvVaBsRj.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106670536751280128/vid/avc1/450x360/2CF0hB8vf_lmlrLO.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106670536751280128/vid/avc1/720x576/Y7TEsI5ipgHDf93B.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106670536751280128/pl/A9FiCE73eAZ1OCH3.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106670536751280128"
+          ],
+          "media_source_tweet_id": [
+            "2106670550168764732"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2106986763398889784",
+        "created_at": "2026-10-05T05:56:04.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T06:56:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106986763398889784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2079878488954216448",
+              "start": 3,
+              "username": "xoxolovelayla"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8Ub2LDm07B",
+              "end": 42,
+              "expanded_url": "https://x.com/xoxolovelayla/status/2106670550168764732/video/1",
+              "media_key": "13_2106670536751280128",
+              "start": 19,
+              "url": "https://t.co/8Ub2LDm07B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106986763398889784",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2106670536751280128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3147
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106670550168764732",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xoxolovelayla: https://t.co/8Ub2LDm07B"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106670536751280128"
+          ]
+        },
+        "author_id": "2079878488954216448",
+        "conversation_id": "2106670550168764732",
+        "created_at": "2026-10-04T08:59:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T09:59:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106670550168764732"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8Ub2LDm07B",
+              "end": 23,
+              "expanded_url": "https://x.com/xoxolovelayla/status/2106670550168764732/video/1",
+              "media_key": "13_2106670536751280128",
+              "start": 0,
+              "url": "https://t.co/8Ub2LDm07B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106670550168764732",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2106670536751280128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2499,
+          "impression_count": 422782,
+          "like_count": 25747,
+          "quote_count": 100,
+          "reply_count": 19,
+          "retweet_count": 3147
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/8Ub2LDm07B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2106986763398889784",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 560,
+          "like_count": 24242,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 1366
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-22T10:38:16.000Z",
+        "description": "♡ love & cats♡",
+        "id": "2079878488954216448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106670935264657779",
+        "name": "layla",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079878488954216448/1784717307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079881122452799488/ossKs2H-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6098,
+          "following_count": 1503,
+          "like_count": 5577,
+          "listed_count": 8,
+          "media_count": 1976,
+          "tweet_count": 2877
+        },
+        "url": "",
+        "username": "xoxolovelayla",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

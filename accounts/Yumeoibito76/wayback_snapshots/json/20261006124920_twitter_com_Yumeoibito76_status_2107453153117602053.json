@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107438679191085194",
+    "created_at": "2026-10-06T12:49:20.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T13:49:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107453153117602053"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2032599702454329344",
+          "start": 0,
+          "username": "Zack_1229"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107453153117602053",
+    "in_reply_to_user_id": "2032599702454329344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107438679191085194",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zack_1229 占角😗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3682,
+        "media_key": "3_2107438633603280896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8gRYXbsAAYmWc.jpg",
+        "width": 3452
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107438679191085194",
+        "created_at": "2026-10-06T12:49:20.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T13:49:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107453153117602053"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2032599702454329344",
+              "start": 0,
+              "username": "Zack_1229"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107453153117602053",
+        "in_reply_to_user_id": "2032599702454329344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107438679191085194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zack_1229 占角😗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107438633603280896"
+          ]
+        },
+        "author_id": "2032599702454329344",
+        "conversation_id": "2107438679191085194",
+        "created_at": "2026-10-06T11:51:50.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:51:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107438679191085194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lwkf6KRu0H",
+              "end": 36,
+              "expanded_url": "https://x.com/Zack_1229/status/2107438679191085194/photo/1",
+              "media_key": "3_2107438633603280896",
+              "start": 13,
+              "url": "https://t.co/lwkf6KRu0H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107438679191085194",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107438633603280896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 314,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "爱你们哦❤️，涨的好快诶 https://t.co/lwkf6KRu0H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107453153117602053",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 576,
+          "like_count": 25462,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 1442
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-13T23:29:05.000Z",
+        "description": "男(@_@)叫我咋咔就好😇\n音游手殘 / Vocaloid 愛好者\n歡迎交友🫶\n體育課是我的一生勁敵。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zack47785",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zack47785",
+                "start": 0,
+                "url": "https://t.co/r83gI6d6Xm"
+              }
+            ]
+          }
+        },
+        "id": "2032599702454329344",
+        "is_identity_verified": false,
+        "location": "像素塔",
+        "most_recent_tweet_id": "2107445912847233496",
+        "name": "ℤ𝕒𝕜𝕠",
+        "pinned_tweet_id": "2107155100628328583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032599702454329344/1790489623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104092099293638656/1u36Z-j-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 329,
+          "like_count": 7561,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 1367
+        },
+        "url": "https://t.co/r83gI6d6Xm",
+        "username": "Zack_1229",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

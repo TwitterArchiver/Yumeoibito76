@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113288704026652855",
+    "created_at": "2026-10-22T15:17:44.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:17:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113288704026652855"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2094681707052212224",
+          "start": 3,
+          "username": "nanahime1cpc"
+        },
+        {
+          "end": 48,
+          "id": "1933855083634286592",
+          "start": 33,
+          "username": "kurokisama_TvT"
+        },
+        {
+          "end": 76,
+          "id": "2106382889478733824",
+          "start": 62,
+          "username": "yumemi_kuroki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113288704026652855",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113151856092561457",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nanahime1cpc: 由于不明恶意举报导致黑木二号机@kurokisama_TvT 无法登录，现已转生到三号机@yumemi_kuroki 望周知🙏🏻🙏🏻🙏🏻！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113288704026652855",
+        "created_at": "2026-10-22T15:17:44.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:17:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113288704026652855"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2094681707052212224",
+              "start": 3,
+              "username": "nanahime1cpc"
+            },
+            {
+              "end": 48,
+              "id": "1933855083634286592",
+              "start": 33,
+              "username": "kurokisama_TvT"
+            },
+            {
+              "end": 76,
+              "id": "2106382889478733824",
+              "start": 62,
+              "username": "yumemi_kuroki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113288704026652855",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113151856092561457",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nanahime1cpc: 由于不明恶意举报导致黑木二号机@kurokisama_TvT 无法登录，现已转生到三号机@yumemi_kuroki 望周知🙏🏻🙏🏻🙏🏻！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094681707052212224",
+        "conversation_id": "2113151856092561457",
+        "created_at": "2026-10-22T06:13:57.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T07:13:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113151856092561457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 30,
+              "id": "1933855083634286592",
+              "start": 15,
+              "username": "kurokisama_TvT"
+            },
+            {
+              "end": 58,
+              "id": "2106382889478733824",
+              "start": 44,
+              "username": "yumemi_kuroki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113151856092561457",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1209,
+          "like_count": 31,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "由于不明恶意举报导致黑木二号机@kurokisama_TvT 无法登录，现已转生到三号机@yumemi_kuroki 望周知🙏🏻🙏🏻🙏🏻！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113288704026652855",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 775,
+          "like_count": 37296,
+          "listed_count": 0,
+          "media_count": 311,
+          "tweet_count": 2189
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-01T07:01:05.000Z",
+        "description": "我是菜菜，二号机已坠机，请帮我寻回互关｜od自伤｜傻福精神病休学中｜坚定的爱乱TV｜我的灵魂相伴@kurokisama_TvT｜一般路过同人女｜直fo是喜欢泥💖\n\n喜欢和大家交朋友呀ww🥰不过精力时高时低希望见谅🥺🥺！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 48,
+                "username": "kurokisama_TvT"
+              }
+            ]
+          }
+        },
+        "id": "2094681707052212224",
+        "is_identity_verified": false,
+        "location": "家夫全肯定",
+        "most_recent_tweet_id": "2113270190607655373",
+        "name": "菜菜警官（戒阿普版）",
+        "pinned_tweet_id": "2109276799574385105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094681707052212224/1791903790",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113101707681153024/unCFv7Ok_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 866,
+          "following_count": 530,
+          "like_count": 3436,
+          "listed_count": 1,
+          "media_count": 87,
+          "tweet_count": 1076
+        },
+        "url": "",
+        "username": "nanahime1cpc",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-14T11:52:45.000Z",
+        "description": "此世即吾世，如月满无缺\n@kuroki___tomoko",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 12,
+                "username": "kuroki___tomoko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kurokisama",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kurokisama",
+                "start": 0,
+                "url": "https://t.co/VwLQTEXkzv"
+              }
+            ]
+          }
+        },
+        "id": "1933855083634286592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110608972780888085",
+        "name": "黒木トモコ",
+        "pinned_tweet_id": "2091131423776543199",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1933855083634286592/1790279203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095266495253344256/FpcU34yk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 622,
+          "following_count": 840,
+          "like_count": 1749,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 164
+        },
+        "url": "https://t.co/VwLQTEXkzv",
+        "username": "kurokisama_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T13:56:30.000Z",
+        "description": "@kurokisama_TvT 堂堂3.0预备\n💊🩸🚬全肯 属性图连连炸",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 0,
+                "username": "kurokisama_TvT"
+              }
+            ]
+          }
+        },
+        "id": "2106382889478733824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113253571311587729",
+        "name": "夢見の黒木",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106382889478733824/1792650260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113154042507694080/Fbpx_iNI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 235,
+          "like_count": 103,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "yumemi_kuroki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

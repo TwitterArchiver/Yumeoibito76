@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109948633454199044",
+    "created_at": "2026-10-13T10:05:29.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:05:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109948633454199044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1832805375097106432",
+          "start": 3,
+          "username": "avenriri"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109948633454199044",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5034
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109649247855353997",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @avenriri: \"[user] has blocked you\" THEN DONT SHOW ME THEIR FUCKING POSTS"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109948633454199044",
+        "created_at": "2026-10-13T10:05:29.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:05:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109948633454199044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1832805375097106432",
+              "start": 3,
+              "username": "avenriri"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109948633454199044",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5034
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109649247855353997",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @avenriri: \"[user] has blocked you\" THEN DONT SHOW ME THEIR FUCKING POSTS"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1832805375097106432",
+        "conversation_id": "2109649247855353997",
+        "created_at": "2026-10-12T14:15:50.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109649247855353997"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109649247855353997",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 282,
+          "impression_count": 225822,
+          "like_count": 25192,
+          "quote_count": 123,
+          "reply_count": 33,
+          "retweet_count": 5034
+        },
+        "reply_settings": "everyone",
+        "text": "\"[user] has blocked you\" THEN DONT SHOW ME THEIR FUCKING POSTS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109948633454199044",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 720,
+          "following_count": 657,
+          "like_count": 30951,
+          "listed_count": 0,
+          "media_count": 268,
+          "tweet_count": 1835
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-08T15:37:42.000Z",
+        "description": "( ᵒ̴̶̷᷄﹏ᵒ̴̶̷᷅ )  riri  ♡︎'s  aven \n──ㅤㅤ🦄 ㅤㅤtheyㅤ ❤︎ \n #hsrtwt #bandoritwt #vkeitwt\nI don't often check dms",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 54,
+                "tag": "hsrtwt"
+              },
+              {
+                "end": 73,
+                "start": 62,
+                "tag": "bandoritwt"
+              },
+              {
+                "end": 82,
+                "start": 74,
+                "tag": "vkeitwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "puffinpilled.straw.page",
+                "end": 23,
+                "expanded_url": "https://puffinpilled.straw.page",
+                "start": 0,
+                "url": "https://t.co/CQV1A0dVF5"
+              }
+            ]
+          }
+        },
+        "id": "1832805375097106432",
+        "is_identity_verified": false,
+        "location": "houkataru ♡︎ // puyo my love",
+        "most_recent_tweet_id": "2109649247855353997",
+        "name": "🏩 ⑅ riri ᕱᕱ",
+        "pinned_tweet_id": "2104305802240835882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832805375097106432/1790538882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104298707676012544/p1KwgXHD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 437,
+          "following_count": 596,
+          "like_count": 4817,
+          "listed_count": 1,
+          "media_count": 52,
+          "tweet_count": 2824
+        },
+        "url": "https://t.co/CQV1A0dVF5",
+        "username": "avenriri",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

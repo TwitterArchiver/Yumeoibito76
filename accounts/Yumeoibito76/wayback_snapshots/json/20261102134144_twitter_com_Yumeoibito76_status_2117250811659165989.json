@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117095402982027264"
+      ],
+      "media_source_tweet_id": [
+        "2117095413190906033"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117250811659165989",
+    "created_at": "2026-11-02T13:41:44.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T14:41:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117250811659165989"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2108476067308777472",
+          "start": 3,
+          "username": "fxyluck"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZZuC0SIKO0",
+          "end": 41,
+          "expanded_url": "https://x.com/fxyluck/status/2117095413190906033/photo/1",
+          "media_key": "3_2117095402982027264",
+          "start": 18,
+          "url": "https://t.co/ZZuC0SIKO0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117250811659165989",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117095402982027264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117095413190906033",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fxyluck: 格几格几 https://t.co/ZZuC0SIKO0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1304,
+        "media_key": "3_2117095402982027264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFvDVpbMAAf813.jpg",
+        "width": 991
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117095402982027264"
+          ],
+          "media_source_tweet_id": [
+            "2117095413190906033"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117250811659165989",
+        "created_at": "2026-11-02T13:41:44.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T14:41:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117250811659165989"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2108476067308777472",
+              "start": 3,
+              "username": "fxyluck"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZZuC0SIKO0",
+              "end": 41,
+              "expanded_url": "https://x.com/fxyluck/status/2117095413190906033/photo/1",
+              "media_key": "3_2117095402982027264",
+              "start": 18,
+              "url": "https://t.co/ZZuC0SIKO0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117250811659165989",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117095402982027264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117095413190906033",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fxyluck: 格几格几 https://t.co/ZZuC0SIKO0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117095402982027264"
+          ]
+        },
+        "author_id": "2108476067308777472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117095413190906033",
+        "created_at": "2026-11-02T03:24:14.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T04:24:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117095413190906033"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZZuC0SIKO0",
+              "end": 28,
+              "expanded_url": "https://x.com/fxyluck/status/2117095413190906033/photo/1",
+              "media_key": "3_2117095402982027264",
+              "start": 5,
+              "url": "https://t.co/ZZuC0SIKO0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117095413190906033",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117095402982027264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3368,
+          "like_count": 172,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "格几格几 https://t.co/ZZuC0SIKO0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2117250811659165989",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 922,
+          "following_count": 741,
+          "like_count": 42353,
+          "listed_count": 0,
+          "media_count": 349,
+          "tweet_count": 2497
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T08:35:43.000Z",
+        "description": "交易员🛰｜AI爱好者｜计算机专业｜金融学习者💰｜备考雅思中｜广交好友🍜",
+        "id": "2108476067308777472",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2117250477977178554",
+        "name": "一抹残阳",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108476067308777472/1791536003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108476599003996160/he591xLD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989,
+          "following_count": 1052,
+          "like_count": 1526,
+          "listed_count": 0,
+          "media_count": 165,
+          "tweet_count": 1340
+        },
+        "url": "",
+        "username": "fxyluck",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

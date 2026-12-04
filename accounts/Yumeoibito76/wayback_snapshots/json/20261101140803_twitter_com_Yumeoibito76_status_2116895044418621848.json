@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116556684306866176"
+      ],
+      "media_source_tweet_id": [
+        "2116556701721628845"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2116895044418621848",
+    "created_at": "2026-11-01T14:08:03.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T15:08:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116895044418621848"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2114070091864088576",
+          "start": 3,
+          "username": "femmktin"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MoBSgtf6K3",
+          "end": 60,
+          "expanded_url": "https://x.com/femmktin/status/2116556701721628845/video/1",
+          "media_key": "13_2116556684306866176",
+          "start": 37,
+          "url": "https://t.co/MoBSgtf6K3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116895044418621848",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2116556684306866176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1632
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116556701721628845",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @femmktin: gnt eu to passando mal https://t.co/MoBSgtf6K3"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18100,
+        "height": 542,
+        "media_key": "13_2116556684306866176",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116556684306866176/img/J_K-rUqyUP6YaLIs.jpg",
+        "public_metrics": {
+          "view_count": 254473
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116556684306866176/vid/avc1/320x480/hBzxjhECzmo9Bw6m.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116556684306866176/vid/avc1/360x542/9vmB7POJOZ8jU5vr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116556684306866176/pl/RVn4bCz4I8v3iyo_.m3u8?v=cfc"
+          }
+        ],
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116556684306866176"
+          ],
+          "media_source_tweet_id": [
+            "2116556701721628845"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116895044418621848",
+        "created_at": "2026-11-01T14:08:03.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:08:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116895044418621848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2114070091864088576",
+              "start": 3,
+              "username": "femmktin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MoBSgtf6K3",
+              "end": 60,
+              "expanded_url": "https://x.com/femmktin/status/2116556701721628845/video/1",
+              "media_key": "13_2116556684306866176",
+              "start": 37,
+              "url": "https://t.co/MoBSgtf6K3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116895044418621848",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2116556684306866176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1632
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116556701721628845",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @femmktin: gnt eu to passando mal https://t.co/MoBSgtf6K3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116556684306866176"
+          ]
+        },
+        "author_id": "2114070091864088576",
+        "conversation_id": "2116556701721628845",
+        "created_at": "2026-10-31T15:43:36.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:43:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116556701721628845"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MoBSgtf6K3",
+              "end": 46,
+              "expanded_url": "https://x.com/femmktin/status/2116556701721628845/video/1",
+              "media_key": "13_2116556684306866176",
+              "start": 23,
+              "url": "https://t.co/MoBSgtf6K3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116556701721628845",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2116556684306866176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1074,
+          "impression_count": 357860,
+          "like_count": 9458,
+          "quote_count": 208,
+          "reply_count": 381,
+          "retweet_count": 1632
+        },
+        "reply_settings": "everyone",
+        "text": "gnt eu to passando mal https://t.co/MoBSgtf6K3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2116895044418621848",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 734,
+          "like_count": 41639,
+          "listed_count": 0,
+          "media_count": 342,
+          "tweet_count": 2446
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T19:05:55.000Z",
+        "description": "𝅙ㅤㅤㅤㅤㅤcurrículo: louco pelos\n𝅙ㅤㅤㅤㅤㅤhyukmyungz e keonhyeon",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "cortis.⠀",
+                "end": 23,
+                "expanded_url": "http://cortis.xn--6ii",
+                "start": 0,
+                "url": "https://t.co/0DzcbvduXG"
+              }
+            ]
+          }
+        },
+        "id": "2114070091864088576",
+        "is_identity_verified": false,
+        "location": "heㅤㅤㅤㅤㅤ𝅙",
+        "most_recent_tweet_id": "2116869256268640670",
+        "name": "ؘ",
+        "pinned_tweet_id": "2114704934146887699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114070091864088576/1792935835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114183105435074560/cs_7Cl5l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 303,
+          "like_count": 466,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 675
+        },
+        "url": "https://t.co/0DzcbvduXG",
+        "username": "femmktin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

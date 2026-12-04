@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108593325817348602",
+    "created_at": "2026-10-09T16:41:17.000Z",
+    "display_text_range": [
+      9,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T17:41:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108598686850961553"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1449383220",
+          "start": 0,
+          "username": "CChauYu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108598686850961553",
+    "in_reply_to_user_id": "1449383220",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108597533064736925",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CChauYu 啊没有啊，我只是随便划的，很浅的，当时准备上学是有点不开心"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108593325817348602",
+        "created_at": "2026-10-09T16:41:17.000Z",
+        "display_text_range": [
+          9,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T17:41:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108598686850961553"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1449383220",
+              "start": 0,
+              "username": "CChauYu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108598686850961553",
+        "in_reply_to_user_id": "1449383220",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108597533064736925",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CChauYu 啊没有啊，我只是随便划的，很浅的，当时准备上学是有点不开心"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1449383220",
+        "conversation_id": "2108593325817348602",
+        "created_at": "2026-10-09T16:36:42.000Z",
+        "display_text_range": [
+          14,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T17:36:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108597533064736925"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108597533064736925",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108597357252399237",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 ！怎么这么严重，有什么想不开的！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108598686850961553",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 646,
+          "following_count": 615,
+          "like_count": 28215,
+          "listed_count": 0,
+          "media_count": 255,
+          "tweet_count": 1700
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-22T16:47:52.000Z",
+        "description": "路过就说话。开车，看新闻，问一句就走。",
+        "id": "1449383220",
+        "is_identity_verified": false,
+        "location": "Osaka-shi Minato-ku, Osaka",
+        "most_recent_tweet_id": "2108597801940664708",
+        "name": "凉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1449383220/1641928676",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104261067191050240/OrU_89IW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2064,
+          "following_count": 2148,
+          "like_count": 678,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 2463
+        },
+        "url": "",
+        "username": "CChauYu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

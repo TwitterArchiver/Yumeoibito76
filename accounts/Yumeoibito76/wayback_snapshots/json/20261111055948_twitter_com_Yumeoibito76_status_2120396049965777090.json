@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120395919745228800",
+        "3_2120396004566642688",
+        "3_2120396029686382592"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2120396049965777090",
+    "created_at": "2026-11-11T05:59:48.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T06:59:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120396049965777090"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7MfHjOXGGE",
+          "end": 48,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2120396049965777090/video/1",
+          "media_key": "13_2120395919745228800",
+          "start": 25,
+          "url": "https://t.co/7MfHjOXGGE"
+        },
+        {
+          "display_url": "pic.x.com/7MfHjOXGGE",
+          "end": 48,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2120396049965777090/video/1",
+          "media_key": "3_2120396004566642688",
+          "start": 25,
+          "url": "https://t.co/7MfHjOXGGE"
+        },
+        {
+          "display_url": "pic.x.com/7MfHjOXGGE",
+          "end": 48,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2120396049965777090/video/1",
+          "media_key": "3_2120396029686382592",
+          "start": 25,
+          "url": "https://t.co/7MfHjOXGGE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120396049965777090",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2120395919745228800"
+      },
+      {
+        "media_key": "3_2120396004566642688"
+      },
+      {
+        "media_key": "3_2120396029686382592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "手套今天睡得特别爽啊，但是我拍得有点糊了将就看吧 https://t.co/7MfHjOXGGE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4714,
+        "height": 1920,
+        "media_key": "13_2120395919745228800",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120395919745228800/img/-ij1EZDfjAJoFa3m.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120395919745228800/vid/avc1/320x568/oBWBtTa7pX8Pdz5g.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120395919745228800/vid/avc1/1080x1920/TGfTP-68dtQlXZ8-.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120395919745228800/vid/avc1/480x852/9CQp5SravNvrCHIK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120395919745228800/pl/ocbGoggt5PlmwFNM.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120395919745228800/vid/avc1/720x1280/18HKSWmX053AYKY8.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2120396004566642688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW0o7otaMAAa2gf.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2120396029686382592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW0o9GSbAAAWZeR.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120395919745228800",
+            "3_2120396004566642688",
+            "3_2120396029686382592"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2120396049965777090",
+        "created_at": "2026-11-11T05:59:48.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T06:59:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120396049965777090"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7MfHjOXGGE",
+              "end": 48,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2120396049965777090/video/1",
+              "media_key": "13_2120395919745228800",
+              "start": 25,
+              "url": "https://t.co/7MfHjOXGGE"
+            },
+            {
+              "display_url": "pic.x.com/7MfHjOXGGE",
+              "end": 48,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2120396049965777090/video/1",
+              "media_key": "3_2120396004566642688",
+              "start": 25,
+              "url": "https://t.co/7MfHjOXGGE"
+            },
+            {
+              "display_url": "pic.x.com/7MfHjOXGGE",
+              "end": 48,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2120396049965777090/video/1",
+              "media_key": "3_2120396029686382592",
+              "start": 25,
+              "url": "https://t.co/7MfHjOXGGE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120396049965777090",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120395919745228800"
+          },
+          {
+            "media_key": "3_2120396004566642688"
+          },
+          {
+            "media_key": "3_2120396029686382592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "手套今天睡得特别爽啊，但是我拍得有点糊了将就看吧 https://t.co/7MfHjOXGGE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2120396049965777090",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 929,
+          "following_count": 762,
+          "like_count": 45656,
+          "listed_count": 0,
+          "media_count": 388,
+          "tweet_count": 2694
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

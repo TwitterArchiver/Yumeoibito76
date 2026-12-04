@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113274303529750919",
+    "created_at": "2026-10-23T04:27:30.000Z",
+    "display_text_range": [
+      8,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T05:27:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113487456070983921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2097869667528482816",
+          "start": 0,
+          "username": "cm9uyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113487456070983921",
+    "in_reply_to_user_id": "2097869667528482816",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113478237745774805",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cm9uyy 那是什么（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113274303529750919",
+        "created_at": "2026-10-23T04:27:30.000Z",
+        "display_text_range": [
+          8,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:27:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113487456070983921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2097869667528482816",
+              "start": 0,
+              "username": "cm9uyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113487456070983921",
+        "in_reply_to_user_id": "2097869667528482816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113478237745774805",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cm9uyy 那是什么（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2097869667528482816",
+        "conversation_id": "2113274303529750919",
+        "created_at": "2026-10-23T03:50:53.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T04:50:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113478237745774805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113478237745774805",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113274303529750919",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 给鞋里放点眼泥"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113487456070983921",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 780,
+          "like_count": 37600,
+          "listed_count": 0,
+          "media_count": 311,
+          "tweet_count": 2195
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T02:08:34.000Z",
+        "description": "休学中，计划重开，精神状态极差，厌人症晚期，不过可以来找我聊天，我非常无聊之，会回关同类，没及时回关可以私信提醒我\n我宝@KAIuq6sl\n匿名版https://t.co/GIf5EsqF0J",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "KAIuq6sl"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/litang29115",
+                "end": 96,
+                "expanded_url": "https://ngl.link/litang29115",
+                "start": 73,
+                "url": "https://t.co/GIf5EsqF0J"
+              }
+            ]
+          }
+        },
+        "id": "2097869667528482816",
+        "is_identity_verified": false,
+        "location": "伯伦希尔",
+        "most_recent_tweet_id": "2113485000201130216",
+        "name": "我有长恨三千丈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097869667528482816/1789318337",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111265665957113856/Ff4r8-v2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 205,
+          "like_count": 109,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 856
+        },
+        "url": "",
+        "username": "cm9uyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

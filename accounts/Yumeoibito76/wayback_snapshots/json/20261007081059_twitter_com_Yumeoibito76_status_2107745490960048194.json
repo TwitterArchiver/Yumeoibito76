@@ -1,0 +1,125 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107745490960048194",
+    "created_at": "2026-10-07T08:10:59.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T09:10:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107745490960048194"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107745490960048194",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "小子，该进行今天的奶笑挑战了。\n你是选择小笑获得一枚铜币，还是选择中笑获得两枚铜币？\n当然是小笑了，我现在中笑不成功的话，会被别人笑话的。\n哈哈哈，笑得挺奶，小子，这是你的铜币。\n\n正如你所见，在这个奶家人部落里，奶蛋们要通过奶笑挑战来进阶到下一个层级。\n这是我成为奶家人的第三天，我的梦想就是成为一条奶狗。\n可是现在我连一个黄桃罐头都买不起，毕竟每天小笑获得的一枚铜币实在太少了。\n听说奶家人的顶点是超越龙族的究极生物，真想见见是什么样子啊。\n\n到了晚上，我实在太饿了，今天就只好先睡觉了。\n明天我一定要找到成为奶狗的方法。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "小子，该进行今天的奶笑挑战了。\n你是选择小笑获得一枚铜币，还是选择中笑获得两枚铜币？\n当然是小笑了，我现在中笑不成功的话，会被别人笑话的。\n哈哈哈，笑得挺奶，小子，这是你的铜币。\n\n正如你所见，在这个奶家人部落里，奶蛋们要通过奶笑挑战来进阶到下一个层级。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107745490960048194",
+        "created_at": "2026-10-07T08:10:59.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T09:10:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107745490960048194"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107745490960048194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "小子，该进行今天的奶笑挑战了。\n你是选择小笑获得一枚铜币，还是选择中笑获得两枚铜币？\n当然是小笑了，我现在中笑不成功的话，会被别人笑话的。\n哈哈哈，笑得挺奶，小子，这是你的铜币。\n\n正如你所见，在这个奶家人部落里，奶蛋们要通过奶笑挑战来进阶到下一个层级。\n这是我成为奶家人的第三天，我的梦想就是成为一条奶狗。\n可是现在我连一个黄桃罐头都买不起，毕竟每天小笑获得的一枚铜币实在太少了。\n听说奶家人的顶点是超越龙族的究极生物，真想见见是什么样子啊。\n\n到了晚上，我实在太饿了，今天就只好先睡觉了。\n明天我一定要找到成为奶狗的方法。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "小子，该进行今天的奶笑挑战了。\n你是选择小笑获得一枚铜币，还是选择中笑获得两枚铜币？\n当然是小笑了，我现在中笑不成功的话，会被别人笑话的。\n哈哈哈，笑得挺奶，小子，这是你的铜币。\n\n正如你所见，在这个奶家人部落里，奶蛋们要通过奶笑挑战来进阶到下一个层级。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107745490960048194",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 577,
+          "like_count": 26076,
+          "listed_count": 0,
+          "media_count": 214,
+          "tweet_count": 1488
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

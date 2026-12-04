@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113145046904279509",
+    "created_at": "2026-10-22T05:46:54.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T06:46:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113145046904279509"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/eeeleven0311o/…",
+          "end": 126,
+          "expanded_url": "https://twitter.com/eeeleven0311o/status/2112953036440305810",
+          "start": 103,
+          "url": "https://t.co/vYJzshamTc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113145046904279509",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112953036440305810",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "雪吻是什么东西呀？我朋友圈好多人都在发，看起来香香甜甜，暖暖的，哎，感觉好好吃的样子呀，哈哈。可惜我没吃过，也没人给我买呢。唉，好冷呀，如果能吃到一个甜甜的雪吻巧克力就好了。我现在就在我的小被窝里瑟瑟发抖 https://t.co/vYJzshamTc"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113145046904279509",
+        "created_at": "2026-10-22T05:46:54.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T06:46:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113145046904279509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/eeeleven0311o/…",
+              "end": 126,
+              "expanded_url": "https://twitter.com/eeeleven0311o/status/2112953036440305810",
+              "start": 103,
+              "url": "https://t.co/vYJzshamTc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113145046904279509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112953036440305810",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "雪吻是什么东西呀？我朋友圈好多人都在发，看起来香香甜甜，暖暖的，哎，感觉好好吃的样子呀，哈哈。可惜我没吃过，也没人给我买呢。唉，好冷呀，如果能吃到一个甜甜的雪吻巧克力就好了。我现在就在我的小被窝里瑟瑟发抖 https://t.co/vYJzshamTc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1800625969688125440",
+        "conversation_id": "2112953036440305810",
+        "created_at": "2026-10-21T17:03:55.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T18:03:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112953036440305810"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/q8ofin/status/…",
+              "end": 126,
+              "expanded_url": "https://twitter.com/q8ofin/status/2112925846969135438",
+              "start": 103,
+              "url": "https://t.co/krzxJNGWaJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112953036440305810",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112925846969135438",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "雪吻是什么东西呀?我列表好多人都在发，看起来香香甜甜，暖暖的，哎，感觉好好吃的样子呀，哈哈。可惜我没吃过，也没人给我买呢。唉，好冷呀，如果能吃到一个甜甜的雪吻巧克力就好了。我现在就在我的小被窝里瑟瑟发抖。 https://t.co/krzxJNGWaJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113145046904279509",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 769,
+          "like_count": 37084,
+          "listed_count": 0,
+          "media_count": 308,
+          "tweet_count": 2174
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T20:28:07.000Z",
+        "description": "我叫十一丨OD丨二游丨音游 友一切w\n互fo大欢迎🤲 🌱🧣，creek全肯定\n\n为了美好的每一天\n\n防炸：@eleven0311e",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 53,
+                "username": "eleven0311e"
+              }
+            ]
+          }
+        },
+        "id": "1800625969688125440",
+        "is_identity_verified": false,
+        "location": "5.2km",
+        "most_recent_tweet_id": "2113137591197601872",
+        "name": "𝖊𝖑𝖊𝖛𝖊𝖓.",
+        "pinned_tweet_id": "2039304504198533224",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800625969688125440/1772299684",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034981439624945665/1cUyRw0L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 552,
+          "like_count": 16336,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 2672
+        },
+        "url": "",
+        "username": "eeeleven0311o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

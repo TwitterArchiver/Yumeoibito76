@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119040387025436672"
+      ],
+      "media_source_tweet_id": [
+        "2119040394675777625"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2119150122911314108",
+    "created_at": "2026-11-07T19:28:55.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T20:28:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119150122911314108"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119034295969091584",
+          "start": 3,
+          "username": "wR6nM9xP2kT"
+        },
+        {
+          "end": 29,
+          "id": "2102204360327671809",
+          "start": 19,
+          "username": "4nVi2ge7Y"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LK6uhuDr22",
+          "end": 113,
+          "expanded_url": "https://x.com/wR6nM9xP2kT/status/2119040394675777625/photo/1",
+          "media_key": "3_2119040387025436672",
+          "start": 90,
+          "url": "https://t.co/LK6uhuDr22"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119150122911314108",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119040387025436672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119040394675777625",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wR6nM9xP2kT: 大号@4nVi2ge7Y 被封了七天于是姑且先用这个账号啦～\n啊哈哈～这个账号是粉色主题的粉红兔喔♪♫\n互Fo们，我来噜(o^^o)\n咪西咪西！ https://t.co/LK6uhuDr22"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119040387025436672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhYAT1bgAAGX4W.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119040387025436672"
+          ],
+          "media_source_tweet_id": [
+            "2119040394675777625"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2119150122911314108",
+        "created_at": "2026-11-07T19:28:55.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T20:28:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119150122911314108"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119034295969091584",
+              "start": 3,
+              "username": "wR6nM9xP2kT"
+            },
+            {
+              "end": 29,
+              "id": "2102204360327671809",
+              "start": 19,
+              "username": "4nVi2ge7Y"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LK6uhuDr22",
+              "end": 113,
+              "expanded_url": "https://x.com/wR6nM9xP2kT/status/2119040394675777625/photo/1",
+              "media_key": "3_2119040387025436672",
+              "start": 90,
+              "url": "https://t.co/LK6uhuDr22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119150122911314108",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119040387025436672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119040394675777625",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wR6nM9xP2kT: 大号@4nVi2ge7Y 被封了七天于是姑且先用这个账号啦～\n啊哈哈～这个账号是粉色主题的粉红兔喔♪♫\n互Fo们，我来噜(o^^o)\n咪西咪西！ https://t.co/LK6uhuDr22"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119040387025436672"
+          ]
+        },
+        "author_id": "2119034295969091584",
+        "conversation_id": "2119040394675777625",
+        "created_at": "2026-11-07T12:12:54.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119040394675777625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2102204360327671809",
+              "start": 2,
+              "username": "4nVi2ge7Y"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LK6uhuDr22",
+              "end": 96,
+              "expanded_url": "https://x.com/wR6nM9xP2kT/status/2119040394675777625/photo/1",
+              "media_key": "3_2119040387025436672",
+              "start": 73,
+              "url": "https://t.co/LK6uhuDr22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119040394675777625",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119040387025436672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 522,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "大号@4nVi2ge7Y 被封了七天于是姑且先用这个账号啦～\n啊哈哈～这个账号是粉色主题的粉红兔喔♪♫\n互Fo们，我来噜(o^^o)\n咪西咪西！ https://t.co/LK6uhuDr22"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2119150122911314108",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 932,
+          "following_count": 761,
+          "like_count": 45029,
+          "listed_count": 0,
+          "media_count": 379,
+          "tweet_count": 2662
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T11:49:56.000Z",
+        "description": "愛，愛，愛\n大号：@4nVi2ge7Y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "4nVi2ge7Y"
+              }
+            ]
+          }
+        },
+        "id": "2119034295969091584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119041058957091293",
+        "name": "mZ8wL4cX3vN",
+        "pinned_tweet_id": "2119040394675777625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119034295969091584/1794052834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119037048556539904/RUZg0tLp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 11,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "wR6nM9xP2kT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T01:14:40.000Z",
+        "description": "愛，愛，愛",
+        "id": "2102204360327671809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118986949268754809",
+        "name": "zT3xL8mP0vC",
+        "pinned_tweet_id": "2102583199788593529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102204360327671809/1790039808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102205066707156992/t_4XPOTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 410,
+          "following_count": 392,
+          "like_count": 6555,
+          "listed_count": 0,
+          "media_count": 609,
+          "tweet_count": 1889
+        },
+        "url": "",
+        "username": "4nVi2ge7Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

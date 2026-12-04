@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1756460463674597377",
+          "name": "Starry"
+        }
+      }
+    ],
+    "conversation_id": "2116886151248388155",
+    "created_at": "2026-11-01T13:32:42.000Z",
+    "display_text_range": [
+      0,
+      275
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T14:32:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116886151248388155"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2116886151248388155",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {},
+      "text": "Supreme Arbiter of the Eternal Night Netherrealm, Born of the Black-Gold Abyss and Dark Flames · Black-Edge Shadow-Devourer who Tramples the Illusions of the Starry Rivers, Void Demon-Summoner\nDark Extinction Divine Hound whose Xuan-Iron Fierce Claws Tear Dimensional Rifts · Black-Armored War Mastiff who Swore an Oath to the End of Chaos\nLone Walker of Primordial Annihilation who Gnaws the Chaos of All Realms · Furious War Spirit of the Dark Blade Realm-Breaker before whom Ten Thousand Armies Flee\nBlack Flame Emperor who Wields Destruction at Chaos’s End · Annihilation that Severs Mountains, Swallows Rivers and Crushes the Laws of All Realms · Dark Extinction that Burns the Heavens of Primordial Chaos and Alone Dominates the Void · Dark Creator to whom All Realms Submit\nKing of the Steel-Bone Fierce Hounds of Rage who Burns the Profound Night Heavens, Tramples the Divine Domains, Forces Ten Thousand Armies to Yield and Bites Fate Itself to Pieces\nLord of the War Soul · Netherrealm Mad Wolf that Tears the Sky, Shatters Stars, Pierces Dimensions, Thunder-Breaking Army, God-Slayer and Demon-Exterminator\nSteel-Armored Divine Hound with Dark-Blood Fangs that Rend Space-Time · Endless Campaigner through Dimensional Rifts, Sky-Tearing Star-Shattering One\nDark War God Rising Amid the Wolf-Smoke of Ten Thousand Domains · Shadow-Devouring Mastiff King with Black Edge that Breaks Boundaries and Crushes All Illusions\nXuan-Iron Fierce Claw Campaigner who Keeps His Oath in the Eternal Night Netherrealm · Void-Rift Demon-Caller who Gnaws the Primordial Annihilation"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Supreme Arbiter of the Eternal Night Netherrealm, Born of the Black-Gold Abyss and Dark Flames · Black-Edge Shadow-Devourer who Tramples the Illusions of the Starry Rivers, Void Demon-Summoner\nDark Extinction Divine Hound whose Xuan-Iron Fierce Claws Tear Dimensional Rifts ·"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1756460463674597377",
+              "name": "Starry"
+            }
+          }
+        ],
+        "conversation_id": "2116886151248388155",
+        "created_at": "2026-11-01T13:32:42.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:32:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116886151248388155"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116886151248388155",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Supreme Arbiter of the Eternal Night Netherrealm, Born of the Black-Gold Abyss and Dark Flames · Black-Edge Shadow-Devourer who Tramples the Illusions of the Starry Rivers, Void Demon-Summoner\nDark Extinction Divine Hound whose Xuan-Iron Fierce Claws Tear Dimensional Rifts · Black-Armored War Mastiff who Swore an Oath to the End of Chaos\nLone Walker of Primordial Annihilation who Gnaws the Chaos of All Realms · Furious War Spirit of the Dark Blade Realm-Breaker before whom Ten Thousand Armies Flee\nBlack Flame Emperor who Wields Destruction at Chaos’s End · Annihilation that Severs Mountains, Swallows Rivers and Crushes the Laws of All Realms · Dark Extinction that Burns the Heavens of Primordial Chaos and Alone Dominates the Void · Dark Creator to whom All Realms Submit\nKing of the Steel-Bone Fierce Hounds of Rage who Burns the Profound Night Heavens, Tramples the Divine Domains, Forces Ten Thousand Armies to Yield and Bites Fate Itself to Pieces\nLord of the War Soul · Netherrealm Mad Wolf that Tears the Sky, Shatters Stars, Pierces Dimensions, Thunder-Breaking Army, God-Slayer and Demon-Exterminator\nSteel-Armored Divine Hound with Dark-Blood Fangs that Rend Space-Time · Endless Campaigner through Dimensional Rifts, Sky-Tearing Star-Shattering One\nDark War God Rising Amid the Wolf-Smoke of Ten Thousand Domains · Shadow-Devouring Mastiff King with Black Edge that Breaks Boundaries and Crushes All Illusions\nXuan-Iron Fierce Claw Campaigner who Keeps His Oath in the Eternal Night Netherrealm · Void-Rift Demon-Caller who Gnaws the Primordial Annihilation"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Supreme Arbiter of the Eternal Night Netherrealm, Born of the Black-Gold Abyss and Dark Flames · Black-Edge Shadow-Devourer who Tramples the Illusions of the Starry Rivers, Void Demon-Summoner\nDark Extinction Divine Hound whose Xuan-Iron Fierce Claws Tear Dimensional Rifts ·"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2116886151248388155",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 734,
+          "like_count": 41574,
+          "listed_count": 0,
+          "media_count": 342,
+          "tweet_count": 2442
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

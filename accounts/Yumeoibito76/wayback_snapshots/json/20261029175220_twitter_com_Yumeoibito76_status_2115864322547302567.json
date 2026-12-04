@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2115843593533575477",
+    "created_at": "2026-10-29T17:52:20.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T18:52:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115864322547302567"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "3826035328",
+          "start": 0,
+          "username": "evilswarm39"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115864322547302567",
+    "in_reply_to_user_id": "3826035328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115843593533575477",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@evilswarm39 诶？？男的？？？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2115843576651501571",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVz8hdKa0AMNP_U.jpg",
+        "width": 2378
+      },
+      {
+        "height": 869,
+        "media_key": "3_2115843584683659264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVz8h7Fb0AA4pqN.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2115843593533575477",
+        "created_at": "2026-10-29T17:52:20.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T18:52:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115864322547302567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "3826035328",
+              "start": 0,
+              "username": "evilswarm39"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115864322547302567",
+        "in_reply_to_user_id": "3826035328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115843593533575477",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@evilswarm39 诶？？男的？？？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115843576651501571",
+            "3_2115843584683659264"
+          ]
+        },
+        "author_id": "3826035328",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115843593533575477",
+        "created_at": "2026-10-29T16:29:57.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T17:29:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115843593533575477"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ETqro1u4Zt",
+              "end": 28,
+              "expanded_url": "https://x.com/evilswarm39/status/2115843593533575477/photo/1",
+              "media_key": "3_2115843576651501571",
+              "start": 5,
+              "url": "https://t.co/ETqro1u4Zt"
+            },
+            {
+              "display_url": "pic.x.com/ETqro1u4Zt",
+              "end": 28,
+              "expanded_url": "https://x.com/evilswarm39/status/2115843593533575477/photo/1",
+              "media_key": "3_2115843584683659264",
+              "start": 5,
+              "url": "https://t.co/ETqro1u4Zt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115843593533575477",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115843576651501571"
+          },
+          {
+            "media_key": "3_2115843584683659264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "惊了！😯 https://t.co/ETqro1u4Zt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常碎碎念账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2115864322547302567",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 725,
+          "like_count": 40929,
+          "listed_count": 0,
+          "media_count": 338,
+          "tweet_count": 2383
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-09-30T17:20:03.000Z",
+        "description": "無言フォロー失礼します🙇/全宇宙友達募集中/広義VOCALOID好き/スマホゲーマー/日本語ゆっくり勉強中/神椿推し/アイコンby @orchid_dale",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 66,
+                "username": "orchid_dale"
+              }
+            ]
+          }
+        },
+        "id": "3826035328",
+        "is_identity_verified": false,
+        "location": "Blue Earth, MN",
+        "most_recent_tweet_id": "2115843593533575477",
+        "name": "魔入り魔人@CyberHermit",
+        "pinned_tweet_id": "1405509878009896960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3826035328/1743138591",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1292703655599067136/obX6sWVy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 891,
+          "following_count": 1634,
+          "like_count": 34242,
+          "listed_count": 8,
+          "media_count": 3173,
+          "tweet_count": 23632
+        },
+        "url": "",
+        "username": "evilswarm39",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

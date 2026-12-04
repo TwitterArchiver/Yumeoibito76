@@ -1,0 +1,591 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+          "id": "1557697078762958848",
+          "name": "Pet Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543325212319744",
+          "name": "Animals"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Pets",
+          "id": "852262932607926273",
+          "name": "Pets"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Dogs",
+          "id": "853980498816679937",
+          "name": "Dogs"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "German Shepherd",
+          "id": "853984840533762048",
+          "name": "German Shepherd"
+        }
+      },
+      {
+        "domain": {
+          "description": ", for animals and types of animals, e.g., cats, birds, marine life, Labrador Retriever",
+          "id": "167",
+          "name": "Animals"
+        },
+        "entity": {
+          "description": "German Shepherd",
+          "id": "853984840533762048",
+          "name": "German Shepherd"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Pets",
+          "id": "852262932607926273",
+          "name": "Pets"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Dogs",
+          "id": "853980498816679937",
+          "name": "Dogs"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "German Shepherd",
+          "id": "853984840533762048",
+          "name": "German Shepherd"
+        }
+      }
+    ],
+    "conversation_id": "2116607637911642377",
+    "created_at": "2026-11-01T12:45:18.000Z",
+    "display_text_range": [
+      16,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T13:45:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116874218658828375"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1922401759130984448",
+          "start": 0,
+          "username": "freshguy789857"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116874218658828375",
+    "in_reply_to_user_id": "1922401759130984448",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116607637911642377",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@freshguy789857 Super invincible strong and powerful German shepherd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Dogs",
+              "id": "853980498816679937",
+              "name": "Dogs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "German Shepherd",
+              "id": "853984840533762048",
+              "name": "German Shepherd"
+            }
+          },
+          {
+            "domain": {
+              "description": ", for animals and types of animals, e.g., cats, birds, marine life, Labrador Retriever",
+              "id": "167",
+              "name": "Animals"
+            },
+            "entity": {
+              "description": "German Shepherd",
+              "id": "853984840533762048",
+              "name": "German Shepherd"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Dogs",
+              "id": "853980498816679937",
+              "name": "Dogs"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "German Shepherd",
+              "id": "853984840533762048",
+              "name": "German Shepherd"
+            }
+          }
+        ],
+        "conversation_id": "2116607637911642377",
+        "created_at": "2026-11-01T12:45:18.000Z",
+        "display_text_range": [
+          16,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:45:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116874218658828375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1922401759130984448",
+              "start": 0,
+              "username": "freshguy789857"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116874218658828375",
+        "in_reply_to_user_id": "1922401759130984448",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116607637911642377",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@freshguy789857 Super invincible strong and powerful German shepherd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1922401759130984448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Dogs",
+              "id": "853980498816679937",
+              "name": "Dogs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Dogs",
+              "id": "853980498816679937",
+              "name": "Dogs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Chihuahuas",
+              "id": "856942371207905280",
+              "name": "Chihuahuas"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Puppies",
+              "id": "908752469164826625",
+              "name": "Puppies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Baby Animals",
+              "id": "908779324391571456",
+              "name": "Baby animals"
+            }
+          },
+          {
+            "domain": {
+              "description": ", for animals and types of animals, e.g., cats, birds, marine life, Labrador Retriever",
+              "id": "167",
+              "name": "Animals"
+            },
+            "entity": {
+              "description": "Chihuahuas",
+              "id": "856942371207905280",
+              "name": "Chihuahuas"
+            }
+          },
+          {
+            "domain": {
+              "description": ", for animals and types of animals, e.g., cats, birds, marine life, Labrador Retriever",
+              "id": "167",
+              "name": "Animals"
+            },
+            "entity": {
+              "description": "Puppies",
+              "id": "908752469164826625",
+              "name": "Puppies"
+            }
+          }
+        ],
+        "conversation_id": "2116607637911642377",
+        "created_at": "2026-10-31T19:06:00.000Z",
+        "display_text_range": [
+          0,
+          201
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T20:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116607637911642377"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116607637911642377",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 575,
+          "impression_count": 1116827,
+          "like_count": 7652,
+          "quote_count": 135,
+          "reply_count": 2825,
+          "retweet_count": 252
+        },
+        "reply_settings": "everyone",
+        "text": "I need an aggressively masculine name for a tiny Chihuahua puppy. Nothing cute. I want a name that sounds like a 60-year-old Russian hitman trapped in a 2-pound dog’s body.\n\nPlease help. I’m desperate."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2116874218658828375",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 734,
+          "like_count": 41530,
+          "listed_count": 0,
+          "media_count": 342,
+          "tweet_count": 2439
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-13T21:21:31.000Z",
+        "description": "Documenting my journey from $1K → $1M 💰\nCrypto | Money | Growth\nFollow along. We’re building in public. | The internet guy",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/hottiebro1",
+                "end": 23,
+                "expanded_url": "https://t.me/hottiebro1",
+                "start": 0,
+                "url": "https://t.co/ab9IeJvhRa"
+              }
+            ]
+          }
+        },
+        "id": "1922401759130984448",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2116873640746913880",
+        "name": "Hottie",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922401759130984448/1749365844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1931476732109828096/7Idnbvky_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8572,
+          "following_count": 5590,
+          "like_count": 1521,
+          "listed_count": 7,
+          "media_count": 545,
+          "tweet_count": 1566
+        },
+        "url": "https://t.co/ab9IeJvhRa",
+        "username": "freshguy789857",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

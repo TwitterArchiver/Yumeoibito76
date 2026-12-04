@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2120925214062354676",
+    "created_at": "2026-11-13T16:14:16.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:14:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121275464815882423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2082008059841519616",
+          "start": 0,
+          "username": "butterfly_67676"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121275464815882423",
+    "in_reply_to_user_id": "2082008059841519616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121273600070361321",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@butterfly_67676 别这样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2120925214062354676",
+        "created_at": "2026-11-13T16:14:16.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121275464815882423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2082008059841519616",
+              "start": 0,
+              "username": "butterfly_67676"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121275464815882423",
+        "in_reply_to_user_id": "2082008059841519616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121273600070361321",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@butterfly_67676 别这样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082008059841519616",
+        "conversation_id": "2120925214062354676",
+        "created_at": "2026-11-13T16:06:52.000Z",
+        "display_text_range": [
+          14,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:06:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121273600070361321"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121273600070361321",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120925214062354676",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 ？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121275464815882423",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 780,
+          "like_count": 46985,
+          "listed_count": 0,
+          "media_count": 404,
+          "tweet_count": 2850
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T07:42:51.000Z",
+        "description": "「十三声心跳过后，世界归于沉寂」\n\n盯....(●.●)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sr.mihoyo.com",
+                "end": 23,
+                "expanded_url": "https://sr.mihoyo.com/",
+                "start": 0,
+                "url": "https://t.co/VMBRb6VhTm"
+              }
+            ]
+          }
+        },
+        "id": "2082008059841519616",
+        "is_identity_verified": false,
+        "location": "永恒之地-翁法罗斯",
+        "most_recent_tweet_id": "2121273600070361321",
+        "name": "楪",
+        "pinned_tweet_id": "2106825980090482888",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082008059841519616/1785484490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083099049293692928/y5_oxyCK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 83,
+          "like_count": 3184,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 517
+        },
+        "url": "https://t.co/VMBRb6VhTm",
+        "username": "butterfly_67676",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

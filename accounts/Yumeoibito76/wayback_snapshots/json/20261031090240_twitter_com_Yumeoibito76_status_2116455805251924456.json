@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2116436444185313607",
+    "created_at": "2026-10-31T09:02:40.000Z",
+    "display_text_range": [
+      31,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T10:02:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116455805251924456"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1051173694779863040",
+          "start": 0,
+          "username": "madina__mart"
+        },
+        {
+          "end": 30,
+          "id": "1133190478290046978",
+          "start": 14,
+          "username": "OscarSa45267516"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116455805251924456",
+    "in_reply_to_user_id": "1051173694779863040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116436444185313607",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@madina__mart @OscarSa45267516 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2116436444185313607",
+        "created_at": "2026-10-31T09:02:40.000Z",
+        "display_text_range": [
+          31,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:02:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116455805251924456"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1051173694779863040",
+              "start": 0,
+              "username": "madina__mart"
+            },
+            {
+              "end": 30,
+              "id": "1133190478290046978",
+              "start": 14,
+              "username": "OscarSa45267516"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116455805251924456",
+        "in_reply_to_user_id": "1051173694779863040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116436444185313607",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@madina__mart @OscarSa45267516 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1051173694779863040",
+        "conversation_id": "2116436444185313607",
+        "created_at": "2026-10-31T07:45:44.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T08:45:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116436444185313607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 120,
+              "id": "1133190478290046978",
+              "start": 104,
+              "username": "OscarSa45267516"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116436444185313607",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 431,
+          "like_count": 28,
+          "quote_count": 1,
+          "reply_count": 27,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "依旧幸运转盘，20人开奖（要评论）（马斯克别封我了，我是守法公民）\n\na，pr*10g\nb，pr5g\nc，pr3g\nd，pr2.4g\ne，pr2g\n\n马斯克别封我这是合法帖子不要封我了不要封我了😡\n\n三世账号@OscarSa45267516，需要pr找这个号哇"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2116455805251924456",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 907,
+          "following_count": 730,
+          "like_count": 41243,
+          "listed_count": 0,
+          "media_count": 341,
+          "tweet_count": 2414
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-13T18:11:53.000Z",
+        "description": "二世复活！买pr私聊我呀\n一世账号2d4SEUFUBFzltqB\n三世账号OscarSa45267516\n一个联系不上可以换一个联系噢",
+        "id": "1051173694779863040",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2116436901272162429",
+        "name": "小爱同学_二世/出售pr",
+        "pinned_tweet_id": "2099506559961473249",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1051173694779863040/1781710907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067271497765515264/x4DT4Mus_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 36,
+          "like_count": 64,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 85
+        },
+        "url": "",
+        "username": "madina__mart",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-28T01:57:18.000Z",
+        "description": "出售一些pr，欢迎私聊\n一世账号2d4SEUFUBFzltqB\n二世账号madina__mart\n一个联系不上可以换一个联系噢",
+        "id": "1133190478290046978",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116436661399867443",
+        "name": "小爱同学_三世/出售pr",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1133190478290046978/1782226130",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069432386597933056/XTveVfKH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 17,
+          "like_count": 65,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 124
+        },
+        "url": "",
+        "username": "OscarSa45267516",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

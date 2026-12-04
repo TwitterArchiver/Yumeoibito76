@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109122860107374593"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109122882391752748",
+    "created_at": "2026-10-11T03:24:15.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T04:24:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109122882391752748"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Pl2cfxiCIS",
+          "end": 130,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2109122882391752748/photo/1",
+          "media_key": "3_2109122860107374593",
+          "start": 107,
+          "url": "https://t.co/Pl2cfxiCIS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109122882391752748",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109122860107374593"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "救命，，中间的这两条是谁要的\n昨天被晶哥打电话之后就把墙内聊天记录都删了，现在找不到是谁要了这两条，我准备一会出去吃饭的时候就拿去寄了，在那之前我还是找不到原买家的话我就不带出去寄了，，到时候联系退款好了斯密马赛 https://t.co/Pl2cfxiCIS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3071,
+        "media_key": "3_2109122860107374593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUcERBbIAEjtji.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109122860107374593"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109122882391752748",
+        "created_at": "2026-10-11T03:24:15.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T04:24:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109122882391752748"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pl2cfxiCIS",
+              "end": 130,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2109122882391752748/photo/1",
+              "media_key": "3_2109122860107374593",
+              "start": 107,
+              "url": "https://t.co/Pl2cfxiCIS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109122882391752748",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109122860107374593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "救命，，中间的这两条是谁要的\n昨天被晶哥打电话之后就把墙内聊天记录都删了，现在找不到是谁要了这两条，我准备一会出去吃饭的时候就拿去寄了，在那之前我还是找不到原买家的话我就不带出去寄了，，到时候联系退款好了斯密马赛 https://t.co/Pl2cfxiCIS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109122882391752748",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 680,
+          "following_count": 633,
+          "like_count": 29046,
+          "listed_count": 0,
+          "media_count": 264,
+          "tweet_count": 1758
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

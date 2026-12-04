@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113247272251298026",
+    "created_at": "2026-10-22T12:33:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T13:33:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113247272251298026"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2107115481236930560",
+          "start": 3,
+          "username": "Jiaaovy_2nd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113247272251298026",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113205232058659000",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Jiaaovy_2nd: 你们好呀这里颜慕 前号惨遭msk幽灵封禁 最近会在此号和大家互动喔！是在深圳上学的普通低能儿 话多发帖无意味\n\nod | 自伤 | 物理化学 | 不会发雪图 | 发帖多为日常和负面 | 欢迎深圳/香港推u来找我玩 \n\n不收🚪但是希望可以得到一些…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2113205215327670272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOc8nUb0AAu3dK.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113205215306600449",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOc8nPaUAE7T3b.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113247272251298026",
+        "created_at": "2026-10-22T12:33:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T13:33:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113247272251298026"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2107115481236930560",
+              "start": 3,
+              "username": "Jiaaovy_2nd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113247272251298026",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113205232058659000",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Jiaaovy_2nd: 你们好呀这里颜慕 前号惨遭msk幽灵封禁 最近会在此号和大家互动喔！是在深圳上学的普通低能儿 话多发帖无意味\n\nod | 自伤 | 物理化学 | 不会发雪图 | 发帖多为日常和负面 | 欢迎深圳/香港推u来找我玩 \n\n不收🚪但是希望可以得到一些…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113205215327670272",
+            "3_2113205215306600449"
+          ]
+        },
+        "author_id": "2107115481236930560",
+        "conversation_id": "2113205232058659000",
+        "created_at": "2026-10-22T09:46:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T10:46:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113205232058659000"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sBmuvlFQ7G",
+              "end": 164,
+              "expanded_url": "https://x.com/Jiaaovy_2nd/status/2113205232058659000/photo/1",
+              "media_key": "3_2113205215327670272",
+              "start": 141,
+              "url": "https://t.co/sBmuvlFQ7G"
+            },
+            {
+              "display_url": "pic.x.com/sBmuvlFQ7G",
+              "end": 164,
+              "expanded_url": "https://x.com/Jiaaovy_2nd/status/2113205232058659000/photo/1",
+              "media_key": "3_2113205215306600449",
+              "start": 141,
+              "url": "https://t.co/sBmuvlFQ7G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113205232058659000",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113205215327670272"
+          },
+          {
+            "media_key": "3_2113205215306600449"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 218,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "你们好呀这里颜慕 前号惨遭msk幽灵封禁 最近会在此号和大家互动喔！是在深圳上学的普通低能儿 话多发帖无意味\n\nod | 自伤 | 物理化学 | 不会发雪图 | 发帖多为日常和负面 | 欢迎深圳/香港推u来找我玩 \n\n不收🚪但是希望可以得到一些抖内我会非常感谢的♡熟人直接加就行！ https://t.co/sBmuvlFQ7G"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113247272251298026",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 855,
+          "following_count": 772,
+          "like_count": 37241,
+          "listed_count": 0,
+          "media_count": 310,
+          "tweet_count": 2180
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-05T14:29:31.000Z",
+        "description": "一个普通的低能儿\n生产日期2013.5.28\n🔪💊🚬\n第一人格@Jiaaov_y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 31,
+                "username": "Jiaaov_y"
+              }
+            ]
+          }
+        },
+        "id": "2107115481236930560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113246756402282561",
+        "name": "²颜慕（寻回互fo 普瑞停售",
+        "pinned_tweet_id": "2113205232058659000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107115481236930560/1792300668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111687024298295296/4WoV0Wcd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 78,
+          "like_count": 419,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "Jiaaovy_2nd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

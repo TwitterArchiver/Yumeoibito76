@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2118580637510865079",
+    "created_at": "2026-11-06T05:45:59.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:45:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118580637510865079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "306937066",
+          "start": 3,
+          "username": "ololoyewa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118580637510865079",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 597
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118448188973814240",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ololoyewa: реально полезный лайфхак в геншине: если рядом с ежедневкой стоит восклицательный знак, значит за это задание дается ачивка…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 437,
+        "media_key": "3_2118447931812352000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWY9K4LWEAAAO7O.png",
+        "width": 742
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2118580637510865079",
+        "created_at": "2026-11-06T05:45:59.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:45:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118580637510865079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "306937066",
+              "start": 3,
+              "username": "ololoyewa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118580637510865079",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 597
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118448188973814240",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ololoyewa: реально полезный лайфхак в геншине: если рядом с ежедневкой стоит восклицательный знак, значит за это задание дается ачивка…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118447931812352000"
+          ]
+        },
+        "author_id": "306937066",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118448188973814240",
+        "created_at": "2026-11-05T20:59:41.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:59:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118448188973814240"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/g5hG3vbeBt",
+              "end": 147,
+              "expanded_url": "https://x.com/ololoyewa/status/2118448188973814240/photo/1",
+              "media_key": "3_2118447931812352000",
+              "start": 124,
+              "url": "https://t.co/g5hG3vbeBt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118448188973814240",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2118447931812352000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1569,
+          "impression_count": 158988,
+          "like_count": 7559,
+          "quote_count": 266,
+          "reply_count": 37,
+          "retweet_count": 597
+        },
+        "reply_settings": "everyone",
+        "text": "реально полезный лайфхак в геншине: если рядом с ежедневкой стоит восклицательный знак, значит за это задание дается ачивка https://t.co/g5hG3vbeBt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2118580637510865079",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 935,
+          "following_count": 760,
+          "like_count": 44389,
+          "listed_count": 0,
+          "media_count": 373,
+          "tweet_count": 2629
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-28T18:19:29.000Z",
+        "description": "учитель в арктике на шпицбергене\n🖖\n\nпосты в основном по фэндомам-гиперфиксам",
+        "id": "306937066",
+        "is_identity_verified": false,
+        "location": "Санкт-Петербург, Россия",
+        "most_recent_tweet_id": "2118448188973814240",
+        "name": "chapel",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/306937066/1791927367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1922945971291394048/x_6IjHZM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6793,
+          "following_count": 759,
+          "like_count": 127851,
+          "listed_count": 18,
+          "media_count": 10288,
+          "tweet_count": 32301
+        },
+        "url": "",
+        "username": "ololoyewa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2112184614731030912",
+    "created_at": "2026-10-19T14:21:18.000Z",
+    "display_text_range": [
+      11,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:21:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112187337081786822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "722248615716978688",
+          "start": 0,
+          "username": "Kong_Hank"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112187337081786822",
+    "in_reply_to_user_id": "722248615716978688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112184614731030912",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kong_Hank 有番外吗？？是领养了个女儿吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 812,
+        "media_key": "3_2112184599279202304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_8s8QWcAA8H9z.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112184614731030912",
+        "created_at": "2026-10-19T14:21:18.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112187337081786822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "722248615716978688",
+              "start": 0,
+              "username": "Kong_Hank"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112187337081786822",
+        "in_reply_to_user_id": "722248615716978688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112184614731030912",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kong_Hank 有番外吗？？是领养了个女儿吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112184599279202304"
+          ]
+        },
+        "author_id": "722248615716978688",
+        "conversation_id": "2112184614731030912",
+        "created_at": "2026-10-19T14:10:29.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112184614731030912"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gKHMEgGV4j",
+              "end": 43,
+              "expanded_url": "https://x.com/Kong_Hank/status/2112184614731030912/photo/1",
+              "media_key": "3_2112184599279202304",
+              "start": 20,
+              "url": "https://t.co/gKHMEgGV4j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112184614731030912",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112184599279202304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "赵部长：我老婆背后全是人，我头上没有人 https://t.co/gKHMEgGV4j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112187337081786822",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 737,
+          "like_count": 35326,
+          "listed_count": 0,
+          "media_count": 297,
+          "tweet_count": 2081
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-19T02:21:03.000Z",
+        "description": "赛博乐子人，民办诗人，喜欢鼓捣点SI，不嘴臭不站队。\n备用：@AkiraKey1123",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 30,
+                "username": "AkiraKey1123"
+              }
+            ]
+          }
+        },
+        "id": "722248615716978688",
+        "is_identity_verified": false,
+        "location": "Uranus",
+        "most_recent_tweet_id": "2112186458815836166",
+        "name": "清郎",
+        "pinned_tweet_id": "2108924167173390611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/722248615716978688/1791765366",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998005078113095680/QHJ0qXyl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5557,
+          "following_count": 5015,
+          "like_count": 6859,
+          "listed_count": 8,
+          "media_count": 1679,
+          "tweet_count": 21296
+        },
+        "url": "",
+        "username": "Kong_Hank",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

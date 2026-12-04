@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109282797202673712",
+    "created_at": "2026-10-11T14:38:50.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T15:38:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109292645306794460"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2107778150742786048",
+          "start": 0,
+          "username": "Jishenghu004"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109292645306794460",
+    "in_reply_to_user_id": "2107778150742786048",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109283848085524804",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jishenghu004 😞😞😞"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109282797202673712",
+        "created_at": "2026-10-11T14:38:50.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:38:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109292645306794460"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2107778150742786048",
+              "start": 0,
+              "username": "Jishenghu004"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109292645306794460",
+        "in_reply_to_user_id": "2107778150742786048",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109283848085524804",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jishenghu004 😞😞😞"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107778150742786048",
+        "conversation_id": "2109282797202673712",
+        "created_at": "2026-10-11T14:03:52.000Z",
+        "display_text_range": [
+          14,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:03:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109283848085524804"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109283848085524804",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109282797202673712",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 那完蛋了，我刚喝过。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109292645306794460",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 695,
+          "following_count": 643,
+          "like_count": 29742,
+          "listed_count": 0,
+          "media_count": 266,
+          "tweet_count": 1785
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T10:21:36.000Z",
+        "description": "内心丰盈者，独行也如众。\n白绝：@hujisheng05",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 16,
+                "username": "hujisheng05"
+              }
+            ]
+          }
+        },
+        "id": "2107778150742786048",
+        "is_identity_verified": false,
+        "location": "梅苑.",
+        "most_recent_tweet_id": "2109292295724171538",
+        "name": "槲寄生.(四代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107778150742786048/1791385539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107841613435453440/aI8honul_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 101,
+          "like_count": 1458,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 267
+        },
+        "url": "",
+        "username": "Jishenghu004",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

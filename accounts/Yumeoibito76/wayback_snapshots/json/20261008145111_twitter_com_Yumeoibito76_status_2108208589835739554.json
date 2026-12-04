@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108208400815525888"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108158957378576790",
+    "created_at": "2026-10-08T14:51:11.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T15:51:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108208589835739554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2107778150742786048",
+          "start": 0,
+          "username": "Jishenghu004"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9c1b3zGxC2",
+          "end": 41,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108208589835739554/video/1",
+          "media_key": "13_2108208400815525888",
+          "start": 18,
+          "url": "https://t.co/9c1b3zGxC2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108208589835739554",
+    "in_reply_to_user_id": "2107778150742786048",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2108208400815525888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108158957378576790",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jishenghu004 好性感 https://t.co/9c1b3zGxC2"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2108158957378576790].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2108158957378576790",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2108158957378576790"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 46600,
+        "height": 2412,
+        "media_key": "13_2108208400815525888",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108208400815525888/img/6-5Rl6Mvnp7lSoRC.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108208400815525888/vid/avc1/1080x2412/yJzVj8bGgSoIyFA8.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108208400815525888/vid/avc1/320x714/izO1mJMAFW_EIw0b.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108208400815525888/pl/oAUFwBfj4EEtWipe.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108208400815525888/vid/avc1/480x1072/VSeECjKgQNEG5zsZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108208400815525888/vid/avc1/720x1608/9fxHoKtXyH8qT_CW.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108208400815525888"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108158957378576790",
+        "created_at": "2026-10-08T14:51:11.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:51:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108208589835739554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2107778150742786048",
+              "start": 0,
+              "username": "Jishenghu004"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9c1b3zGxC2",
+              "end": 41,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108208589835739554/video/1",
+              "media_key": "13_2108208400815525888",
+              "start": 18,
+              "url": "https://t.co/9c1b3zGxC2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108208589835739554",
+        "in_reply_to_user_id": "2107778150742786048",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108208400815525888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108158957378576790",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jishenghu004 好性感 https://t.co/9c1b3zGxC2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108208589835739554",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 610,
+          "following_count": 597,
+          "like_count": 27339,
+          "listed_count": 0,
+          "media_count": 232,
+          "tweet_count": 1604
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T10:21:36.000Z",
+        "description": "内心丰盈者，独行也如众。",
+        "id": "2107778150742786048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108158957378576790",
+        "name": "槲寄生.(四代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107778150742786048/1791385539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107841613435453440/aI8honul_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 55,
+          "like_count": 299,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 61
+        },
+        "url": "",
+        "username": "Jishenghu004",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

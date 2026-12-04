@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2121276174257234201",
+    "created_at": "2026-11-13T16:17:06.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:17:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121276174257234201"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "427197418",
+          "start": 3,
+          "username": "Refixxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121276174257234201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121261605967307055",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Refixxx: 你们\n求互fo的\n皮下中年\n危机的\n蓝推\n能不能\n把一句话\n打囫囵了\n不\n要\n打那么\n多\n回车\n行不\n行"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2121276174257234201",
+        "created_at": "2026-11-13T16:17:06.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121276174257234201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "427197418",
+              "start": 3,
+              "username": "Refixxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121276174257234201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121261605967307055",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Refixxx: 你们\n求互fo的\n皮下中年\n危机的\n蓝推\n能不能\n把一句话\n打囫囵了\n不\n要\n打那么\n多\n回车\n行不\n行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "427197418",
+        "conversation_id": "2121261605967307055",
+        "created_at": "2026-11-13T15:19:12.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:19:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121261605967307055"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121261605967307055",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "你们\n求互fo的\n皮下中年\n危机的\n蓝推\n能不能\n把一句话\n打囫囵了\n不\n要\n打那么\n多\n回车\n行不\n行"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121276174257234201",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 781,
+          "like_count": 46990,
+          "listed_count": 0,
+          "media_count": 405,
+          "tweet_count": 2855
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-12-03T07:10:24.000Z",
+        "description": "请不要购买富士相机",
+        "id": "427197418",
+        "is_identity_verified": false,
+        "location": "Minamiboso-shi, Chiba",
+        "most_recent_tweet_id": "2121268689588850695",
+        "name": "何枆",
+        "pinned_tweet_id": "2119753312539164853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/427197418/1789649982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107959960990781440/3BIhqlFN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 750,
+          "following_count": 528,
+          "like_count": 1091,
+          "listed_count": 3,
+          "media_count": 289,
+          "tweet_count": 27654
+        },
+        "url": "",
+        "username": "Refixxx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

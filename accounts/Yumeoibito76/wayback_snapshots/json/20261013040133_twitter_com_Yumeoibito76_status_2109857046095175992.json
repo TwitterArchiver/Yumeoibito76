@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109857046095175992",
+    "created_at": "2026-10-13T04:01:33.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T05:01:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109857046095175992"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1866114456411099137",
+          "start": 3,
+          "username": "rinko910409"
+        },
+        {
+          "end": 33,
+          "id": "1794477176886333440",
+          "start": 17,
+          "username": "hbojingzhu28182"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109857046095175992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109687142473703628",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rinko910409: @hbojingzhu28182 等会，我们的邓总只是去重生了，过几天他就会带着4辆59坦克重返推特😹😹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109857046095175992",
+        "created_at": "2026-10-13T04:01:33.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:01:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109857046095175992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1866114456411099137",
+              "start": 3,
+              "username": "rinko910409"
+            },
+            {
+              "end": 33,
+              "id": "1794477176886333440",
+              "start": 17,
+              "username": "hbojingzhu28182"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109857046095175992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109687142473703628",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rinko910409: @hbojingzhu28182 等会，我们的邓总只是去重生了，过几天他就会带着4辆59坦克重返推特😹😹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866114456411099137",
+        "conversation_id": "2109532619243450823",
+        "created_at": "2026-10-12T16:46:25.000Z",
+        "display_text_range": [
+          17,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T17:46:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109687142473703628"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1794477176886333440",
+              "start": 0,
+              "username": "hbojingzhu28182"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109687142473703628",
+        "in_reply_to_user_id": "1794477176886333440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 308,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109532619243450823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hbojingzhu28182 等会，我们的邓总只是去重生了，过几天他就会带着4辆59坦克重返推特😹😹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109857046095175992",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 715,
+          "following_count": 652,
+          "like_count": 30456,
+          "listed_count": 0,
+          "media_count": 267,
+          "tweet_count": 1826
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-09T13:35:42.000Z",
+        "description": "繋げるよその夢を\n最後まで離さないで",
+        "id": "1866114456411099137",
+        "is_identity_verified": false,
+        "location": "タルコフ市/塔科夫市",
+        "most_recent_tweet_id": "2109703696661782809",
+        "name": "りんこShirokane",
+        "pinned_tweet_id": "2090104058900295930",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866114456411099137/1786743076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866337684836564992/RRKoiS-5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 838,
+          "like_count": 11020,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 3450
+        },
+        "url": "",
+        "username": "rinko910409",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-25T21:14:41.000Z",
+        "description": "胡锦涛 男 汉族 1942年12月21日生 安徽绩溪人 1964年4月加入中国共产党 1965年7月参加工作 清华大学水利工程系河川枢纽电站专业毕业 大学学历 工程师\n曾任中国共产党中央委员会总书记 中华人民共和国主席 中共中央军事委员会主席 中华人民共和国中央军事委员会主席\n国籍/籍贯:中国 安徽绩溪",
+        "id": "1794477176886333440",
+        "is_identity_verified": false,
+        "location": "北京市 玉泉山领导人住所",
+        "most_recent_tweet_id": "2109781002591539237",
+        "name": "胡锦涛",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105980963843080192/bzC3vC_W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1336,
+          "following_count": 124,
+          "like_count": 185,
+          "listed_count": 2,
+          "media_count": 28,
+          "tweet_count": 730
+        },
+        "url": "",
+        "username": "hbojingzhu28182",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

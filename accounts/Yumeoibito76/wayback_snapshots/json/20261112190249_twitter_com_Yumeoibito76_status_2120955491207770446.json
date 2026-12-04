@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120876489587777536"
+      ],
+      "media_source_tweet_id": [
+        "2120876497812754762"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120955491207770446",
+    "created_at": "2026-11-12T19:02:49.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T20:02:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120955491207770446"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1335468398914899969",
+          "start": 3,
+          "username": "5tone14on"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Bl2RO3CwTN",
+          "end": 52,
+          "expanded_url": "https://x.com/5tone14on/status/2120876497812754762/video/1",
+          "media_key": "13_2120876489587777536",
+          "start": 29,
+          "url": "https://t.co/Bl2RO3CwTN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120955491207770446",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2120876489587777536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120876497812754762",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @5tone14on: つつく！飛ぶ！DX雀ちゃん https://t.co/Bl2RO3CwTN"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1011,
+        "height": 896,
+        "media_key": "13_2120876489587777536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120876489587777536/img/0o8yVKeT6WOSdHxX.jpg",
+        "public_metrics": {
+          "view_count": 278
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120876489587777536/vid/avc1/320x398/Pt6onBJxWtHlmN_U.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120876489587777536/vid/avc1/480x596/CrO-kzMlMxNQx6Jg.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120876489587777536/vid/avc1/720x896/wHUzVDKLIw4g9mBj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120876489587777536/pl/oxWsjSjHEEs0Me1-.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120876489587777536"
+          ],
+          "media_source_tweet_id": [
+            "2120876497812754762"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120955491207770446",
+        "created_at": "2026-11-12T19:02:49.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T20:02:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120955491207770446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1335468398914899969",
+              "start": 3,
+              "username": "5tone14on"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bl2RO3CwTN",
+              "end": 52,
+              "expanded_url": "https://x.com/5tone14on/status/2120876497812754762/video/1",
+              "media_key": "13_2120876489587777536",
+              "start": 29,
+              "url": "https://t.co/Bl2RO3CwTN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120955491207770446",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2120876489587777536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120876497812754762",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @5tone14on: つつく！飛ぶ！DX雀ちゃん https://t.co/Bl2RO3CwTN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120876489587777536"
+          ]
+        },
+        "author_id": "1335468398914899969",
+        "conversation_id": "2120876497812754762",
+        "created_at": "2026-11-12T13:48:55.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:48:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120876497812754762"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bl2RO3CwTN",
+              "end": 37,
+              "expanded_url": "https://x.com/5tone14on/status/2120876497812754762/video/1",
+              "media_key": "13_2120876489587777536",
+              "start": 14,
+              "url": "https://t.co/Bl2RO3CwTN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120876497812754762",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2120876489587777536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 1485,
+          "like_count": 113,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "つつく！飛ぶ！DX雀ちゃん https://t.co/Bl2RO3CwTN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2120955491207770446",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 941,
+          "following_count": 776,
+          "like_count": 46495,
+          "listed_count": 0,
+          "media_count": 397,
+          "tweet_count": 2780
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-06T06:19:15.000Z",
+        "description": "お絵描き、崩壊3rd多め。3rd最新ネタバレ含みます \n\n渋▶︎https://t.co/vPlOK39nNZ\n3rd🔞垢▶︎@kotononeon \n一次創作と自我多め🔞▶︎@kotonechan_echi \n鍵垢▶︎@himitsukotone",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 63,
+                "username": "kotononeon"
+              },
+              {
+                "end": 104,
+                "start": 88,
+                "username": "kotonechan_echi"
+              },
+              {
+                "end": 124,
+                "start": 110,
+                "username": "himitsukotone"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/10265928…",
+                "end": 55,
+                "expanded_url": "https://www.pixiv.net/users/102659285/illustrations",
+                "start": 32,
+                "url": "https://t.co/vPlOK39nNZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@official4723?…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@official4723?si=9bJNJ22TVKRb7W8E",
+                "start": 0,
+                "url": "https://t.co/UGTe19OLP5"
+              }
+            ]
+          }
+        },
+        "id": "1335468398914899969",
+        "is_identity_verified": false,
+        "location": "どこか",
+        "most_recent_tweet_id": "2120911393243513044",
+        "name": "ことね@skeb一時停止中",
+        "pinned_tweet_id": "1955459921664938058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1335468398914899969/1786999805",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1335531515833241600/6wlBfQqf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 977,
+          "like_count": 38333,
+          "listed_count": 21,
+          "media_count": 3320,
+          "tweet_count": 21731
+        },
+        "url": "https://t.co/UGTe19OLP5",
+        "username": "5tone14on",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

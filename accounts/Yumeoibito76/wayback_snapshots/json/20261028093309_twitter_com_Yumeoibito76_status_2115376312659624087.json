@@ -1,0 +1,426 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115376299724410880"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      }
+    ],
+    "conversation_id": "2115376312659624087",
+    "created_at": "2026-10-28T09:33:09.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T10:33:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115376312659624087"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/78CRw1mqJV",
+          "end": 23,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2115376312659624087/photo/1",
+          "media_key": "3_2115376299724410880",
+          "start": 0,
+          "url": "https://t.co/78CRw1mqJV"
+        },
+        {
+          "display_url": "x.com/Yumeoibito76/s…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/Yumeoibito76/status/2115369786846986472",
+          "start": 24,
+          "url": "https://t.co/jRpS5PYV0S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115376312659624087",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2115376299724410880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115369786846986472",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/78CRw1mqJV https://t.co/jRpS5PYV0S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2412,
+        "media_key": "3_2115376299724410880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtTiW9akAA8rOU.jpg",
+        "width": 1080
+      },
+      {
+        "height": 602,
+        "media_key": "3_2115369775522283520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtNmmaagAAzJnp.jpg",
+        "width": 964
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115376299724410880"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2115376312659624087",
+        "created_at": "2026-10-28T09:33:09.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:33:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115376312659624087"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/78CRw1mqJV",
+              "end": 23,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2115376312659624087/photo/1",
+              "media_key": "3_2115376299724410880",
+              "start": 0,
+              "url": "https://t.co/78CRw1mqJV"
+            },
+            {
+              "display_url": "x.com/Yumeoibito76/s…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Yumeoibito76/status/2115369786846986472",
+              "start": 24,
+              "url": "https://t.co/jRpS5PYV0S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115376312659624087",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2115376299724410880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115369786846986472",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/78CRw1mqJV https://t.co/jRpS5PYV0S"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115369775522283520"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2115369786846986472",
+        "created_at": "2026-10-28T09:07:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115369786846986472"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fcIT88lI2Y",
+              "end": 164,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2115369786846986472/photo/1",
+              "media_key": "3_2115369775522283520",
+              "start": 141,
+              "url": "https://t.co/fcIT88lI2Y"
+            },
+            {
+              "display_url": "x.com/summer_lun3520…",
+              "end": 188,
+              "expanded_url": "https://twitter.com/summer_lun35206/status/2115333551956615629",
+              "start": 165,
+              "url": "https://t.co/TJkK2NxWOo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115369786846986472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115369775522283520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "你一直都是这样，明明已经遍体鳞伤，却还要勉强自己笑着。你拯救了我，拯救了大家，却要独自去承担所有的痛苦，甚至付出生命。拯救华为什么的大道理，我也懂。但是，你要我如何忍受这一切！我只知道，在我心里，比起这个华为，你更重要！那一天，你向我伸出了手，从你抓住我的那一刻起，我的命运就被你改变了。你是我生命中最重要的人。如果拯救你是一种罪，那就让我来当这个罪人。再见了，琪亚娜。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 82,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115333551956615629",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你一直都是这样，明明已经遍体鳞伤，却还要勉强自己笑着。你拯救了我，拯救了大家，却要独自去承担所有的痛苦，甚至付出生命。拯救华为什么的大道理，我也懂。但是，你要我如何忍受这一切！我只知道，在我心里，比起这个华为，你更重要！那一天，你向我伸出了手，从你抓住我的那一刻起，我的命运就被你 https://t.co/fcIT88lI2Y https://t.co/TJkK2NxWOo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常碎碎念账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2115376312659624087",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 906,
+          "following_count": 727,
+          "like_count": 40214,
+          "listed_count": 0,
+          "media_count": 328,
+          "tweet_count": 2343
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

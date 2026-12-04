@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111696507556782080"
+      ],
+      "media_source_tweet_id": [
+        "2111696519728615643"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2111770921417712079",
+    "created_at": "2026-10-18T10:46:37.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:46:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111770921417712079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1455704131771850757",
+          "start": 3,
+          "username": "ETH0928"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VBBAa2nGxb",
+          "end": 96,
+          "expanded_url": "https://x.com/ETH0928/status/2111696519728615643/photo/1",
+          "media_key": "3_2111696507556782080",
+          "start": 73,
+          "url": "https://t.co/VBBAa2nGxb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111770921417712079",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111696507556782080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 95
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111696519728615643",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ETH0928: 本次抽奖5个蓝V  两天后兑奖\n要求关注  评论  转发 点赞\n本次抽奖由我妹妹赞助，还有5个我自己出款，下次再抽哈哈 https://t.co/VBBAa2nGxb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2664,
+        "media_key": "3_2111696507556782080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5AyQ5a4AA9QxY.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111696507556782080"
+          ],
+          "media_source_tweet_id": [
+            "2111696519728615643"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2111770921417712079",
+        "created_at": "2026-10-18T10:46:37.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:46:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111770921417712079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1455704131771850757",
+              "start": 3,
+              "username": "ETH0928"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VBBAa2nGxb",
+              "end": 96,
+              "expanded_url": "https://x.com/ETH0928/status/2111696519728615643/photo/1",
+              "media_key": "3_2111696507556782080",
+              "start": 73,
+              "url": "https://t.co/VBBAa2nGxb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111770921417712079",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111696507556782080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 95
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111696519728615643",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ETH0928: 本次抽奖5个蓝V  两天后兑奖\n要求关注  评论  转发 点赞\n本次抽奖由我妹妹赞助，还有5个我自己出款，下次再抽哈哈 https://t.co/VBBAa2nGxb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111696507556782080"
+          ]
+        },
+        "author_id": "1455704131771850757",
+        "conversation_id": "2111696519728615643",
+        "created_at": "2026-10-18T05:50:58.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:47:28.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111695640103379368",
+          "2111695851198480629",
+          "2111696519728615643"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VBBAa2nGxb",
+              "end": 83,
+              "expanded_url": "https://x.com/ETH0928/status/2111696519728615643/photo/1",
+              "media_key": "3_2111696507556782080",
+              "start": 60,
+              "url": "https://t.co/VBBAa2nGxb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111696519728615643",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111696507556782080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 6256,
+          "like_count": 120,
+          "quote_count": 1,
+          "reply_count": 123,
+          "retweet_count": 95
+        },
+        "reply_settings": "everyone",
+        "text": "本次抽奖5个蓝V  两天后兑奖\n要求关注  评论  转发 点赞\n本次抽奖由我妹妹赞助，还有5个我自己出款，下次再抽哈哈 https://t.co/VBBAa2nGxb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2111770921417712079",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 803,
+          "following_count": 729,
+          "like_count": 34325,
+          "listed_count": 0,
+          "media_count": 290,
+          "tweet_count": 2003
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-03T01:11:32.000Z",
+        "description": "主业加密圈，仓位管理大师，加密热点咨询  空投发布   ♥       所发推文皆不构成投资建议，请自行甄别",
+        "id": "1455704131771850757",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2111769547674190207",
+        "name": "加密兔",
+        "pinned_tweet_id": "2111672766181281950",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455704131771850757/1783403163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071794520367489025/92K2J4A9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3839,
+          "following_count": 3109,
+          "like_count": 1227,
+          "listed_count": 8,
+          "media_count": 235,
+          "tweet_count": 2733
+        },
+        "url": "",
+        "username": "ETH0928",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

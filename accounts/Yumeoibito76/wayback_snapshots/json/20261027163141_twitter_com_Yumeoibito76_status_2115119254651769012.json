@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115058307270631424",
+        "3_2115058315298525186",
+        "3_2115058323540373504",
+        "3_2115058334059614208"
+      ],
+      "media_source_tweet_id": [
+        "2115058342376980828",
+        "2115058342376980828",
+        "2115058342376980828",
+        "2115058342376980828"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115119254651769012",
+    "created_at": "2026-10-27T16:31:41.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:31:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115119254651769012"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1983545387647651840",
+          "start": 3,
+          "username": "1paimonn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MWfNO5Tcyb",
+          "end": 37,
+          "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+          "media_key": "3_2115058307270631424",
+          "start": 14,
+          "url": "https://t.co/MWfNO5Tcyb"
+        },
+        {
+          "display_url": "pic.x.com/MWfNO5Tcyb",
+          "end": 37,
+          "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+          "media_key": "3_2115058315298525186",
+          "start": 14,
+          "url": "https://t.co/MWfNO5Tcyb"
+        },
+        {
+          "display_url": "pic.x.com/MWfNO5Tcyb",
+          "end": 37,
+          "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+          "media_key": "3_2115058323540373504",
+          "start": 14,
+          "url": "https://t.co/MWfNO5Tcyb"
+        },
+        {
+          "display_url": "pic.x.com/MWfNO5Tcyb",
+          "end": 37,
+          "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+          "media_key": "3_2115058334059614208",
+          "start": 14,
+          "url": "https://t.co/MWfNO5Tcyb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115119254651769012",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2115058307270631424"
+      },
+      {
+        "media_key": "3_2115058315298525186"
+      },
+      {
+        "media_key": "3_2115058323540373504"
+      },
+      {
+        "media_key": "3_2115058334059614208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 67
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115058342376980828",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1paimonn: https://t.co/MWfNO5Tcyb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1728,
+        "media_key": "3_2115058307270631424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVoyUwwa4AASp2j.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1728,
+        "media_key": "3_2115058315298525186",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVoyVOqa0AIt0_S.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1728,
+        "media_key": "3_2115058323540373504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVoyVtXbcAAUMsY.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1728,
+        "media_key": "3_2115058334059614208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVoyWUjaUAAAA3o.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115058307270631424",
+            "3_2115058315298525186",
+            "3_2115058323540373504",
+            "3_2115058334059614208"
+          ],
+          "media_source_tweet_id": [
+            "2115058342376980828",
+            "2115058342376980828",
+            "2115058342376980828",
+            "2115058342376980828"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115119254651769012",
+        "created_at": "2026-10-27T16:31:41.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:31:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115119254651769012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1983545387647651840",
+              "start": 3,
+              "username": "1paimonn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 37,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058307270631424",
+              "start": 14,
+              "url": "https://t.co/MWfNO5Tcyb"
+            },
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 37,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058315298525186",
+              "start": 14,
+              "url": "https://t.co/MWfNO5Tcyb"
+            },
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 37,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058323540373504",
+              "start": 14,
+              "url": "https://t.co/MWfNO5Tcyb"
+            },
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 37,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058334059614208",
+              "start": 14,
+              "url": "https://t.co/MWfNO5Tcyb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115119254651769012",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2115058307270631424"
+          },
+          {
+            "media_key": "3_2115058315298525186"
+          },
+          {
+            "media_key": "3_2115058323540373504"
+          },
+          {
+            "media_key": "3_2115058334059614208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115058342376980828",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1paimonn: https://t.co/MWfNO5Tcyb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115058307270631424",
+            "3_2115058315298525186",
+            "3_2115058323540373504",
+            "3_2115058334059614208"
+          ]
+        },
+        "author_id": "1983545387647651840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115058342376980828",
+        "created_at": "2026-10-27T12:29:39.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:29:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115058342376980828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 23,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058307270631424",
+              "start": 0,
+              "url": "https://t.co/MWfNO5Tcyb"
+            },
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 23,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058315298525186",
+              "start": 0,
+              "url": "https://t.co/MWfNO5Tcyb"
+            },
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 23,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058323540373504",
+              "start": 0,
+              "url": "https://t.co/MWfNO5Tcyb"
+            },
+            {
+              "display_url": "pic.x.com/MWfNO5Tcyb",
+              "end": 23,
+              "expanded_url": "https://x.com/1paimonn/status/2115058342376980828/photo/1",
+              "media_key": "3_2115058334059614208",
+              "start": 0,
+              "url": "https://t.co/MWfNO5Tcyb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115058342376980828",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2115058307270631424"
+          },
+          {
+            "media_key": "3_2115058315298525186"
+          },
+          {
+            "media_key": "3_2115058323540373504"
+          },
+          {
+            "media_key": "3_2115058334059614208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 6220,
+          "like_count": 514,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/MWfNO5Tcyb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常碎碎念账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2115119254651769012",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 906,
+          "following_count": 720,
+          "like_count": 39824,
+          "listed_count": 0,
+          "media_count": 326,
+          "tweet_count": 2327
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-29T14:44:37.000Z",
+        "description": "FOLLOW FOR MORE ( GOAL 10K )",
+        "id": "1983545387647651840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115063572547969364",
+        "name": "1.paimon",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983545387647651840/1761749285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006471270276411396/7bRKiZDF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7060,
+          "following_count": 312,
+          "like_count": 928,
+          "listed_count": 9,
+          "media_count": 878,
+          "tweet_count": 966
+        },
+        "url": "",
+        "username": "1paimonn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

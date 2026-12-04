@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119258246091509760"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2119258262990356899",
+    "created_at": "2026-11-08T02:38:38.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T03:38:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119258262990356899"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/MN4JUJrPNX",
+          "end": 45,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2119258262990356899/photo/1",
+          "media_key": "3_2119258246091509760",
+          "start": 22,
+          "url": "https://t.co/MN4JUJrPNX"
+        },
+        {
+          "display_url": "x.com/Bardopacotilla…",
+          "end": 69,
+          "expanded_url": "https://twitter.com/Bardopacotilla/status/2118782708100780103",
+          "start": 46,
+          "url": "https://t.co/wBn4yfdAxT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119258262990356899",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119258246091509760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118782708100780103",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有看得懂洋文的人给我翻译一下什么是刻晴国吗 https://t.co/MN4JUJrPNX https://t.co/wBn4yfdAxT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2412,
+        "media_key": "3_2119258246091509760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWkeJYGaEAA-h-l.jpg",
+        "width": 1080
+      },
+      {
+        "height": 3537,
+        "media_key": "3_2118782689972985856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWdtoXgWIAAk6I5.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119258246091509760"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2119258262990356899",
+        "created_at": "2026-11-08T02:38:38.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T03:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119258262990356899"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MN4JUJrPNX",
+              "end": 45,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2119258262990356899/photo/1",
+              "media_key": "3_2119258246091509760",
+              "start": 22,
+              "url": "https://t.co/MN4JUJrPNX"
+            },
+            {
+              "display_url": "x.com/Bardopacotilla…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/Bardopacotilla/status/2118782708100780103",
+              "start": 46,
+              "url": "https://t.co/wBn4yfdAxT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119258262990356899",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119258246091509760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118782708100780103",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有看得懂洋文的人给我翻译一下什么是刻晴国吗 https://t.co/MN4JUJrPNX https://t.co/wBn4yfdAxT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118782689972985856"
+          ]
+        },
+        "author_id": "1401954780264685575",
+        "conversation_id": "2118782708100780103",
+        "created_at": "2026-11-06T19:08:57.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T20:08:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118782708100780103"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PrApmgXpqi",
+              "end": 128,
+              "expanded_url": "https://x.com/Bardopacotilla/status/2118782708100780103/photo/1",
+              "media_key": "3_2118782689972985856",
+              "start": 105,
+              "url": "https://t.co/PrApmgXpqi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118782708100780103",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2118782689972985856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 278,
+          "impression_count": 107421,
+          "like_count": 3545,
+          "quote_count": 72,
+          "reply_count": 29,
+          "retweet_count": 108
+        },
+        "reply_settings": "everyone",
+        "text": "Mapa completo de Teyvat actualizado, ya no queda más por explorar hasta la llegada de Khaenriah/Celestia https://t.co/PrApmgXpqi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2119258262990356899",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 932,
+          "following_count": 760,
+          "like_count": 45002,
+          "listed_count": 0,
+          "media_count": 381,
+          "tweet_count": 2664
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-07T17:30:51.000Z",
+        "description": "Genshin memes Ehe! \n\n🔴https://t.co/uFjOFkiFHR\n\n📧Contacto: bardopacotillacontacto@gmail.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@bardoehe",
+                "end": 45,
+                "expanded_url": "https://www.youtube.com/@bardoehe",
+                "start": 22,
+                "url": "https://t.co/uFjOFkiFHR"
+              }
+            ]
+          }
+        },
+        "id": "1401954780264685575",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119241506657644641",
+        "name": "Bardo de pacotilla",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1401954780264685575/1774876911",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1780092512482316288/qCYUrM3q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75595,
+          "following_count": 680,
+          "like_count": 2407,
+          "listed_count": 61,
+          "media_count": 12439,
+          "tweet_count": 12619
+        },
+        "url": "",
+        "username": "Bardopacotilla",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

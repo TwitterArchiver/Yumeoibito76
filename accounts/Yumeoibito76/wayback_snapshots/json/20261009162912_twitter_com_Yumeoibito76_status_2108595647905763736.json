@@ -1,0 +1,503 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108595551680024577",
+        "3_2108595582352969733",
+        "3_2108595603626479616",
+        "3_2108595627672424449"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108595647905763736",
+    "created_at": "2026-10-09T16:29:12.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T17:19:19.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108593157411917870",
+      "2108595647905763736"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/oJ4iHXdQRT",
+          "end": 31,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+          "media_key": "3_2108595551680024577",
+          "start": 8,
+          "url": "https://t.co/oJ4iHXdQRT"
+        },
+        {
+          "display_url": "pic.x.com/oJ4iHXdQRT",
+          "end": 31,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+          "media_key": "3_2108595582352969733",
+          "start": 8,
+          "url": "https://t.co/oJ4iHXdQRT"
+        },
+        {
+          "display_url": "pic.x.com/oJ4iHXdQRT",
+          "end": 31,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+          "media_key": "3_2108595603626479616",
+          "start": 8,
+          "url": "https://t.co/oJ4iHXdQRT"
+        },
+        {
+          "display_url": "pic.x.com/oJ4iHXdQRT",
+          "end": 31,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+          "media_key": "3_2108595627672424449",
+          "start": 8,
+          "url": "https://t.co/oJ4iHXdQRT"
+        },
+        {
+          "display_url": "x.com/Yumeoibito76/s…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/Yumeoibito76/status/2108563764673126448",
+          "start": 32,
+          "url": "https://t.co/qjGmCAhXiC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108595647905763736",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108595551680024577"
+      },
+      {
+        "media_key": "3_2108595582352969733"
+      },
+      {
+        "media_key": "3_2108595603626479616"
+      },
+      {
+        "media_key": "3_2108595627672424449"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108563764673126448",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你们有人懂我吗 https://t.co/oJ4iHXdQRT https://t.co/qjGmCAhXiC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2412,
+        "media_key": "3_2108592927966711808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM6GJ9bUAA5t9U.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2108592953812013062",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM6HqPbUAYFmzS.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2108593113401044992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM6Q8wasAAzBaO.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2108593136595558400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM6STKa4AAogEt.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2108595551680024577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM8e4DbUAEatdC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2108595582352969733",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM8gqUbUAU9tKj.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2108595603626479616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM8h5kbUAApjwq.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2108595627672424449",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUM8jTJbUAEdM2y.jpg",
+        "width": 1080
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2108563716904243202",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMfh2Ra0AICJZ2.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108592927966711808",
+            "3_2108592953812013062",
+            "3_2108593113401044992",
+            "3_2108593136595558400"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108593157411917870",
+        "created_at": "2026-10-09T16:19:19.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T17:19:19.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108593157411917870",
+          "2108595647905763736"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oGnS4PL6Yf",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108593157411917870/photo/1",
+              "media_key": "3_2108592927966711808",
+              "start": 8,
+              "url": "https://t.co/oGnS4PL6Yf"
+            },
+            {
+              "display_url": "pic.x.com/oGnS4PL6Yf",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108593157411917870/photo/1",
+              "media_key": "3_2108592953812013062",
+              "start": 8,
+              "url": "https://t.co/oGnS4PL6Yf"
+            },
+            {
+              "display_url": "pic.x.com/oGnS4PL6Yf",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108593157411917870/photo/1",
+              "media_key": "3_2108593113401044992",
+              "start": 8,
+              "url": "https://t.co/oGnS4PL6Yf"
+            },
+            {
+              "display_url": "pic.x.com/oGnS4PL6Yf",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108593157411917870/photo/1",
+              "media_key": "3_2108593136595558400",
+              "start": 8,
+              "url": "https://t.co/oGnS4PL6Yf"
+            },
+            {
+              "display_url": "x.com/Yumeoibito76/s…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/Yumeoibito76/status/2108563764673126448",
+              "start": 32,
+              "url": "https://t.co/qjGmCAhXiC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108593157411917870",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108592927966711808"
+          },
+          {
+            "media_key": "3_2108592953812013062"
+          },
+          {
+            "media_key": "3_2108593113401044992"
+          },
+          {
+            "media_key": "3_2108593136595558400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 52,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108563764673126448",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们有人懂我吗 https://t.co/oGnS4PL6Yf https://t.co/qjGmCAhXiC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108595551680024577",
+            "3_2108595582352969733",
+            "3_2108595603626479616",
+            "3_2108595627672424449"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108595647905763736",
+        "created_at": "2026-10-09T16:29:12.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T17:19:19.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108593157411917870",
+          "2108595647905763736"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oJ4iHXdQRT",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+              "media_key": "3_2108595551680024577",
+              "start": 8,
+              "url": "https://t.co/oJ4iHXdQRT"
+            },
+            {
+              "display_url": "pic.x.com/oJ4iHXdQRT",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+              "media_key": "3_2108595582352969733",
+              "start": 8,
+              "url": "https://t.co/oJ4iHXdQRT"
+            },
+            {
+              "display_url": "pic.x.com/oJ4iHXdQRT",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+              "media_key": "3_2108595603626479616",
+              "start": 8,
+              "url": "https://t.co/oJ4iHXdQRT"
+            },
+            {
+              "display_url": "pic.x.com/oJ4iHXdQRT",
+              "end": 31,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108595647905763736/photo/1",
+              "media_key": "3_2108595627672424449",
+              "start": 8,
+              "url": "https://t.co/oJ4iHXdQRT"
+            },
+            {
+              "display_url": "x.com/Yumeoibito76/s…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/Yumeoibito76/status/2108563764673126448",
+              "start": 32,
+              "url": "https://t.co/qjGmCAhXiC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108595647905763736",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108595551680024577"
+          },
+          {
+            "media_key": "3_2108595582352969733"
+          },
+          {
+            "media_key": "3_2108595603626479616"
+          },
+          {
+            "media_key": "3_2108595627672424449"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108563764673126448",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们有人懂我吗 https://t.co/oJ4iHXdQRT https://t.co/qjGmCAhXiC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108563716904243202"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108563764673126448",
+        "created_at": "2026-10-09T14:22:31.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:22:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108563764673126448"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BbpXYuxT6m",
+              "end": 66,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2108563764673126448/photo/1",
+              "media_key": "3_2108563716904243202",
+              "start": 43,
+              "url": "https://t.co/BbpXYuxT6m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108563764673126448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108563716904243202"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 506,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "儿子，来闻闻爸爸的大臭脚（抬脚）\n（嗅）好酸臭啊（呕吐）（晕倒）（肺部感染）（手术） https://t.co/BbpXYuxT6m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108595647905763736",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 646,
+          "following_count": 615,
+          "like_count": 28193,
+          "listed_count": 0,
+          "media_count": 253,
+          "tweet_count": 1692
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

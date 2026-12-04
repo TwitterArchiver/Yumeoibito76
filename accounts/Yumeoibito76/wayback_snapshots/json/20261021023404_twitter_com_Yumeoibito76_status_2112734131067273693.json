@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112734106794745856",
+        "3_2112734120879312896"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2112734131067273693",
+    "created_at": "2026-10-21T02:34:04.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T03:28:46.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112732797484077505",
+      "2112734131067273693"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/f3PPRts5ND",
+          "end": 62,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2112734131067273693/photo/1",
+          "media_key": "3_2112734106794745856",
+          "start": 39,
+          "url": "https://t.co/f3PPRts5ND"
+        },
+        {
+          "display_url": "pic.x.com/f3PPRts5ND",
+          "end": 62,
+          "expanded_url": "https://x.com/Yumeoibito76/status/2112734131067273693/photo/1",
+          "media_key": "3_2112734120879312896",
+          "start": 39,
+          "url": "https://t.co/f3PPRts5ND"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112734131067273693",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112734106794745856"
+      },
+      {
+        "media_key": "3_2112734120879312896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "分享一下我的申诉模板，感谢豆包🥹\n今天凌晨一点多申诉的，四点多就解封了🥹🥹🥹 https://t.co/f3PPRts5ND"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2412,
+        "media_key": "3_2112732783076659200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHvRcCbUAAZTPa.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2112734106794745856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHwefRaYAAt6hg.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2112734120879312896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHwfTvb0AA4Y7x.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112732783076659200"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112732797484077505",
+        "created_at": "2026-10-21T02:28:46.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T03:28:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112732797484077505",
+          "2112734131067273693"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i7TxImzPFK",
+              "end": 65,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2112732797484077505/photo/1",
+              "media_key": "3_2112732783076659200",
+              "start": 42,
+              "url": "https://t.co/i7TxImzPFK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112732797484077505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112732783076659200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "分享一下我的申诉模板，感谢豆包🥹\n今天凌晨一点多申诉的，起床就发现账号解封了🥹🥹🥹 https://t.co/i7TxImzPFK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112734106794745856",
+            "3_2112734120879312896"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2112734131067273693",
+        "created_at": "2026-10-21T02:34:04.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T03:28:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112732797484077505",
+          "2112734131067273693"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f3PPRts5ND",
+              "end": 62,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2112734131067273693/photo/1",
+              "media_key": "3_2112734106794745856",
+              "start": 39,
+              "url": "https://t.co/f3PPRts5ND"
+            },
+            {
+              "display_url": "pic.x.com/f3PPRts5ND",
+              "end": 62,
+              "expanded_url": "https://x.com/Yumeoibito76/status/2112734131067273693/photo/1",
+              "media_key": "3_2112734120879312896",
+              "start": 39,
+              "url": "https://t.co/f3PPRts5ND"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112734131067273693",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112734106794745856"
+          },
+          {
+            "media_key": "3_2112734120879312896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "分享一下我的申诉模板，感谢豆包🥹\n今天凌晨一点多申诉的，四点多就解封了🥹🥹🥹 https://t.co/f3PPRts5ND"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112734131067273693",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 832,
+          "following_count": 745,
+          "like_count": 36018,
+          "listed_count": 0,
+          "media_count": 303,
+          "tweet_count": 2139
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

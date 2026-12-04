@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2108808361345253780",
+    "created_at": "2026-10-10T06:34:27.000Z",
+    "display_text_range": [
+      0,
+      114
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T07:34:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108808361345253780"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jingsheng41303…",
+          "end": 138,
+          "expanded_url": "https://twitter.com/jingsheng413032/status/2108706148157423733",
+          "start": 115,
+          "url": "https://t.co/sFvBitvyTB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108808361345253780",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108706148157423733",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/sFvBitvyTB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2108808361345253780",
+        "created_at": "2026-10-10T06:34:27.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T07:34:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108808361345253780"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jingsheng41303…",
+              "end": 138,
+              "expanded_url": "https://twitter.com/jingsheng413032/status/2108706148157423733",
+              "start": 115,
+              "url": "https://t.co/sFvBitvyTB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108808361345253780",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108706148157423733",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/sFvBitvyTB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1580563673763827718",
+        "conversation_id": "2108706148157423733",
+        "created_at": "2026-10-09T23:48:18.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T00:48:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108706148157423733"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nixyng246039/s…",
+              "end": 138,
+              "expanded_url": "https://twitter.com/nixyng246039/status/2108676874138472825",
+              "start": 115,
+              "url": "https://t.co/Wpg6YaqYvH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108706148157423733",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 151,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108676874138472825",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/Wpg6YaqYvH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2108808361345253780",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 658,
+          "following_count": 619,
+          "like_count": 28408,
+          "listed_count": 0,
+          "media_count": 258,
+          "tweet_count": 1721
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-13T14:18:50.000Z",
+        "description": "何不学仙冢累累",
+        "id": "1580563673763827718",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108804772317000123",
+        "name": "景升",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1580563673763827718/1786797623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080795747671572480/5N6vn2OZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 818,
+          "like_count": 14868,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 2533
+        },
+        "url": "",
+        "username": "jingsheng413032",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

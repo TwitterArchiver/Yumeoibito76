@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109569167603220716",
+    "created_at": "2026-10-12T08:57:38.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:57:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109569167603220716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2105850385646968832",
+          "start": 3,
+          "username": "yelanzi666992"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109569167603220716",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109495296392941703",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yelanzi666992: 关于棉花糖药商\n我看见那些孩子我觉得我得看不下去了\n我的私信公开了\n所有被棉花糖那个b霸凌过的骗钱过的都把你们的经历直往我私信怼多少都行\n我下午开始整理审视判断我要和这个人好好谈谈了 你们不敢说的不敢做的我来\n我从你们这过来的难道撕伞？\n我…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109569167603220716",
+        "created_at": "2026-10-12T08:57:38.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:57:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109569167603220716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2105850385646968832",
+              "start": 3,
+              "username": "yelanzi666992"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109569167603220716",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109495296392941703",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yelanzi666992: 关于棉花糖药商\n我看见那些孩子我觉得我得看不下去了\n我的私信公开了\n所有被棉花糖那个b霸凌过的骗钱过的都把你们的经历直往我私信怼多少都行\n我下午开始整理审视判断我要和这个人好好谈谈了 你们不敢说的不敢做的我来\n我从你们这过来的难道撕伞？\n我…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105850385646968832",
+        "conversation_id": "2109495296392941703",
+        "created_at": "2026-10-12T04:04:05.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T05:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109495296392941703"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109495296392941703",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 906,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "关于棉花糖药商\n我看见那些孩子我觉得我得看不下去了\n我的私信公开了\n所有被棉花糖那个b霸凌过的骗钱过的都把你们的经历直往我私信怼多少都行\n我下午开始整理审视判断我要和这个人好好谈谈了 你们不敢说的不敢做的我来\n我从你们这过来的难道撕伞？\n我算了最坏结果我能承担\n请看见的人转帖可\n主页查成分"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109569167603220716",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 707,
+          "following_count": 645,
+          "like_count": 30183,
+          "listed_count": 0,
+          "media_count": 267,
+          "tweet_count": 1805
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T02:45:32.000Z",
+        "description": "烨篮子2.0\n大号@jy666992 永久封禁\n莫愁前路无知己 天下谁人不识君\n无共产主义安那其主义\nintp/温良阴狠老摩羯\n精神为上/爱与和平为上\nfacebook账号：yelena nell\ninstagram账号：yelenaskk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 9,
+                "username": "jy666992"
+              }
+            ]
+          }
+        },
+        "id": "2105850385646968832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109495363971465393",
+        "name": "烨篮子（2世寻回中",
+        "pinned_tweet_id": "2108977020327923808",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105850385646968832/1791670297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108138403397357568/FEkh0mVN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 368,
+          "like_count": 815,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 472
+        },
+        "url": "",
+        "username": "yelanzi666992",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

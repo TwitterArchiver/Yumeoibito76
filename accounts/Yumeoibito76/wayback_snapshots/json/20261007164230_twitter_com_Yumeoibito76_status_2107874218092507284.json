@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107545208141561856"
+      ],
+      "media_source_tweet_id": [
+        "2107641054870577283"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107874218092507284",
+    "created_at": "2026-10-07T16:42:30.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T17:42:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107874218092507284"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1870818143071059968",
+          "start": 3,
+          "username": "0xTheo520"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NbHuVojbAR",
+          "end": 93,
+          "expanded_url": "https://x.com/0xTheo520/status/2107641054870577283/photo/1",
+          "media_key": "3_2107545208141561856",
+          "start": 70,
+          "url": "https://t.co/NbHuVojbAR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107874218092507284",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107545208141561856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107641054870577283",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0xTheo520: 发现奶蛙圈是中文论坛里最和谐的 \n没有对立 没有争吵 其乐融融\n大家不用动脑子可以嘻嘻哈哈 隔着屏幕一起欢乐 https://t.co/NbHuVojbAR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1240,
+        "media_key": "3_2107545208141561856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT-BM1dawAAYajX.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107545208141561856"
+          ],
+          "media_source_tweet_id": [
+            "2107641054870577283"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107874218092507284",
+        "created_at": "2026-10-07T16:42:30.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T17:42:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107874218092507284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1870818143071059968",
+              "start": 3,
+              "username": "0xTheo520"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NbHuVojbAR",
+              "end": 93,
+              "expanded_url": "https://x.com/0xTheo520/status/2107641054870577283/photo/1",
+              "media_key": "3_2107545208141561856",
+              "start": 70,
+              "url": "https://t.co/NbHuVojbAR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107874218092507284",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107545208141561856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107641054870577283",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0xTheo520: 发现奶蛙圈是中文论坛里最和谐的 \n没有对立 没有争吵 其乐融融\n大家不用动脑子可以嘻嘻哈哈 隔着屏幕一起欢乐 https://t.co/NbHuVojbAR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107545208141561856"
+          ]
+        },
+        "author_id": "1870818143071059968",
+        "conversation_id": "2107641054870577283",
+        "created_at": "2026-10-07T01:16:00.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T02:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107641054870577283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NbHuVojbAR",
+              "end": 78,
+              "expanded_url": "https://x.com/0xTheo520/status/2107641054870577283/photo/1",
+              "media_key": "3_2107545208141561856",
+              "start": 55,
+              "url": "https://t.co/NbHuVojbAR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107641054870577283",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107545208141561856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 39615,
+          "like_count": 969,
+          "quote_count": 4,
+          "reply_count": 68,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "发现奶蛙圈是中文论坛里最和谐的 \n没有对立 没有争吵 其乐融融\n大家不用动脑子可以嘻嘻哈哈 隔着屏幕一起欢乐 https://t.co/NbHuVojbAR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107874218092507284",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 589,
+          "like_count": 26476,
+          "listed_count": 0,
+          "media_count": 218,
+          "tweet_count": 1531
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T13:06:24.000Z",
+        "description": "段子手｜梗图｜人间观察 | 认知提升 | 洞察人性\n尊重他人命运，放下助人情结，伸手会带来厄运 \nx 蓝V会员开通： https://t.co/v8fTrgioJL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "gptibo.com/r/7S98F3",
+                "end": 82,
+                "expanded_url": "https://gptibo.com/r/7S98F3",
+                "start": 59,
+                "url": "https://t.co/v8fTrgioJL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Theo520",
+                "end": 23,
+                "expanded_url": "http://t.me/Theo520",
+                "start": 0,
+                "url": "https://t.co/YpPMXCzeYD"
+              }
+            ]
+          }
+        },
+        "id": "1870818143071059968",
+        "is_identity_verified": false,
+        "location": "不含任何建议",
+        "most_recent_tweet_id": "2107870354840727651",
+        "name": "Theo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080976108166791169/IlxXd3m9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5694,
+          "following_count": 2687,
+          "like_count": 5288,
+          "listed_count": 11,
+          "media_count": 314,
+          "tweet_count": 6890
+        },
+        "url": "https://t.co/YpPMXCzeYD",
+        "username": "0xTheo520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

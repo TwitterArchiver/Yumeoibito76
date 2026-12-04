@@ -1,0 +1,458 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113257612385153024",
+        "3_2113257612385165312",
+        "3_2113257612406128640",
+        "3_2113257612406059008"
+      ],
+      "media_source_tweet_id": [
+        "2113257626368893113",
+        "2113257626368893113",
+        "2113257626368893113",
+        "2113257626368893113"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2113287471652114826",
+    "created_at": "2026-10-22T15:12:50.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:12:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113287471652114826"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 28,
+          "start": 24,
+          "tag": "门槛妹"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2052668286371090432",
+          "start": 3,
+          "username": "anyonebuty0721"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yHtvSqRyEe",
+          "end": 96,
+          "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+          "media_key": "3_2113257612385153024",
+          "start": 73,
+          "url": "https://t.co/yHtvSqRyEe"
+        },
+        {
+          "display_url": "pic.x.com/yHtvSqRyEe",
+          "end": 96,
+          "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+          "media_key": "3_2113257612385165312",
+          "start": 73,
+          "url": "https://t.co/yHtvSqRyEe"
+        },
+        {
+          "display_url": "pic.x.com/yHtvSqRyEe",
+          "end": 96,
+          "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+          "media_key": "3_2113257612406128640",
+          "start": 73,
+          "url": "https://t.co/yHtvSqRyEe"
+        },
+        {
+          "display_url": "pic.x.com/yHtvSqRyEe",
+          "end": 96,
+          "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+          "media_key": "3_2113257612406059008",
+          "start": 73,
+          "url": "https://t.co/yHtvSqRyEe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113287471652114826",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113257612385153024"
+      },
+      {
+        "media_key": "3_2113257612385165312"
+      },
+      {
+        "media_key": "3_2113257612406128640"
+      },
+      {
+        "media_key": "3_2113257612406059008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113257626368893113",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @anyonebuty0721: 我要当 #门槛妹 \n坐标上海 08 172/104 🉑非绿 详情私\n欢迎互转互fo～\n🉑视频验证 收口令 https://t.co/yHtvSqRyEe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1713,
+        "media_key": "3_2113257612385153024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPMmhkbcAAsCwn.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1290,
+        "media_key": "3_2113257612385165312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPMmhkboAAQOGM.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1706,
+        "media_key": "3_2113257612406128640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPMmhpbgAAWaGh.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1693,
+        "media_key": "3_2113257612406059008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPMmhpacAAFqJw.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113257612385153024",
+            "3_2113257612385165312",
+            "3_2113257612406128640",
+            "3_2113257612406059008"
+          ],
+          "media_source_tweet_id": [
+            "2113257626368893113",
+            "2113257626368893113",
+            "2113257626368893113",
+            "2113257626368893113"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2113287471652114826",
+        "created_at": "2026-10-22T15:12:50.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:12:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113287471652114826"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 24,
+              "tag": "门槛妹"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2052668286371090432",
+              "start": 3,
+              "username": "anyonebuty0721"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 96,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612385153024",
+              "start": 73,
+              "url": "https://t.co/yHtvSqRyEe"
+            },
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 96,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612385165312",
+              "start": 73,
+              "url": "https://t.co/yHtvSqRyEe"
+            },
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 96,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612406128640",
+              "start": 73,
+              "url": "https://t.co/yHtvSqRyEe"
+            },
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 96,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612406059008",
+              "start": 73,
+              "url": "https://t.co/yHtvSqRyEe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113287471652114826",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113257612385153024"
+          },
+          {
+            "media_key": "3_2113257612385165312"
+          },
+          {
+            "media_key": "3_2113257612406128640"
+          },
+          {
+            "media_key": "3_2113257612406059008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113257626368893113",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @anyonebuty0721: 我要当 #门槛妹 \n坐标上海 08 172/104 🉑非绿 详情私\n欢迎互转互fo～\n🉑视频验证 收口令 https://t.co/yHtvSqRyEe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113257612385153024",
+            "3_2113257612385165312",
+            "3_2113257612406128640",
+            "3_2113257612406059008"
+          ]
+        },
+        "author_id": "2052668286371090432",
+        "conversation_id": "2113257626368893113",
+        "created_at": "2026-10-22T13:14:15.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:14:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113257626368893113"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 4,
+              "tag": "门槛妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 76,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612385153024",
+              "start": 53,
+              "url": "https://t.co/yHtvSqRyEe"
+            },
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 76,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612385165312",
+              "start": 53,
+              "url": "https://t.co/yHtvSqRyEe"
+            },
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 76,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612406128640",
+              "start": 53,
+              "url": "https://t.co/yHtvSqRyEe"
+            },
+            {
+              "display_url": "pic.x.com/yHtvSqRyEe",
+              "end": 76,
+              "expanded_url": "https://x.com/anyonebuty0721/status/2113257626368893113/photo/1",
+              "media_key": "3_2113257612406059008",
+              "start": 53,
+              "url": "https://t.co/yHtvSqRyEe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113257626368893113",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113257612385153024"
+          },
+          {
+            "media_key": "3_2113257612385165312"
+          },
+          {
+            "media_key": "3_2113257612406128640"
+          },
+          {
+            "media_key": "3_2113257612406059008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 265,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我要当 #门槛妹 \n坐标上海 08 172/104 🉑非绿 详情私\n欢迎互转互fo～\n🉑视频验证 收口令 https://t.co/yHtvSqRyEe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 54,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2113287471652114826",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 774,
+          "like_count": 37267,
+          "listed_count": 0,
+          "media_count": 311,
+          "tweet_count": 2186
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T08:34:58.000Z",
+        "description": "这里愈愈2.0 📍上海 08/172/105\n前世200fo 被马斯克ban了呜呜呜😭同类姐妹们互转互fo呀\n我是🚪姐 接线上线下纯绿半绿非绿业务 很缺钱什么都干\n可验证 20r 收zfb口令🧧",
+        "id": "2052668286371090432",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113276605074457001",
+        "name": "想想就烦",
+        "pinned_tweet_id": "2113257626368893113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052668286371090432/1791889616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109963142474366976/Y5_WtcTT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 23,
+          "like_count": 307,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "anyonebuty0721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

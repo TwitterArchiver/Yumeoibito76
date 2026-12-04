@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107698984831827968"
+      ],
+      "media_source_tweet_id": [
+        "2107698992138367181"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107739041227751726",
+    "created_at": "2026-10-07T07:45:21.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T08:45:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107739041227751726"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 66,
+          "start": 63,
+          "tag": "避雷"
+        },
+        {
+          "end": 70,
+          "start": 67,
+          "tag": "曝光"
+        },
+        {
+          "end": 74,
+          "start": 71,
+          "tag": "骗子"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1952608543028436992",
+          "start": 3,
+          "username": "RsxKJ3vyGsd7Efa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jOB1Xnv5EU",
+          "end": 98,
+          "expanded_url": "https://x.com/RsxKJ3vyGsd7Efa/status/2107698992138367181/photo/1",
+          "media_key": "3_2107698984831827968",
+          "start": 75,
+          "url": "https://t.co/jOB1Xnv5EU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107739041227751726",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107698984831827968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107698992138367181",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RsxKJ3vyGsd7Efa: 这个人是骗子 转完钱就拉黑你了 不给发货 大家注意一下避雷 都拉黑他 别找他买东西 #避雷 #曝光 #骗子 https://t.co/jOB1Xnv5EU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107698984831827968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUAND0RaQAAY-wt.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107698984831827968"
+          ],
+          "media_source_tweet_id": [
+            "2107698992138367181"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107739041227751726",
+        "created_at": "2026-10-07T07:45:21.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T08:45:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107739041227751726"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 66,
+              "start": 63,
+              "tag": "避雷"
+            },
+            {
+              "end": 70,
+              "start": 67,
+              "tag": "曝光"
+            },
+            {
+              "end": 74,
+              "start": 71,
+              "tag": "骗子"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1952608543028436992",
+              "start": 3,
+              "username": "RsxKJ3vyGsd7Efa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jOB1Xnv5EU",
+              "end": 98,
+              "expanded_url": "https://x.com/RsxKJ3vyGsd7Efa/status/2107698992138367181/photo/1",
+              "media_key": "3_2107698984831827968",
+              "start": 75,
+              "url": "https://t.co/jOB1Xnv5EU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107739041227751726",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107698984831827968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107698992138367181",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RsxKJ3vyGsd7Efa: 这个人是骗子 转完钱就拉黑你了 不给发货 大家注意一下避雷 都拉黑他 别找他买东西 #避雷 #曝光 #骗子 https://t.co/jOB1Xnv5EU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107698984831827968"
+          ]
+        },
+        "author_id": "1952608543028436992",
+        "conversation_id": "2107698992138367181",
+        "created_at": "2026-10-07T05:06:13.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:06:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107698992138367181"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 45,
+              "start": 42,
+              "tag": "避雷"
+            },
+            {
+              "end": 49,
+              "start": 46,
+              "tag": "曝光"
+            },
+            {
+              "end": 53,
+              "start": 50,
+              "tag": "骗子"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jOB1Xnv5EU",
+              "end": 77,
+              "expanded_url": "https://x.com/RsxKJ3vyGsd7Efa/status/2107698992138367181/photo/1",
+              "media_key": "3_2107698984831827968",
+              "start": 54,
+              "url": "https://t.co/jOB1Xnv5EU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107698992138367181",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107698984831827968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 66,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这个人是骗子 转完钱就拉黑你了 不给发货 大家注意一下避雷 都拉黑他 别找他买东西 #避雷 #曝光 #骗子 https://t.co/jOB1Xnv5EU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107739041227751726",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 579,
+          "like_count": 26021,
+          "listed_count": 0,
+          "media_count": 214,
+          "tweet_count": 1486
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-05T05:52:18.000Z",
+        "description": "🏳️‍⚧️塔沟武校小药娘\n🍥教练玉足肩上扛\n🏳️‍⚧️臻首轻抬玉股进\n🍥香汗润浸练功房\n🏳️‍⚧️九浅一深玉箫急\n🍥胯下队员眼流翔\n🏳️‍⚧️庙中秃驴罔不顾\n🍥操场直男更何遑\n🏳️‍⚧️舞萌电音犹在耳\n🍥愈美普瑞药效狂\n🏳️‍⚧️海科玉体横陈夜\n🍥已报冰棍入晋阳\n\n俾斯麦老师😭窝还记得泥\n那年1871  德意志统一",
+        "id": "1952608543028436992",
+        "is_identity_verified": false,
+        "location": "距你2km",
+        "most_recent_tweet_id": "2107698992138367181",
+        "name": "✝️🍥🏳️‍⚧️天语遥メスになりたいkawaRin🏳️‍⚧️🍥☪️🥃🍷🍸🍹🥂🍾🍶🍺💊（三代目）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1952608543028436992/1789763770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105547088469565440/rJbAAcvb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 3654,
+          "like_count": 2731,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "RsxKJ3vyGsd7Efa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

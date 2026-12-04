@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116957208865017856"
+      ],
+      "media_source_tweet_id": [
+        "2116957228494475600"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2117086664715850011",
+    "created_at": "2026-11-02T02:49:29.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T03:49:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117086664715850011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2092576517964582912",
+          "start": 3,
+          "username": "kaslanatic"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wwpYSDSiUJ",
+          "end": 75,
+          "expanded_url": "https://x.com/kaslanatic/status/2116957228494475600/video/1",
+          "media_key": "13_2116957208865017856",
+          "start": 52,
+          "url": "https://t.co/wwpYSDSiUJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117086664715850011",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2116957208865017856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 295
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116957228494475600",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kaslanatic: i’ve hired this cat to stare at you https://t.co/wwpYSDSiUJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5266,
+        "height": 720,
+        "media_key": "13_2116957208865017856",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116957208865017856/img/2xzPRVP3cv_j4ymW.jpg",
+        "public_metrics": {
+          "view_count": 8764
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116957208865017856/vid/avc1/480x270/Zs3BbcSs9Wayj3X8.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116957208865017856/vid/avc1/640x360/4_a5huukzyU9d3zG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116957208865017856/vid/avc1/1280x720/SElHBG25MzjpQz6-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116957208865017856/pl/uXpFk8TQo_YUNOPe.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116957208865017856"
+          ],
+          "media_source_tweet_id": [
+            "2116957228494475600"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2117086664715850011",
+        "created_at": "2026-11-02T02:49:29.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T03:49:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117086664715850011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2092576517964582912",
+              "start": 3,
+              "username": "kaslanatic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wwpYSDSiUJ",
+              "end": 75,
+              "expanded_url": "https://x.com/kaslanatic/status/2116957228494475600/video/1",
+              "media_key": "13_2116957208865017856",
+              "start": 52,
+              "url": "https://t.co/wwpYSDSiUJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117086664715850011",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116957208865017856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 295
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116957228494475600",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kaslanatic: i’ve hired this cat to stare at you https://t.co/wwpYSDSiUJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116957208865017856"
+          ]
+        },
+        "author_id": "2092576517964582912",
+        "conversation_id": "2116957228494475600",
+        "created_at": "2026-11-01T18:15:09.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T19:15:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116957228494475600"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wwpYSDSiUJ",
+              "end": 59,
+              "expanded_url": "https://x.com/kaslanatic/status/2116957228494475600/video/1",
+              "media_key": "13_2116957208865017856",
+              "start": 36,
+              "url": "https://t.co/wwpYSDSiUJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116957228494475600",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116957208865017856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 230,
+          "impression_count": 15142,
+          "like_count": 2288,
+          "quote_count": 3,
+          "reply_count": 16,
+          "retweet_count": 295
+        },
+        "reply_settings": "everyone",
+        "text": "i’ve hired this cat to stare at you https://t.co/wwpYSDSiUJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2117086664715850011",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 921,
+          "following_count": 740,
+          "like_count": 41960,
+          "listed_count": 0,
+          "media_count": 344,
+          "tweet_count": 2461
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T11:38:19.000Z",
+        "description": "◈ Not Leak Friendly\n⟡ Certified Top Kaslana Propagandist\n✦ Multifandom : Mainly HSR, HI3, PTN",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "elioholic.straw.page",
+                "end": 23,
+                "expanded_url": "https://elioholic.straw.page",
+                "start": 0,
+                "url": "https://t.co/9hlhmtdEPV"
+              }
+            ]
+          }
+        },
+        "id": "2092576517964582912",
+        "is_identity_verified": false,
+        "location": "ic. 千里寻他 (lofter)",
+        "most_recent_tweet_id": "2116966930641047762",
+        "name": "lev ˖᯽",
+        "pinned_tweet_id": "2111887866322387107",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092576517964582912/1792787538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113730255160811520/p2Q3V0xT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 787,
+          "following_count": 204,
+          "like_count": 6741,
+          "listed_count": 1,
+          "media_count": 456,
+          "tweet_count": 2195
+        },
+        "url": "https://t.co/9hlhmtdEPV",
+        "username": "kaslanatic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

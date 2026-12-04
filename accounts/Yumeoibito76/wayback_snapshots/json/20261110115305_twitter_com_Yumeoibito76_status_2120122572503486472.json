@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2120122572503486472",
+    "created_at": "2026-11-10T11:53:05.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T12:53:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120122572503486472"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2109505568155312128",
+          "start": 3,
+          "username": "hotokawa1016"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120122572503486472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119806239303688228",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hotokawa1016: 😂遇到个有精神疾病的人就想劝活劝活 不是傲慢是什么"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2120122572503486472",
+        "created_at": "2026-11-10T11:53:05.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:53:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120122572503486472"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2109505568155312128",
+              "start": 3,
+              "username": "hotokawa1016"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120122572503486472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119806239303688228",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hotokawa1016: 😂遇到个有精神疾病的人就想劝活劝活 不是傲慢是什么"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109505568155312128",
+        "conversation_id": "2119806239303688228",
+        "created_at": "2026-11-09T14:56:06.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:56:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119806239303688228"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119806239303688228",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 7513,
+          "like_count": 254,
+          "quote_count": 6,
+          "reply_count": 20,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "😂遇到个有精神疾病的人就想劝活劝活 不是傲慢是什么"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2120122572503486472",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 931,
+          "following_count": 762,
+          "like_count": 45516,
+          "listed_count": 0,
+          "media_count": 387,
+          "tweet_count": 2688
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T04:46:47.000Z",
+        "description": "我是川川/💊/🔪/雑多垢/有女友🩵\n这一世我要夺回属于我的一切\n互fo请私信！/提问箱：https://t.co/VVWoTMk4PU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3words.ngl.link/hotokawa030",
+                "end": 67,
+                "expanded_url": "https://3words.ngl.link/hotokawa030",
+                "start": 44,
+                "url": "https://t.co/VVWoTMk4PU"
+              }
+            ]
+          }
+        },
+        "id": "2109505568155312128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120121405421604911",
+        "name": "虚空薯条教主3.0",
+        "pinned_tweet_id": "2114079876169027841",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109505568155312128/1793824927",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119842740267819008/rVMFXcie_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 179,
+          "like_count": 687,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 309
+        },
+        "url": "",
+        "username": "hotokawa1016",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

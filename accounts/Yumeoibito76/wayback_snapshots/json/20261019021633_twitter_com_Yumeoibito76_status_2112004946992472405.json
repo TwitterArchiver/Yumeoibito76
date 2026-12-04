@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2111721757854117966",
+    "created_at": "2026-10-19T02:16:33.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T03:16:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112004946992472405"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2104620720617930752",
+          "start": 0,
+          "username": "yu77nii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112004946992472405",
+    "in_reply_to_user_id": "2104620720617930752",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111721757854117966",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yu77nii 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2111721757854117966",
+        "created_at": "2026-10-19T02:16:33.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:16:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112004946992472405"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2104620720617930752",
+              "start": 0,
+              "username": "yu77nii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112004946992472405",
+        "in_reply_to_user_id": "2104620720617930752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111721757854117966",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yu77nii 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104620720617930752",
+        "conversation_id": "2111721757854117966",
+        "created_at": "2026-10-18T07:31:15.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T08:31:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111721757854117966"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111721757854117966",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5723,
+          "like_count": 71,
+          "quote_count": 1,
+          "reply_count": 81,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "有人见过两位数粉丝抽奖的吗 嗯现在你见到了 （不是99，是真的超过10就算的两位数）\n\n本人九月最后两天注册的X，满打满算玩X20天，感谢各位在我无聊的GAP期和我聊天互动🥹\n\n由于我的基数比较少 我就抽一个比较大的吧\n关注评论抽一个52🧧 （包你一个月VPN） 希望下个月还可以在这里见到你～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2112004946992472405",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 816,
+          "following_count": 730,
+          "like_count": 34642,
+          "listed_count": 0,
+          "media_count": 293,
+          "tweet_count": 2039
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T17:15:27.000Z",
+        "description": "ENTP｜狮子座\n不约不卡不入🚪\n私信会回 看顺眼的会互关\n碎碎念一下～",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yu77nii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yu77nii",
+                "start": 0,
+                "url": "https://t.co/zapyUM64qf"
+              }
+            ]
+          }
+        },
+        "id": "2104620720617930752",
+        "is_identity_verified": false,
+        "location": "7.31km ",
+        "most_recent_tweet_id": "2111894930528637041",
+        "name": "不吃年糕",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104620720617930752/1792237893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106690396030107648/xmO-QrsG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 58,
+          "like_count": 317,
+          "listed_count": 1,
+          "media_count": 35,
+          "tweet_count": 283
+        },
+        "url": "https://t.co/zapyUM64qf",
+        "username": "yu77nii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

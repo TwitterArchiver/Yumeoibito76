@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107507751878639616"
+      ],
+      "media_source_tweet_id": [
+        "2107507771403079895"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107685745603547532",
+    "created_at": "2026-10-07T04:13:35.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T05:13:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107685745603547532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1903126320697184257",
+          "start": 3,
+          "username": "oklouoklouoklou"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PmfbcbQ0dD",
+          "end": 94,
+          "expanded_url": "https://x.com/oklouoklouoklou/status/2107507771403079895/photo/1",
+          "media_key": "3_2107507751878639616",
+          "start": 71,
+          "url": "https://t.co/PmfbcbQ0dD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107685745603547532",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107507751878639616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107507771403079895",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @oklouoklouoklou: 我是马锐 来抽个奖 pr原粉20g×1\n关注我转发此帖即可参与\n10.15grok开奖 人太少作废 https://t.co/PmfbcbQ0dD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107507751878639616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9fImAbwAAcklJ.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107507751878639616"
+          ],
+          "media_source_tweet_id": [
+            "2107507771403079895"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107685745603547532",
+        "created_at": "2026-10-07T04:13:35.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T05:13:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107685745603547532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1903126320697184257",
+              "start": 3,
+              "username": "oklouoklouoklou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PmfbcbQ0dD",
+              "end": 94,
+              "expanded_url": "https://x.com/oklouoklouoklou/status/2107507771403079895/photo/1",
+              "media_key": "3_2107507751878639616",
+              "start": 71,
+              "url": "https://t.co/PmfbcbQ0dD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107685745603547532",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107507751878639616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107507771403079895",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @oklouoklouoklou: 我是马锐 来抽个奖 pr原粉20g×1\n关注我转发此帖即可参与\n10.15grok开奖 人太少作废 https://t.co/PmfbcbQ0dD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107507751878639616"
+          ]
+        },
+        "author_id": "1903126320697184257",
+        "conversation_id": "2107507771403079895",
+        "created_at": "2026-10-06T16:26:22.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:26:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107507771403079895"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PmfbcbQ0dD",
+              "end": 73,
+              "expanded_url": "https://x.com/oklouoklouoklou/status/2107507771403079895/photo/1",
+              "media_key": "3_2107507751878639616",
+              "start": 50,
+              "url": "https://t.co/PmfbcbQ0dD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107507771403079895",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107507751878639616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 836,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "我是马锐 来抽个奖 pr原粉20g×1\n关注我转发此帖即可参与\n10.15grok开奖 人太少作废 https://t.co/PmfbcbQ0dD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107685745603547532",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 578,
+          "like_count": 25776,
+          "listed_count": 0,
+          "media_count": 214,
+          "tweet_count": 1474
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T16:47:36.000Z",
+        "description": "",
+        "id": "1903126320697184257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107654648324919425",
+        "name": "(;´༎ຶٹ༎ຶ`)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903126320697184257/1791303336",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107503934529232896/4CQN9oIq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 180,
+          "like_count": 12650,
+          "listed_count": 0,
+          "media_count": 806,
+          "tweet_count": 7360
+        },
+        "url": "",
+        "username": "oklouoklouoklou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

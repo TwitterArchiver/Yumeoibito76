@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2109205567386652984",
+    "created_at": "2026-10-11T08:52:49.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T09:52:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109205567386652984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1398474483778789388",
+          "start": 3,
+          "username": "only4riiiiiko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109205567386652984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108729963805573541",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @only4riiiiiko: 我的小众雷点：用很明显ai的动漫头像。（ai全家福更是可怕。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2109205567386652984",
+        "created_at": "2026-10-11T08:52:49.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T09:52:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109205567386652984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1398474483778789388",
+              "start": 3,
+              "username": "only4riiiiiko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109205567386652984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108729963805573541",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @only4riiiiiko: 我的小众雷点：用很明显ai的动漫头像。（ai全家福更是可怕。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1398474483778789388",
+        "conversation_id": "2108729963805573541",
+        "created_at": "2026-10-10T01:22:56.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:22:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108729963805573541"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108729963805573541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 8965,
+          "like_count": 275,
+          "quote_count": 0,
+          "reply_count": 125,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "我的小众雷点：用很明显ai的动漫头像。（ai全家福更是可怕。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2109205567386652984",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 686,
+          "following_count": 638,
+          "like_count": 29457,
+          "listed_count": 0,
+          "media_count": 264,
+          "tweet_count": 1767
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-29T03:01:20.000Z",
+        "description": "你坏。",
+        "id": "1398474483778789388",
+        "is_identity_verified": false,
+        "location": "你的肛门",
+        "most_recent_tweet_id": "2109204614734315805",
+        "name": "小理",
+        "pinned_tweet_id": "2104457979986858102",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1398474483778789388/1663011753",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098201482822823936/g3qaQcxd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 712,
+          "following_count": 114,
+          "like_count": 5794,
+          "listed_count": 2,
+          "media_count": 1001,
+          "tweet_count": 11886
+        },
+        "url": "",
+        "username": "only4riiiiiko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

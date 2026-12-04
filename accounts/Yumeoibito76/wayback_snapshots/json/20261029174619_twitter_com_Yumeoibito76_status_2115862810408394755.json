@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2115862810408394755",
+    "created_at": "2026-10-29T17:46:19.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T18:46:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115862810408394755"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/8daytp/status/…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/8daytp/status/2115616712712458621",
+          "start": 12,
+          "url": "https://t.co/rJhSZYbyVO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115862810408394755",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115616712712458621",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我割手be like。 https://t.co/rJhSZYbyVO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19735,
+        "height": 720,
+        "media_key": "13_2115616686959468545",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115616686959468545/img/RV0Q1Ce58fe274KV.jpg",
+        "public_metrics": {
+          "view_count": 572077
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115616686959468545/vid/avc1/480x270/a7YtTgCnAij_Bh_k.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115616686959468545/vid/avc1/640x360/N_IiFQyebBCpTlF4.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115616686959468545/vid/avc1/1280x720/LPsNwXULZjiVdL55.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115616686959468545/pl/VGIBk97xOuLSJk6l.m3u8?v=70f"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2115862810408394755",
+        "created_at": "2026-10-29T17:46:19.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T18:46:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115862810408394755"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/8daytp/status/…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/8daytp/status/2115616712712458621",
+              "start": 12,
+              "url": "https://t.co/rJhSZYbyVO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115862810408394755",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115616712712458621",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我割手be like。 https://t.co/rJhSZYbyVO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115616686959468545"
+          ]
+        },
+        "author_id": "2025829748904267777",
+        "conversation_id": "2115616712712458621",
+        "created_at": "2026-10-29T01:28:25.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T02:28:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115616712712458621"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S2t5AalaZT",
+              "end": 40,
+              "expanded_url": "https://x.com/8daytp/status/2115616712712458621/video/1",
+              "media_key": "13_2115616686959468545",
+              "start": 17,
+              "url": "https://t.co/S2t5AalaZT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115616712712458621",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2115616686959468545"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 778,
+          "impression_count": 1184366,
+          "like_count": 11228,
+          "quote_count": 257,
+          "reply_count": 30,
+          "retweet_count": 3695
+        },
+        "reply_settings": "following",
+        "text": "나 요즘 이만큼 일 잘 안풀림 https://t.co/S2t5AalaZT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常碎碎念账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2115862810408394755",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 725,
+          "like_count": 40900,
+          "listed_count": 0,
+          "media_count": 338,
+          "tweet_count": 2381
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T07:07:15.000Z",
+        "description": "사이버 다이어리\nwqssupp@gmail.com 📨",
+        "id": "2025829748904267777",
+        "is_identity_verified": true,
+        "location": "멘션스루 고의 아닙니다 비팔알림🔕",
+        "most_recent_tweet_id": "2115833374145425668",
+        "name": "또요",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025829748904267777/1783906961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095767586957123584/sgplWnuP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7690,
+          "following_count": 1062,
+          "like_count": 35097,
+          "listed_count": 14,
+          "media_count": 1159,
+          "tweet_count": 18156
+        },
+        "url": "",
+        "username": "8daytp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

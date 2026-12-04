@@ -1,0 +1,502 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2086063897312985089",
+        "3_2086063897354944512"
+      ],
+      "media_source_tweet_id": [
+        "2086063910944415948",
+        "2086063910944415948"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2111134349718692192",
+    "created_at": "2026-10-16T16:37:06.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T17:37:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111134349718692192"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 46,
+          "start": 43,
+          "tag": "门槛"
+        },
+        {
+          "end": 51,
+          "start": 47,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 55,
+          "start": 52,
+          "tag": "门姐"
+        },
+        {
+          "end": 59,
+          "start": 56,
+          "tag": "门哥"
+        },
+        {
+          "end": 63,
+          "start": 60,
+          "tag": "线下"
+        },
+        {
+          "end": 67,
+          "start": 64,
+          "tag": "非绿"
+        },
+        {
+          "end": 71,
+          "start": 68,
+          "tag": "半绿"
+        },
+        {
+          "end": 78,
+          "start": 73,
+          "tag": "电子女友"
+        },
+        {
+          "end": 83,
+          "start": 79,
+          "tag": "求收留"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1626209229542666240",
+          "start": 3,
+          "username": "Himenoskyland"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DU0IRUoxt6",
+          "end": 107,
+          "expanded_url": "https://x.com/Himenoskyland/status/2086063910944415948/photo/1",
+          "media_key": "3_2086063897312985089",
+          "start": 84,
+          "url": "https://t.co/DU0IRUoxt6"
+        },
+        {
+          "display_url": "pic.x.com/DU0IRUoxt6",
+          "end": 107,
+          "expanded_url": "https://x.com/Himenoskyland/status/2086063910944415948/photo/1",
+          "media_key": "3_2086063897354944512",
+          "start": 84,
+          "url": "https://t.co/DU0IRUoxt6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111134349718692192",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2086063897312985089"
+      },
+      {
+        "media_key": "3_2086063897354944512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2086063910944415948",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Himenoskyland: 小真诈尸！重新开放过门了，谢谢爸爸妈妈喜欢！\n #门槛 #门槛妹 #门姐 #门哥 #线下 #非绿 #半绿  #电子女友 #求收留 https://t.co/DU0IRUoxt6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1154,
+        "media_key": "3_2086063897312985089",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPMwD-obgAELfHG.jpg",
+        "width": 1170
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2086063897354944512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPMwD-ybwAA6YjI.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2086063897312985089",
+            "3_2086063897354944512"
+          ],
+          "media_source_tweet_id": [
+            "2086063910944415948",
+            "2086063910944415948"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2111134349718692192",
+        "created_at": "2026-10-16T16:37:06.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:37:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111134349718692192"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 46,
+              "start": 43,
+              "tag": "门槛"
+            },
+            {
+              "end": 51,
+              "start": 47,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "门姐"
+            },
+            {
+              "end": 59,
+              "start": 56,
+              "tag": "门哥"
+            },
+            {
+              "end": 63,
+              "start": 60,
+              "tag": "线下"
+            },
+            {
+              "end": 67,
+              "start": 64,
+              "tag": "非绿"
+            },
+            {
+              "end": 71,
+              "start": 68,
+              "tag": "半绿"
+            },
+            {
+              "end": 78,
+              "start": 73,
+              "tag": "电子女友"
+            },
+            {
+              "end": 83,
+              "start": 79,
+              "tag": "求收留"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1626209229542666240",
+              "start": 3,
+              "username": "Himenoskyland"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DU0IRUoxt6",
+              "end": 107,
+              "expanded_url": "https://x.com/Himenoskyland/status/2086063910944415948/photo/1",
+              "media_key": "3_2086063897312985089",
+              "start": 84,
+              "url": "https://t.co/DU0IRUoxt6"
+            },
+            {
+              "display_url": "pic.x.com/DU0IRUoxt6",
+              "end": 107,
+              "expanded_url": "https://x.com/Himenoskyland/status/2086063910944415948/photo/1",
+              "media_key": "3_2086063897354944512",
+              "start": 84,
+              "url": "https://t.co/DU0IRUoxt6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111134349718692192",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2086063897312985089"
+          },
+          {
+            "media_key": "3_2086063897354944512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086063910944415948",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Himenoskyland: 小真诈尸！重新开放过门了，谢谢爸爸妈妈喜欢！\n #门槛 #门槛妹 #门姐 #门哥 #线下 #非绿 #半绿  #电子女友 #求收留 https://t.co/DU0IRUoxt6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2086063897312985089",
+            "3_2086063897354944512"
+          ]
+        },
+        "author_id": "1626209229542666240",
+        "conversation_id": "2086063910944415948",
+        "created_at": "2026-08-08T12:16:08.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-08T13:16:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2086063910944415948"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 24,
+              "tag": "门槛"
+            },
+            {
+              "end": 32,
+              "start": 28,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "门姐"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "门哥"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "线下"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "非绿"
+            },
+            {
+              "end": 52,
+              "start": 49,
+              "tag": "半绿"
+            },
+            {
+              "end": 59,
+              "start": 54,
+              "tag": "电子女友"
+            },
+            {
+              "end": 64,
+              "start": 60,
+              "tag": "求收留"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DU0IRUoxt6",
+              "end": 88,
+              "expanded_url": "https://x.com/Himenoskyland/status/2086063910944415948/photo/1",
+              "media_key": "3_2086063897312985089",
+              "start": 65,
+              "url": "https://t.co/DU0IRUoxt6"
+            },
+            {
+              "display_url": "pic.x.com/DU0IRUoxt6",
+              "end": 88,
+              "expanded_url": "https://x.com/Himenoskyland/status/2086063910944415948/photo/1",
+              "media_key": "3_2086063897354944512",
+              "start": 65,
+              "url": "https://t.co/DU0IRUoxt6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086063910944415948",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2086063897312985089"
+          },
+          {
+            "media_key": "3_2086063897354944512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 24084,
+          "like_count": 57,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "小真诈尸！重新开放过门了，谢谢爸爸妈妈喜欢！\n #门槛 #门槛妹 #门姐 #门哥 #线下 #非绿 #半绿  #电子女友 #求收留 https://t.co/DU0IRUoxt6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2111134349718692192",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 694,
+          "like_count": 33246,
+          "listed_count": 0,
+          "media_count": 280,
+          "tweet_count": 1934
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T13:18:24.000Z",
+        "description": "提问箱：https://t.co/xj61wXv6nQ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/skyland57437",
+                "end": 27,
+                "expanded_url": "https://ngl.link/skyland57437",
+                "start": 4,
+                "url": "https://t.co/xj61wXv6nQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+Y_aYh0eqcfZmY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+Y_aYh0eqcfZmYjZl",
+                "start": 0,
+                "url": "https://t.co/SeILV17tKQ"
+              }
+            ]
+          }
+        },
+        "id": "1626209229542666240",
+        "is_identity_verified": false,
+        "location": "🚪52/88/288",
+        "most_recent_tweet_id": "2111096693894823999",
+        "name": "小真",
+        "pinned_tweet_id": "2086063910944415948",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626209229542666240/1792063395",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110692928658235393/3YI56qgS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 678,
+          "following_count": 350,
+          "like_count": 2016,
+          "listed_count": 1,
+          "media_count": 92,
+          "tweet_count": 1245
+        },
+        "url": "https://t.co/SeILV17tKQ",
+        "username": "Himenoskyland",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2116886151248388155",
+    "created_at": "2026-11-01T13:41:02.000Z",
+    "display_text_range": [
+      14,
+      158
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T14:41:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116888247397695995"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1859400296943996928",
+          "start": 0,
+          "username": "123321aaawww"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116888247397695995",
+    "in_reply_to_user_id": "1859400296943996928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "黑金深渊暗焰只就的永夜冥域最高裁决者·黑锋噬影踏碎星河虚妄的虚空唤魔者玄铁烈爪撕裂次元裂缝的黯灭神犬·守誓于混沌终焉的黑甲战獒·啃筮诸界混沌的洪荒寂灭独行者·暗刃破界的万军辟易狂怒战灵混沌终焉执掌毁灭的黑焰帝王·断岳吞江碾碎诸界法则的寂灭·洪荒焚天独霸虚空的黯灭·诸界臣服的暗黑创世者·玄夜焚天踏平神域的狂怒万军辟易咬碎宿命的钢骨烈犬之王.裂空碎星击穿次元的冥域狂狼雷破军弑神灭魔的战魂之主.暗血獠牙撕裂时空的钢甲神犬·次元裂逢征战无尽的裂空碎星者·万域狼烟中崛起的暗黑战神·黑锋破界踏碎虚妄的噬影獒王·永夜冥域守誓的玄铁烈爪征战者·啃噬洪荒寂灭的虚空裂隙唤魔者"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116886747653275880",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@123321aaawww 黑金深渊暗焰只就的永夜冥域最高裁决者·黑锋噬影踏碎星河虚妄的虚空唤魔者玄铁烈爪撕裂次元裂缝的黯灭神犬·守誓于混沌终焉的黑甲战獒·啃筮诸界混沌的洪荒寂灭独行者·暗刃破界的万军辟易狂怒战灵混沌终焉执掌毁灭的黑焰帝王·断岳吞江碾碎诸界法则的寂灭·洪荒焚天独霸虚空的黯灭·诸界臣服的暗黑创世者·玄"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2116886151248388155",
+        "created_at": "2026-11-01T13:41:02.000Z",
+        "display_text_range": [
+          14,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:41:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116888247397695995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1859400296943996928",
+              "start": 0,
+              "username": "123321aaawww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116888247397695995",
+        "in_reply_to_user_id": "1859400296943996928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "黑金深渊暗焰只就的永夜冥域最高裁决者·黑锋噬影踏碎星河虚妄的虚空唤魔者玄铁烈爪撕裂次元裂缝的黯灭神犬·守誓于混沌终焉的黑甲战獒·啃筮诸界混沌的洪荒寂灭独行者·暗刃破界的万军辟易狂怒战灵混沌终焉执掌毁灭的黑焰帝王·断岳吞江碾碎诸界法则的寂灭·洪荒焚天独霸虚空的黯灭·诸界臣服的暗黑创世者·玄夜焚天踏平神域的狂怒万军辟易咬碎宿命的钢骨烈犬之王.裂空碎星击穿次元的冥域狂狼雷破军弑神灭魔的战魂之主.暗血獠牙撕裂时空的钢甲神犬·次元裂逢征战无尽的裂空碎星者·万域狼烟中崛起的暗黑战神·黑锋破界踏碎虚妄的噬影獒王·永夜冥域守誓的玄铁烈爪征战者·啃噬洪荒寂灭的虚空裂隙唤魔者"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116886747653275880",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@123321aaawww 黑金深渊暗焰只就的永夜冥域最高裁决者·黑锋噬影踏碎星河虚妄的虚空唤魔者玄铁烈爪撕裂次元裂缝的黯灭神犬·守誓于混沌终焉的黑甲战獒·啃筮诸界混沌的洪荒寂灭独行者·暗刃破界的万军辟易狂怒战灵混沌终焉执掌毁灭的黑焰帝王·断岳吞江碾碎诸界法则的寂灭·洪荒焚天独霸虚空的黯灭·诸界臣服的暗黑创世者·玄"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1859400296943996928",
+        "conversation_id": "2116886151248388155",
+        "created_at": "2026-11-01T13:35:05.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:35:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116886747653275880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116886747653275880",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116886151248388155",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 你还是说中文吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2116888247397695995",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 734,
+          "like_count": 41580,
+          "listed_count": 0,
+          "media_count": 342,
+          "tweet_count": 2443
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-21T00:56:01.000Z",
+        "description": "",
+        "id": "1859400296943996928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116886747653275880",
+        "name": "。",
+        "pinned_tweet_id": "2098060716263850359",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1859400296943996928/1760285566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039280977588203520/rCBzL3Nh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 20,
+          "like_count": 2645,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 253
+        },
+        "url": "",
+        "username": "123321aaawww",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

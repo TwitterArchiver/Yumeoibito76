@@ -1,0 +1,545 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121113471169273856",
+        "3_2121113471152504832",
+        "3_2121113471123062784",
+        "3_2121113471110574080"
+      ],
+      "media_source_tweet_id": [
+        "2121113488609452109",
+        "2121113488609452109",
+        "2121113488609452109",
+        "2121113488609452109"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121246087851954421",
+    "created_at": "2026-11-13T14:17:32.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T15:17:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121246087851954421"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 60,
+          "start": 56,
+          "tag": "餐券女"
+        },
+        {
+          "end": 65,
+          "start": 61,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 69,
+          "start": 66,
+          "tag": "互关"
+        },
+        {
+          "end": 74,
+          "start": 70,
+          "tag": "地雷女"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2061886569410338816",
+          "start": 3,
+          "username": "Crossroador9612"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Pgv5los6oK",
+          "end": 138,
+          "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/1",
+          "media_key": "3_2121113471169273856",
+          "start": 115,
+          "url": "https://t.co/Pgv5los6oK"
+        },
+        {
+          "display_url": "pic.x.com/Pgv5los6oK",
+          "end": 138,
+          "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/2",
+          "media_key": "3_2121113471152504832",
+          "start": 115,
+          "url": "https://t.co/Pgv5los6oK"
+        },
+        {
+          "display_url": "pic.x.com/Pgv5los6oK",
+          "end": 138,
+          "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/3",
+          "media_key": "3_2121113471123062784",
+          "start": 115,
+          "url": "https://t.co/Pgv5los6oK"
+        },
+        {
+          "display_url": "pic.x.com/Pgv5los6oK",
+          "end": 138,
+          "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/4",
+          "media_key": "3_2121113471110574080",
+          "start": 115,
+          "url": "https://t.co/Pgv5los6oK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121246087851954421",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121113471169273856"
+      },
+      {
+        "media_key": "3_2121113471152504832"
+      },
+      {
+        "media_key": "3_2121113471123062784"
+      },
+      {
+        "media_key": "3_2121113471110574080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121113488609452109",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Crossroador9612: 孩子们我惨遭马斯克制裁\n仅仅一天就似了…悲｡°(°¯᷄◠¯᷅°)°｡\n#餐券女 #门槛妹 #互关 #地雷女\n最大爱好是玩偶像梦幻祭\n求互转啊啊啊啊😭😭😭\n\n🚪52哦 感谢感谢 寻回互关中 https://t.co/Pgv5los6oK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1327,
+        "media_key": "3_2121113471169273856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-1dsFXIAAfDy8.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121113471152504832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-1dsBXQAA2k9e.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1638,
+        "media_key": "3_2121113471123062784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-1dr6WAAAbF7L.jpg",
+        "width": 1206
+      },
+      {
+        "height": 503,
+        "media_key": "3_2121113471110574080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-1dr3XcAAnfc2.jpg",
+        "width": 1078
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121113471169273856",
+            "3_2121113471152504832",
+            "3_2121113471123062784",
+            "3_2121113471110574080"
+          ],
+          "media_source_tweet_id": [
+            "2121113488609452109",
+            "2121113488609452109",
+            "2121113488609452109",
+            "2121113488609452109"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121246087851954421",
+        "created_at": "2026-11-13T14:17:32.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:17:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121246087851954421"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 60,
+              "start": 56,
+              "tag": "餐券女"
+            },
+            {
+              "end": 65,
+              "start": 61,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 69,
+              "start": 66,
+              "tag": "互关"
+            },
+            {
+              "end": 74,
+              "start": 70,
+              "tag": "地雷女"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2061886569410338816",
+              "start": 3,
+              "username": "Crossroador9612"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 138,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/1",
+              "media_key": "3_2121113471169273856",
+              "start": 115,
+              "url": "https://t.co/Pgv5los6oK"
+            },
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 138,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/2",
+              "media_key": "3_2121113471152504832",
+              "start": 115,
+              "url": "https://t.co/Pgv5los6oK"
+            },
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 138,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/3",
+              "media_key": "3_2121113471123062784",
+              "start": 115,
+              "url": "https://t.co/Pgv5los6oK"
+            },
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 138,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/4",
+              "media_key": "3_2121113471110574080",
+              "start": 115,
+              "url": "https://t.co/Pgv5los6oK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121246087851954421",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121113471169273856"
+          },
+          {
+            "media_key": "3_2121113471152504832"
+          },
+          {
+            "media_key": "3_2121113471123062784"
+          },
+          {
+            "media_key": "3_2121113471110574080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121113488609452109",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Crossroador9612: 孩子们我惨遭马斯克制裁\n仅仅一天就似了…悲｡°(°¯᷄◠¯᷅°)°｡\n#餐券女 #门槛妹 #互关 #地雷女\n最大爱好是玩偶像梦幻祭\n求互转啊啊啊啊😭😭😭\n\n🚪52哦 感谢感谢 寻回互关中 https://t.co/Pgv5los6oK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121113471169273856",
+            "3_2121113471152504832",
+            "3_2121113471123062784",
+            "3_2121113471110574080"
+          ]
+        },
+        "author_id": "2061886569410338816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121113488609452109",
+        "created_at": "2026-11-13T05:30:38.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:30:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121113488609452109"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 35,
+              "tag": "餐券女"
+            },
+            {
+              "end": 44,
+              "start": 40,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "互关"
+            },
+            {
+              "end": 53,
+              "start": 49,
+              "tag": "地雷女"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 117,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/1",
+              "media_key": "3_2121113471169273856",
+              "start": 94,
+              "url": "https://t.co/Pgv5los6oK"
+            },
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 117,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/2",
+              "media_key": "3_2121113471152504832",
+              "start": 94,
+              "url": "https://t.co/Pgv5los6oK"
+            },
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 117,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/3",
+              "media_key": "3_2121113471123062784",
+              "start": 94,
+              "url": "https://t.co/Pgv5los6oK"
+            },
+            {
+              "display_url": "pic.x.com/Pgv5los6oK",
+              "end": 117,
+              "expanded_url": "https://x.com/Crossroador9612/status/2121113488609452109/photo/4",
+              "media_key": "3_2121113471110574080",
+              "start": 94,
+              "url": "https://t.co/Pgv5los6oK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121113488609452109",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121113471169273856"
+          },
+          {
+            "media_key": "3_2121113471152504832"
+          },
+          {
+            "media_key": "3_2121113471123062784"
+          },
+          {
+            "media_key": "3_2121113471110574080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 347,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "孩子们我惨遭马斯克制裁\n仅仅一天就似了…悲｡°(°¯᷄◠¯᷅°)°｡\n#餐券女 #门槛妹 #互关 #地雷女\n最大爱好是玩偶像梦幻祭\n求互转啊啊啊啊😭😭😭\n\n🚪52哦 感谢感谢 寻回互关中 https://t.co/Pgv5los6oK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝维\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n🚪30只加微信 有需要可以过门私信我要自拍\n不接任何非绿任何线下 不聊骚不聊黄 别再问了\nQQ群1124326151有审核",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "阿波尼亚的子宫",
+        "most_recent_tweet_id": "2121246087851954421",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2120916837122900140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 780,
+          "like_count": 46956,
+          "listed_count": 0,
+          "media_count": 403,
+          "tweet_count": 2842
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-02T19:05:50.000Z",
+        "description": "",
+        "id": "2061886569410338816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121243522606981324",
+        "name": "Shizuki（被陷害重生版）",
+        "pinned_tweet_id": "2121113488609452109",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061886569410338816/1794548666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121112640298655744/gXUvD_LJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 58,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 72
+        },
+        "url": "",
+        "username": "Crossroador9612",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

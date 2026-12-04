@@ -1,0 +1,434 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114976627755212800",
+        "3_2114976640648581120"
+      ],
+      "media_source_tweet_id": [
+        "2114976656213606769",
+        "2114976656213606769"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118347851919233270",
+    "created_at": "2026-11-05T14:20:59.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T15:20:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118347851919233270"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 45,
+          "start": 39,
+          "tag": "死妈马斯克"
+        },
+        {
+          "end": 60,
+          "start": 52,
+          "tag": "死妈贱人举报狗"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2114973531176112128",
+          "start": 3,
+          "username": "Yuki1161_pcpy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oDunww7EwE",
+          "end": 105,
+          "expanded_url": "https://x.com/Yuki1161_pcpy/status/2114976656213606769/photo/1",
+          "media_key": "3_2114976627755212800",
+          "start": 82,
+          "url": "https://t.co/oDunww7EwE"
+        },
+        {
+          "display_url": "pic.x.com/oDunww7EwE",
+          "end": 105,
+          "expanded_url": "https://x.com/Yuki1161_pcpy/status/2114976656213606769/photo/1",
+          "media_key": "3_2114976640648581120",
+          "start": 82,
+          "url": "https://t.co/oDunww7EwE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118347851919233270",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114976627755212800"
+      },
+      {
+        "media_key": "3_2114976640648581120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114976656213606769",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yuki1161_pcpy: 心心念念的岐哥10号机终于出现了\n感谢 #死妈马斯克 的帮助以及\n#死妈贱人举报狗 的举报 \n你们好呀，我看看谁会最先发现我 https://t.co/oDunww7EwE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2114976627755212800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnoCY2aYAAGUhG.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2417,
+        "media_key": "3_2114976640648581120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnoDI4bkAAVar5.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114976627755212800",
+            "3_2114976640648581120"
+          ],
+          "media_source_tweet_id": [
+            "2114976656213606769",
+            "2114976656213606769"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118347851919233270",
+        "created_at": "2026-11-05T14:20:59.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:20:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118347851919233270"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 45,
+              "start": 39,
+              "tag": "死妈马斯克"
+            },
+            {
+              "end": 60,
+              "start": 52,
+              "tag": "死妈贱人举报狗"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2114973531176112128",
+              "start": 3,
+              "username": "Yuki1161_pcpy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oDunww7EwE",
+              "end": 105,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2114976656213606769/photo/1",
+              "media_key": "3_2114976627755212800",
+              "start": 82,
+              "url": "https://t.co/oDunww7EwE"
+            },
+            {
+              "display_url": "pic.x.com/oDunww7EwE",
+              "end": 105,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2114976656213606769/photo/1",
+              "media_key": "3_2114976640648581120",
+              "start": 82,
+              "url": "https://t.co/oDunww7EwE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118347851919233270",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114976627755212800"
+          },
+          {
+            "media_key": "3_2114976640648581120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114976656213606769",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yuki1161_pcpy: 心心念念的岐哥10号机终于出现了\n感谢 #死妈马斯克 的帮助以及\n#死妈贱人举报狗 的举报 \n你们好呀，我看看谁会最先发现我 https://t.co/oDunww7EwE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114976627755212800",
+            "3_2114976640648581120"
+          ]
+        },
+        "author_id": "2114973531176112128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114976656213606769",
+        "created_at": "2026-10-27T07:05:03.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T08:05:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114976656213606769"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 20,
+              "tag": "死妈马斯克"
+            },
+            {
+              "end": 41,
+              "start": 33,
+              "tag": "死妈贱人举报狗"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oDunww7EwE",
+              "end": 86,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2114976656213606769/photo/1",
+              "media_key": "3_2114976627755212800",
+              "start": 63,
+              "url": "https://t.co/oDunww7EwE"
+            },
+            {
+              "display_url": "pic.x.com/oDunww7EwE",
+              "end": 86,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2114976656213606769/photo/1",
+              "media_key": "3_2114976640648581120",
+              "start": 63,
+              "url": "https://t.co/oDunww7EwE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114976656213606769",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114976627755212800"
+          },
+          {
+            "media_key": "3_2114976640648581120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 608,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "心心念念的岐哥10号机终于出现了\n感谢 #死妈马斯克 的帮助以及\n#死妈贱人举报狗 的举报 \n你们好呀，我看看谁会最先发现我 https://t.co/oDunww7EwE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2118347851919233270",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 935,
+          "following_count": 760,
+          "like_count": 44179,
+          "listed_count": 0,
+          "media_count": 371,
+          "tweet_count": 2618
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/爱人 @Cecey33",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2118335941119279379",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1793828863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114974933390622720/6_UMDm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 82,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

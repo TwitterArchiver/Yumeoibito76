@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112458802541027328",
+        "3_2112458811458170880",
+        "3_2112458820056403968",
+        "3_2112458832278654976"
+      ],
+      "media_source_tweet_id": [
+        "2112458843414581583",
+        "2112458843414581583",
+        "2112458843414581583",
+        "2112458843414581583"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2115255150550159860",
+    "created_at": "2026-10-28T01:31:42.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T02:31:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115255150550159860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2112451315913867265",
+          "start": 3,
+          "username": "sjzwgumi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hNf9J19ChI",
+          "end": 131,
+          "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+          "media_key": "3_2112458802541027328",
+          "start": 108,
+          "url": "https://t.co/hNf9J19ChI"
+        },
+        {
+          "display_url": "pic.x.com/hNf9J19ChI",
+          "end": 131,
+          "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+          "media_key": "3_2112458811458170880",
+          "start": 108,
+          "url": "https://t.co/hNf9J19ChI"
+        },
+        {
+          "display_url": "pic.x.com/hNf9J19ChI",
+          "end": 131,
+          "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+          "media_key": "3_2112458820056403968",
+          "start": 108,
+          "url": "https://t.co/hNf9J19ChI"
+        },
+        {
+          "display_url": "pic.x.com/hNf9J19ChI",
+          "end": 131,
+          "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+          "media_key": "3_2112458832278654976",
+          "start": 108,
+          "url": "https://t.co/hNf9J19ChI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115255150550159860",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112458802541027328"
+      },
+      {
+        "media_key": "3_2112458811458170880"
+      },
+      {
+        "media_key": "3_2112458820056403968"
+      },
+      {
+        "media_key": "3_2112458832278654976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112458843414581583",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sjzwgumi: 呃你们好啊扣你几哇我是海雲的小号，重生一世我定要找回属于我的同接，我什么都接只要给钱，想交到好朋友，我喜欢聊天嗑药和做梦，下面放几张我的照片引流，私信互fo分批回关，以后大概都在小号更新 https://t.co/hNf9J19ChI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2112458802541027328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVD2FrAa4AAQDJv.jpg",
+        "width": 1200
+      },
+      {
+        "height": 960,
+        "media_key": "3_2112458811458170880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVD2GMObsAAGa2w.jpg",
+        "width": 720
+      },
+      {
+        "height": 1800,
+        "media_key": "3_2112458820056403968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVD2GsQaUAAGDOJ.jpg",
+        "width": 1438
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2112458832278654976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVD2HZybEAAOfHX.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112458802541027328",
+            "3_2112458811458170880",
+            "3_2112458820056403968",
+            "3_2112458832278654976"
+          ],
+          "media_source_tweet_id": [
+            "2112458843414581583",
+            "2112458843414581583",
+            "2112458843414581583",
+            "2112458843414581583"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2115255150550159860",
+        "created_at": "2026-10-28T01:31:42.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T02:31:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115255150550159860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2112451315913867265",
+              "start": 3,
+              "username": "sjzwgumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 131,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458802541027328",
+              "start": 108,
+              "url": "https://t.co/hNf9J19ChI"
+            },
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 131,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458811458170880",
+              "start": 108,
+              "url": "https://t.co/hNf9J19ChI"
+            },
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 131,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458820056403968",
+              "start": 108,
+              "url": "https://t.co/hNf9J19ChI"
+            },
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 131,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458832278654976",
+              "start": 108,
+              "url": "https://t.co/hNf9J19ChI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115255150550159860",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112458802541027328"
+          },
+          {
+            "media_key": "3_2112458811458170880"
+          },
+          {
+            "media_key": "3_2112458820056403968"
+          },
+          {
+            "media_key": "3_2112458832278654976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112458843414581583",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sjzwgumi: 呃你们好啊扣你几哇我是海雲的小号，重生一世我定要找回属于我的同接，我什么都接只要给钱，想交到好朋友，我喜欢聊天嗑药和做梦，下面放几张我的照片引流，私信互fo分批回关，以后大概都在小号更新 https://t.co/hNf9J19ChI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112458802541027328",
+            "3_2112458811458170880",
+            "3_2112458820056403968",
+            "3_2112458832278654976"
+          ]
+        },
+        "author_id": "2112451315913867265",
+        "conversation_id": "2112458843414581583",
+        "created_at": "2026-10-20T08:20:10.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T09:20:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112458843414581583"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 117,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458802541027328",
+              "start": 94,
+              "url": "https://t.co/hNf9J19ChI"
+            },
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 117,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458811458170880",
+              "start": 94,
+              "url": "https://t.co/hNf9J19ChI"
+            },
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 117,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458820056403968",
+              "start": 94,
+              "url": "https://t.co/hNf9J19ChI"
+            },
+            {
+              "display_url": "pic.x.com/hNf9J19ChI",
+              "end": 117,
+              "expanded_url": "https://x.com/sjzwgumi/status/2112458843414581583/photo/1",
+              "media_key": "3_2112458832278654976",
+              "start": 94,
+              "url": "https://t.co/hNf9J19ChI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112458843414581583",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112458802541027328"
+          },
+          {
+            "media_key": "3_2112458811458170880"
+          },
+          {
+            "media_key": "3_2112458820056403968"
+          },
+          {
+            "media_key": "3_2112458832278654976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 820,
+          "like_count": 11,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "呃你们好啊扣你几哇我是海雲的小号，重生一世我定要找回属于我的同接，我什么都接只要给钱，想交到好朋友，我喜欢聊天嗑药和做梦，下面放几张我的照片引流，私信互fo分批回关，以后大概都在小号更新 https://t.co/hNf9J19ChI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常碎碎念账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2115255150550159860",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 904,
+          "following_count": 721,
+          "like_count": 39856,
+          "listed_count": 0,
+          "media_count": 326,
+          "tweet_count": 2331
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T07:55:59.000Z",
+        "description": "",
+        "id": "2112451315913867265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115244237042422220",
+        "name": "少棘巨蜈蚣",
+        "pinned_tweet_id": "2112458843414581583",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113900763177259008/5x_vufTH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 42,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "sjzwgumi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

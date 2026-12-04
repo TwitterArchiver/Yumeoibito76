@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114162678138900480"
+      ],
+      "media_source_tweet_id": [
+        "2114162697076170888"
+      ]
+    },
+    "author_id": "2023256339363856384",
+    "conversation_id": "2114353428860416385",
+    "created_at": "2026-10-25T13:48:34.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T14:48:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114353428860416385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1751497892001685504",
+          "start": 3,
+          "username": "45_206MHz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jk5B5rtONF",
+          "end": 44,
+          "expanded_url": "https://x.com/45_206MHz/status/2114162697076170888/photo/1",
+          "media_key": "3_2114162678138900480",
+          "start": 21,
+          "url": "https://t.co/jk5B5rtONF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114353428860416385",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114162678138900480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 40
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114162697076170888",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @45_206MHz: 人类没救了 https://t.co/jk5B5rtONF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2114162678138900480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcDwSPbkAAVzZe.jpg",
+        "width": 1068
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114162678138900480"
+          ],
+          "media_source_tweet_id": [
+            "2114162697076170888"
+          ]
+        },
+        "author_id": "2023256339363856384",
+        "conversation_id": "2114353428860416385",
+        "created_at": "2026-10-25T13:48:34.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:48:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114353428860416385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1751497892001685504",
+              "start": 3,
+              "username": "45_206MHz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jk5B5rtONF",
+              "end": 44,
+              "expanded_url": "https://x.com/45_206MHz/status/2114162697076170888/photo/1",
+              "media_key": "3_2114162678138900480",
+              "start": 21,
+              "url": "https://t.co/jk5B5rtONF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114353428860416385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114162678138900480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114162697076170888",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @45_206MHz: 人类没救了 https://t.co/jk5B5rtONF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114162678138900480"
+          ]
+        },
+        "author_id": "1751497892001685504",
+        "conversation_id": "2114162697076170888",
+        "created_at": "2026-10-25T01:10:40.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:10:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114162697076170888"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jk5B5rtONF",
+              "end": 29,
+              "expanded_url": "https://x.com/45_206MHz/status/2114162697076170888/photo/1",
+              "media_key": "3_2114162678138900480",
+              "start": 6,
+              "url": "https://t.co/jk5B5rtONF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114162697076170888",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114162678138900480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 78158,
+          "like_count": 1171,
+          "quote_count": 14,
+          "reply_count": 114,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "人类没救了 https://t.co/jk5B5rtONF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2114353428860416385",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 890,
+          "following_count": 809,
+          "like_count": 39009,
+          "listed_count": 0,
+          "media_count": 320,
+          "tweet_count": 2269
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-28T06:50:23.000Z",
+        "description": "zh-CN | en-AU/NZ \nany pronoun | gender apathetic | 叫我 45 就好啦\n里推: @sudo_45_206 | 逃生舱: @45_206io | 🐱: @MomoseReina",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 65,
+                "username": "sudo_45_206"
+              },
+              {
+                "end": 94,
+                "start": 85,
+                "username": "45_206io"
+              },
+              {
+                "end": 112,
+                "start": 100,
+                "username": "MomoseReina"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "45.206mhz.com",
+                "end": 23,
+                "expanded_url": "http://45.206mhz.com",
+                "start": 0,
+                "url": "https://t.co/bRhXiVkO12"
+              }
+            ]
+          }
+        },
+        "id": "1751497892001685504",
+        "is_identity_verified": false,
+        "location": "maimai DX Circle (Int’l)",
+        "most_recent_tweet_id": "2114313944500490340",
+        "name": "45.206 MHᴢ",
+        "pinned_tweet_id": "2076918385678676330",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751497892001685504/1780239833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039289556911194112/f7iNbdDq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4040,
+          "following_count": 510,
+          "like_count": 42003,
+          "listed_count": 2,
+          "media_count": 1067,
+          "tweet_count": 5299
+        },
+        "url": "https://t.co/bRhXiVkO12",
+        "username": "45_206MHz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

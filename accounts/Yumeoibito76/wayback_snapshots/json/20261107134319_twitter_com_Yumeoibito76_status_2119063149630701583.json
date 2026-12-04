@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2119045152421593571",
+    "created_at": "2026-11-07T13:43:19.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:43:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119063149630701583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2002332057599688704",
+          "start": 0,
+          "username": "mmmmhyb_sab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119063149630701583",
+    "in_reply_to_user_id": "2002332057599688704",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119045152421593571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mmmmhyb_sab これはかなり忠実に描いてるね。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1725,
+        "media_key": "3_2119045141101268992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhcVCJb0AAkrLr.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2119045152421593571",
+        "created_at": "2026-11-07T13:43:19.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:43:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119063149630701583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2002332057599688704",
+              "start": 0,
+              "username": "mmmmhyb_sab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119063149630701583",
+        "in_reply_to_user_id": "2002332057599688704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119045152421593571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mmmmhyb_sab これはかなり忠実に描いてるね。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119045141101268992"
+          ]
+        },
+        "author_id": "2002332057599688704",
+        "conversation_id": "2119045152421593571",
+        "created_at": "2026-11-07T12:31:48.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:31:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119045152421593571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ePLlF1TfLb",
+              "end": 40,
+              "expanded_url": "https://x.com/mmmmhyb_sab/status/2119045152421593571/photo/1",
+              "media_key": "3_2119045141101268992",
+              "start": 17,
+              "url": "https://t.co/ePLlF1TfLb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119045152421593571",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119045141101268992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 1552,
+          "like_count": 179,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "なんか…………太過ぎるか………？ https://t.co/ePLlF1TfLb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝不大维。\n戒💊|少🔪|非健全|友一切|性别年龄均为棍母\n同类互fo\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\nQQ群1124326151",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2119063149630701583",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2118006820547784855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 935,
+          "following_count": 760,
+          "like_count": 44958,
+          "listed_count": 0,
+          "media_count": 379,
+          "tweet_count": 2661
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-20T10:55:54.000Z",
+        "description": "⚠️めちゃくちゃ喋ります。相互以外通知off。⚠️( @mmmmhyb )のお友達と喋りたいサブ垢✌️載せる絵は落書き、進捗、他ジャンル等々。⚠️絵の無断転載、無断使用、AI学習、加工は禁止⚠️ icon➤(@Erubou_hyv )",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 27,
+                "username": "mmmmhyb"
+              },
+              {
+                "end": 115,
+                "start": 104,
+                "username": "Erubou_hyv"
+              }
+            ]
+          }
+        },
+        "id": "2002332057599688704",
+        "is_identity_verified": false,
+        "location": "助けて！失神する！黙れカスラナ狂いおじいさん🧊✨🔆💫",
+        "most_recent_tweet_id": "2119050232159932859",
+        "name": "み、の さぶ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002332057599688704/1789312656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100841548179181568/IQMaUcJJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1279,
+          "following_count": 30,
+          "like_count": 415,
+          "listed_count": 8,
+          "media_count": 616,
+          "tweet_count": 4081
+        },
+        "url": "",
+        "username": "mmmmhyb_sab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2107074736283132176",
+    "created_at": "2026-10-05T11:52:19.000Z",
+    "display_text_range": [
+      15,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T12:52:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107076416110284976"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2105234254275936256",
+          "start": 0,
+          "username": "xiaoyasuki520"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107076416110284976",
+    "in_reply_to_user_id": "2105234254275936256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107075856900530505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyasuki520 我听说是食盐的基础上增加了苦味和金属味，我后来洗完胃住院时嘴里就一股很恶心的金属味😞"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2107074736283132176",
+        "created_at": "2026-10-05T11:52:19.000Z",
+        "display_text_range": [
+          15,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T12:52:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107076416110284976"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2105234254275936256",
+              "start": 0,
+              "username": "xiaoyasuki520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107076416110284976",
+        "in_reply_to_user_id": "2105234254275936256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107075856900530505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyasuki520 我听说是食盐的基础上增加了苦味和金属味，我后来洗完胃住院时嘴里就一股很恶心的金属味😞"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105234254275936256",
+        "conversation_id": "2107074736283132176",
+        "created_at": "2026-10-05T11:50:06.000Z",
+        "display_text_range": [
+          14,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T12:50:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107075856900530505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2023256339363856384",
+              "start": 0,
+              "username": "Yumeoibito76"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107075856900530505",
+        "in_reply_to_user_id": "2023256339363856384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107074736283132176",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yumeoibito76 以前听我老师说味道和食盐差不多"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|💊|🔪|顺女|友跨|重焦重抑|社恐|infp\n互fo 我会看成分回fo 大部分都会回的\n接白菜价纯手工米游代肝 有意DM\nQQ群1124326151随便进",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2107076416110284976",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 573,
+          "following_count": 563,
+          "like_count": 24357,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 1376
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T09:57:20.000Z",
+        "description": "忧郁长发男 初号机@KontonAlex 狮子座 INFP 1i≤4i Switch 喜欢温柔的人 好说话 擅长照顾他人 讨厌自以为是/情绪不稳定/的人 最终梦想是找到一个温柔的姐姐并跟她共度余生",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 9,
+                "username": "KontonAlex"
+              }
+            ]
+          }
+        },
+        "id": "2105234254275936256",
+        "is_identity_verified": false,
+        "location": "附近",
+        "most_recent_tweet_id": "2107075856900530505",
+        "name": "小亚二号机",
+        "pinned_tweet_id": "2106709433908928957",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105236296826515456/onEX05OT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 12,
+          "like_count": 88,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "xiaoyasuki520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

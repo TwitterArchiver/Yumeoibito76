@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023256339363856384",
+    "conversation_id": "2116936153756770504",
+    "created_at": "2026-11-01T16:51:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T17:51:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116936153756770504"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1680146462213292033",
+          "start": 3,
+          "username": "doumaiNPS"
+        },
+        {
+          "end": 130,
+          "id": "1967887882384965632",
+          "start": 118,
+          "username": "111q_a54867"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116936153756770504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116467543460446279",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @doumaiNPS: 本次库存情况：\n海螺：现货就位，明天正常安排发货。\n黄油面包：因目前单量较多需补货。下单的货一到立马给大家安排发货哦\n\n本期依旧安排5份20g平壤槟榔 \n参与条件：关注转发 加入推特官群\n 上期中奖名单：\n@111q_a54867  @XIAOYU…"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [111q_a54867].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "111q_a54867",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "111q_a54867"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023256339363856384",
+        "conversation_id": "2116936153756770504",
+        "created_at": "2026-11-01T16:51:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T17:51:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116936153756770504"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1680146462213292033",
+              "start": 3,
+              "username": "doumaiNPS"
+            },
+            {
+              "end": 130,
+              "id": "1967887882384965632",
+              "start": 118,
+              "username": "111q_a54867"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116936153756770504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116467543460446279",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @doumaiNPS: 本次库存情况：\n海螺：现货就位，明天正常安排发货。\n黄油面包：因目前单量较多需补货。下单的货一到立马给大家安排发货哦\n\n本期依旧安排5份20g平壤槟榔 \n参与条件：关注转发 加入推特官群\n 上期中奖名单：\n@111q_a54867  @XIAOYU…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1680146462213292033",
+        "conversation_id": "2116467543460446279",
+        "created_at": "2026-10-31T09:49:19.000Z",
+        "display_text_range": [
+          0,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:49:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116467543460446279"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 115,
+              "id": "1967887882384965632",
+              "start": 103,
+              "username": "111q_a54867"
+            },
+            {
+              "end": 145,
+              "id": "1973648098959433728",
+              "start": 132,
+              "username": "xiaoyu030509"
+            }
+          ],
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 179,
+              "expanded_url": "https://x.com/i/chat/group_join/g2115399739034501372/jQ5aENMZnR",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2114577460566396928/wT0_YDwP?format=png&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2114577460566396928/wT0_YDwP?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 156,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/bxrKPT9hTm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116467543460446279",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1227,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "本次库存情况：\n海螺：现货就位，明天正常安排发货。\n黄油面包：因目前单量较多需补货。下单的货一到立马给大家安排发货哦\n\n本期依旧安排5份20g平壤槟榔 \n参与条件：关注转发 加入推特官群\n 上期中奖名单：\n@111q_a54867  @XIAOYUAN_qwa  @xiaoyu030509\n请速回领取奖品喵！ https://t.co/bxrKPT9hTm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T04:41:40.000Z",
+        "description": "＝小维|戒💊|🔪|顺女|友跨|重焦重抑|社恐|infp|未成年\n互fo 我会看成分回fo 大部分都会回的\n防炸@Yumeoibito67\n接白菜价纯手工米游代肝 出少量贴身原味\n有意DM(说明来意\n不接任何非绿任何线下 不用再问了\n这只是一个二次元同人账号+日常宠物生活账号\nQQ群1124326151随便进",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 55,
+                "username": "Yumeoibito67"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/diyahai",
+                "end": 23,
+                "expanded_url": "https://ngl.link/diyahai",
+                "start": 0,
+                "url": "https://t.co/Y2UHnGuejZ"
+              }
+            ]
+          }
+        },
+        "id": "2023256339363856384",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2116936153756770504",
+        "name": "Yumeoibito",
+        "pinned_tweet_id": "2106072688708243496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023256339363856384/1789825412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101306684962742272/v5Rha9Bq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 917,
+          "following_count": 737,
+          "like_count": 41790,
+          "listed_count": 0,
+          "media_count": 343,
+          "tweet_count": 2457
+        },
+        "url": "https://t.co/Y2UHnGuejZ",
+        "username": "Yumeoibito76",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T09:25:21.000Z",
+        "description": "（兜麦实验室官方账号)\n推特群：https://t.co/lK9u4T4XjY\n拼单群看这里：https://t.co/0Gmj1kdxej",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 39,
+                "expanded_url": "https://x.com/i/chat/group_join/g2115399739034501372/jQ5aENMZnR",
+                "start": 16,
+                "url": "https://t.co/lK9u4T4XjY"
+              },
+              {
+                "display_url": "t.me/+4WoUyThsz6MxO…",
+                "end": 70,
+                "expanded_url": "https://t.me/+4WoUyThsz6MxOTAx",
+                "start": 47,
+                "url": "https://t.co/0Gmj1kdxej"
+              }
+            ]
+          }
+        },
+        "id": "1680146462213292033",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116834883251454274",
+        "name": "兜麦总部",
+        "pinned_tweet_id": "2116467543460446279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680146462213292033/1791140014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113256736190795776/BghuWcdd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 2,
+          "like_count": 63,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 61
+        },
+        "url": "",
+        "username": "doumaiNPS",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
